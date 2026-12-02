@@ -149,17 +149,17 @@ https://streaming.thestream.cyou/live/211-req_offset_28000000-req_window_0-1k_v5
 https://player.smotrim.ru/iframe/stream/live_id/3214d57c-8651-435a-938c-be13bfd00a04
 #EXTINF:-1 tvg-id="russia24",Россия 24 (576p) [Not 24/7]
 https://uiptv.do.am/1ufc/000000006/playlist.m3u8
-#EXTINF:-1 tvg-shift="0",Арктика 24 (Архангельск) (1080p)
+#EXTINF:-1 tvg-shift="0" [OLD],Арктика 24 (Архангельск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
-#EXTINF:-1 tvg-shift="7",Восток 24 (Владивосток) (1080p)
+#EXTINF:-1 tvg-shift="7" [OLD],Восток 24 (Владивосток) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
 #EXTINF:-1 tvg-id="2" [OLD],Россия 1 (1080p)
 http://31.148.48.15/Rossiya_1_HD/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (+1) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (+1) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/1/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (+2) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (+2) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (+3) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (+3) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/3/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="2" [OLD],Россия 1 (+4) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/russia1-hd/index.m3u8
@@ -173,431 +173,431 @@ https://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/russia1-hd/index.m3u8
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/8/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="2" [OLD],Россия 1 (+9) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/9/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 (Абакан) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 (Абакан) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/abakan/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Адыгея) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Адыгея) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/maykop/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Алания) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Алания) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Амур) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Амур) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Анадырь) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Анадырь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/anadyr/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 (Барнаул) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 (Барнаул) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/barnaul/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Белгород) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Белгород) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/belgorod/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Биробиджан) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/birobidgan/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Брянск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Брянск) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/bryansk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="5",Россия 1 (Бурятия) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="5" [OLD],Россия 1 (Бурятия) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/ulanude/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="7",Россия 1 (Владивосток) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="7" [OLD],Россия 1 (Владивосток) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladivostok/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Владимир) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Владимир) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladimir/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Волгоград-ТРВ) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Волгоград-ТРВ) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Вологда) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Вологда) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vologda/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Воронеж) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Воронеж) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/voroneg/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Вятка) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Вятка) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kirov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 (Горно-Алтайск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 (Горно-Алтайск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/gornoaltaysk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Грозный) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Грозный) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/grozniy/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Дальневосточная) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Дальневосточная) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Дон-ТР) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Дон-ТР) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Донецк) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Донецк) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/HO4y0CelYt0/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Ивтелерадио) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Ивтелерадио) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 (Ижевск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 (Ижевск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/igevsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="5",Россия 1 (Иркутск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="5" [OLD],Россия 1 (Иркутск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/irkutsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Иртыш) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Иртыш) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/omsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Кабардино-Балкария) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Кабардино-Балкария) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/nalchik/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="-1",Россия 1 (Калининград) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="-1" [OLD],Россия 1 (Калининград) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Калуга) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Калуга) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaluga/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="9",Россия 1 (Камчатка) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="9" [OLD],Россия 1 (Камчатка) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Карелия) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Карелия) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Кострома) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Кострома) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kostroma/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Краснодар) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Краснодар) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/krasnodar/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 (Красноярск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 (Красноярск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/krasnoyarsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 (Кузбасс) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 (Кузбасс) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 (Курган) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 (Курган) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kurgan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Курск) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Курск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kursk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Липецк) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Липецк) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Лотос) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Лотос) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/astrahan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Луганск) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Луганск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/HO3gcQAHbok/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="8",Россия 1 (Магадан) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="8" [OLD],Россия 1 (Магадан) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/magadan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Марий Эл) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Марий Эл) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Махачкала) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Махачкала) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/mahachkala/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Мордовия) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Мордовия) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/saransk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Мурманск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Мурманск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/murmansk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Назрань) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Назрань) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nazran/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Нижний Новгород) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Нижний Новгород) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nigniynovgorod/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 (Новосибирск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 (Новосибирск) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Ока) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Ока) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/ryazan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Орёл) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Орёл) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/orel/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 (Оренбург) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 (Оренбург) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/orenburg/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Пенза) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Пенза) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/penza/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 (Пермь) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 (Пермь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/perm/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Поморье) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Поморье) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Псков) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Псков) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/pskov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Салехард) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Салехард) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/salehad/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Самара) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Самара) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Санкт-Петербург) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Санкт-Петербург) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/spb/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Саратов) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Саратов) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/saratov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="6",Россия 1 (Саха) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="6" [OLD],Россия 1 (Саха) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="6",Россия 1 (Сахалин) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="6" [OLD],Россия 1 (Сахалин) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Симферополь) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Симферополь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/simferopol/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Славия) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Славия) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Смоленск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Смоленск) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/smolensk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Сочи) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Сочи) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/sochi/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Ставрополь) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Ставрополь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/stavropol/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Сыктывкар) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Сыктывкар) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/siktivkar/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Тамбов) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Тамбов) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/tambov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Татарстан) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Татарстан) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kazan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Тверь) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Тверь) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/tver/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="3",Россия 1 (Томск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="3" [OLD],Россия 1 (Томск) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/tomsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Тула) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Тула) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/tula/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 (Тыва) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 (Тыва) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kisil/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 (Тюмень) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 (Тюмень) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tumen/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="1",Россия 1 (Ульяновск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="1" [OLD],Россия 1 (Ульяновск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ulyanovsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Урал) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Урал) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 (Уфа) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 (Уфа) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Ханты-Мансийск) (576p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Ханты-Мансийск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/hantimansisk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 (Челябинск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 (Челябинск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Черкесск) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Черкесск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/cherkessk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 (Чита) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 (Чита) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/chita/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Чувашия) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Чувашия) (1080p)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Элиста) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Элиста) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/elista/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 (Ярославль) (576p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 (Ярославль) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/yaroslavl/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Архангельск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Архангельск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Астрахань) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Астрахань) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/astrahan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Белгород) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Белгород) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/belgorod/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="6",Россия 1 HD (Благовещенск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="6" [OLD],Россия 1 HD (Благовещенск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Брянск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Брянск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/bryansk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Великий Новгород) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Великий Новгород) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Владикавказ) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Владикавказ) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Владимир) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Владимир) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladimir/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Воронеж) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Воронеж) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/voroneg/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 HD (Екатеринбург) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 HD (Екатеринбург) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Иваново) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Иваново) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 HD (Йошкар-Ола) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 HD (Йошкар-Ола) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Казань) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Казань) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kazan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="-1",Россия 1 HD (Калининград) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="-1" [OLD],Россия 1 HD (Калининград) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Калуга) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Калуга) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaluga/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 HD (Кемерово) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 HD (Кемерово) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Киров) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Киров) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kirov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Кострома) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Кострома) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kostroma/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 HD (Курган) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 HD (Курган) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kurgan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 HD (Кызыл) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 HD (Кызыл) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kisil/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Липецк) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Липецк) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="8",Россия 1 HD (Магадан) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="8" [OLD],Россия 1 HD (Магадан) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/magadan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Майкоп) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Майкоп) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/maykop/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Нальчик) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Нальчик) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nalchik/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="4",Россия 1 HD (Новосибирск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="4" [OLD],Россия 1 HD (Новосибирск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="3",Россия 1 HD (Омск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="3" [OLD],Россия 1 HD (Омск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/omsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Орёл) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Орёл) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/orel/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="2",Россия 1 HD (Оренбург) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="2" [OLD],Россия 1 HD (Оренбург) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/orenburg/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Пенза) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Пенза) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/penza/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Петрозаводск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Петрозаводск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="9",Россия 1 HD (Петропавловск-Камчатский) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="9" [OLD],Россия 1 HD (Петропавловск-Камчатский) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Псков) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Псков) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/pskov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Ростов-на-Дону) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Ростов-на-Дону) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Рязань) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Рязань) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ryazan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Санкт-Петербург) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Санкт-Петербург) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/spb/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 HD (Саранск) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 HD (Саранск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/saransk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Саратов) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Саратов) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/saratov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Смоленск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Смоленск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/smolensk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Тамбов) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Тамбов) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tambov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Тверь) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Тверь) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tver/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="3",Россия 1 HD (Томск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="3" [OLD],Россия 1 HD (Томск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tomsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Тула) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Тула) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tula/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="5",Россия 1 HD (Улан-Удэ) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="5" [OLD],Россия 1 HD (Улан-Удэ) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ulanude/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="7",Россия 1 HD (Хабаровск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="7" [OLD],Россия 1 HD (Хабаровск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="0",Россия 1 HD (Чебоксары) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="0" [OLD],Россия 1 HD (Чебоксары) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2",Россия 1 HD (Чита) (1080p)
+#EXTINF:-1 tvg-id="2" [OLD],Россия 1 HD (Чита) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chita/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="6",Россия 1 HD (Южно-Сахалинск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="6" [OLD],Россия 1 HD (Южно-Сахалинск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-shift="6",Россия 1 HD (Якутск) (1080p)
+#EXTINF:-1 tvg-id="2" tvg-shift="6" [OLD],Россия 1 HD (Якутск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="russia24",Россия 24 (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="4",Россия 24 (Абакан) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="4" [OLD],Россия 24 (Абакан) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/abakan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Анадырь) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Анадырь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/anadyr/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Архангельск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Архангельск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Астрахань) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Астрахань) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/astrahan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="4",Россия 24 (Барнаул) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="4" [OLD],Россия 24 (Барнаул) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/barnaul/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Белгород) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Белгород) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/belgorod/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Биробиджан) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Биробиджан) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/birobidgan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="6",Россия 24 (Благовещенск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="6" [OLD],Россия 24 (Благовещенск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/blagoveshensk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Брянск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Брянск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/bryansk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Великий Новгород) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Великий Новгород) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/velikiy-novgorod/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="7",Россия 24 (Владивосток) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="7" [OLD],Россия 24 (Владивосток) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladivostok/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Владикавказ) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Владикавказ) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Владимир) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Владимир) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladimir/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Волгоград) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Волгоград) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Вологда) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Вологда) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vologda/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Воронеж) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Воронеж) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/voroneg/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="4",Россия 24 (Горно-Алтайск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="4" [OLD],Россия 24 (Горно-Алтайск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/gornoaltaysk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Грозный) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Грозный) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/grozniy/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Екатеринбург) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Екатеринбург) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ekaterinburg/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Иваново) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Иваново) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ivanovo/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Ижевск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Ижевск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/igevsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="5",Россия 24 (Иркутск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="5" [OLD],Россия 24 (Иркутск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/irkutsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Йошкар-Ола) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Йошкар-Ола) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/yoshkar-ola/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Казань) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Казань) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kazan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="-1",Россия 24 (Калининград) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="-1" [OLD],Россия 24 (Калининград) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Калуга) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Калуга) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaluga/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="4",Россия 24 (Кемерово) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="4" [OLD],Россия 24 (Кемерово) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kemerovo/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Киров) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Киров) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kirov/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Кострома) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Кострома) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kostroma/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Краснодар) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Краснодар) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/krasnodar/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="4",Россия 24 (Красноярск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="4" [OLD],Россия 24 (Красноярск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/krasnoyarsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Курган) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Курган) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kurgan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Курск) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Курск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kursk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="4",Россия 24 (Кызыл) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="4" [OLD],Россия 24 (Кызыл) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kisil/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Липецк) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Липецк) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/lipetsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="8",Россия 24 (Магадан) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="8" [OLD],Россия 24 (Магадан) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/magadan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Майкоп) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Майкоп) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/maykop/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Махачкала) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Махачкала) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/mahachkala/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Мурманск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Мурманск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/murmansk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Назрань) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Назрань) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nazran/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Нальчик) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Нальчик) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nalchik/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Нижний Новгород) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Нижний Новгород) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nigniynovgorod/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="4",Россия 24 (Новосибирск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="4" [OLD],Россия 24 (Новосибирск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="3",Россия 24 (Омск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="3" [OLD],Россия 24 (Омск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/omsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Орёл) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Орёл) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/orel/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Оренбург) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Оренбург) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/orenburg/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Пенза) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Пенза) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/penza/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Пермь) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Пермь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/perm/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Петрозаводск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Петрозаводск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/petrozavodsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="9",Россия 24 (Петропавловск-Камчатский) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="9" [OLD],Россия 24 (Петропавловск-Камчатский) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/petropavlosk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Псков) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Псков) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/pskov/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Ростов-на-Дону) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Ростов-на-Дону) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/rostovdon/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Рязань) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Рязань) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ryazan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Салехард) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Салехард) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/salehad/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Самара) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Самара) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Санкт-Петербург) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Санкт-Петербург) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/spb/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Саранск) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Саранск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/saransk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Саратов) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Саратов) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/saratov/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Симферополь) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Симферополь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/simferopol/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Смоленск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Смоленск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/smolensk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Сочи) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Сочи) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/sochi/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Ставрополь) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Ставрополь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/stavropol/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Сыктывкар) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Сыктывкар) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/siktivkar/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Тамбов) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Тамбов) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tambov/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Тверь) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Тверь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tver/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="3",Россия 24 (Томск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="3" [OLD],Россия 24 (Томск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tomsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Тула) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Тула) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tula/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Тюмень) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Тюмень) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/tumen/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="5",Россия 24 (Улан-Удэ) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="5" [OLD],Россия 24 (Улан-Удэ) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ulanude/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="1",Россия 24 (Ульяновск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="1" [OLD],Россия 24 (Ульяновск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ulyanovsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Уфа) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Уфа) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="7",Россия 24 (Хабаровск) (1080p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="7" [OLD],Россия 24 (Хабаровск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/habarovsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Ханты-Мансийск) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Ханты-Мансийск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/hantimansisk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Чебоксары) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Чебоксары) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/cheboksar/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="2",Россия 24 (Челябинск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="2" [OLD],Россия 24 (Челябинск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Черкесск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Черкесск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/cherkessk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24",Россия 24 (Чита) (576p)
+#EXTINF:-1 tvg-id="russia24" [OLD],Россия 24 (Чита) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chita/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Элиста) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Элиста) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/elista/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="6",Россия 24 (Южно-Сахалинск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="6" [OLD],Россия 24 (Южно-Сахалинск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ugnosahalinsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="6",Россия 24 (Якутск) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="6" [OLD],Россия 24 (Якутск) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/yakutsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="russia24" tvg-shift="0",Россия 24 (Ярославль) (576p)
+#EXTINF:-1 tvg-id="russia24" tvg-shift="0" [OLD],Россия 24 (Ярославль) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/yaroslavl/russia24-sd/index.m3u8
 #EXTINF:-1 [OLD],Россия К (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
@@ -607,7 +607,7 @@ https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/kultura-hd/index.m3u8
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="culture" [OLD],Россия Культура (+7) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-id="che" tvg-shift="2",Урал 24 (Челябинск) (1080p)
+#EXTINF:-1 tvg-id="che" tvg-shift="2" [OLD],Урал 24 (Челябинск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 #EXTINF:-1 tvg-id="2",Россия 1 (+6) (576p)
 http://31.148.48.15/Rossiya_1/index.m3u8
@@ -3879,7 +3879,7 @@ https://s97982.cdn.ngenix.net/hls/CH_R79_TV3/variant.m3u8
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_TV3/variant.m3u8
 #EXTINF:-1 tvg-shift="0" [OLD],ТВ-3 (Санкт-Петербург)
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R01_TV3/variant.m3u8
-#EXTINF:-1,ТВ-3 | Беларусь
+#EXTINF:-1 [OLD],ТВ-3 | Беларусь
 http://radio.tvs.by/TB-3/index.m3u8
 
 # ===== Кнопка 16 =====
@@ -5347,11 +5347,11 @@ https://rutvkids.ru/live/efir/index.m3u8
 http://stream.mcquack.net/109/index.m3u8
 #EXTINF:-1 [OLD],RU.TV (2)
 https://stream8.cinerama.uz/1202/index.m3u8
-#EXTINF:-1,RU.TV РУ.ТВ
+#EXTINF:-1 [OLD],RU.TV РУ.ТВ
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1,RU.TV РУ.ТВ (2)
+#EXTINF:-1 [OLD],RU.TV РУ.ТВ (2)
 https://stream8.cinerama.uz/1202/index.m3u8
-#EXTINF:-1,RU.TV РУ.ТВ (3)
+#EXTINF:-1 [OLD],RU.TV РУ.ТВ (3)
 http://s7.merlive.am/RUTV/index.m3u8
 #EXTINF:-1 [OLD],RU.TV РУ.ТВ (4)
 http://77.232.131.211/RUTV/index.m3u8
@@ -5471,9 +5471,9 @@ http://46.53.200.153:7777/play/a01g/index.m3u8
 http://89.33.29.115:8080/TV1000_Action/index.m3u8
 #EXTINF:-1,Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
-#EXTINF:-1,viju TV1000 novella HD (1080p)
+#EXTINF:-1 [OLD],viju TV1000 novella HD (1080p)
 http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
-#EXTINF:-1,viju TV1000 romantica HD (1080p)
+#EXTINF:-1 [OLD],viju TV1000 romantica HD (1080p)
 http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
 #EXTINF:-1,viju TV1000 action (1080p)
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
@@ -6081,7 +6081,7 @@ http://bst.bratsk.ru/hls/bst2/index.m3u8
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1,Волга (HD)
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
-#EXTINF:-1 tvg-shift="0",Волгоград 24 (1080p)
+#EXTINF:-1 tvg-shift="0" [OLD],Волгоград 24 (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-shift="0",Губерния (Самара) (576p)
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
@@ -6337,7 +6337,7 @@ https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 [OLD],Planeta-RTR
 https://player.smotrim.ru/iframe/stream/live_id/1525504b-449d-432d-ab5d-1f11081f8603
-#EXTINF:-1 tvg-shift="2",Башкортостан 24 (1080p)
+#EXTINF:-1 tvg-shift="2" [OLD],Башкортостан 24 (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
 #EXTINF:-1,Вести ФМ
 https://player.smotrim.ru/iframe/stream/live_id/0487fd79-60e6-4333-a545-909d6e015173
@@ -6345,23 +6345,23 @@ https://player.smotrim.ru/iframe/stream/live_id/0487fd79-60e6-4333-a545-909d6e01
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
 #EXTINF:-1,Дума ТВ (1080p) [Not 24/7]
 https://dumatv.iptv2022.com/playlist.m3u8
-#EXTINF:-1 tvg-shift="-1",Запад 24 (Калининград) (1080p)
+#EXTINF:-1 tvg-shift="-1" [OLD],Запад 24 (Калининград) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
-#EXTINF:-1 tvg-shift="0",Кавказ 24 (Ставрополь) (576p)
+#EXTINF:-1 tvg-shift="0" [OLD],Кавказ 24 (Ставрополь) (576p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
 #EXTINF:-1 tvg-shift="0",Москва 24
 https://player.smotrim.ru/iframe/stream/live_id/efab3cbe-a29c-45f0-9596-5cb4f1ce7fbe
-#EXTINF:-1 tvg-shift="0",Нижний Новгород 24 (1080p)
+#EXTINF:-1 tvg-shift="0" [OLD],Нижний Новгород 24 (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
 #EXTINF:-1 tvg-shift="7" [OLD],ОТВ Приморье
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
 #EXTINF:-1 [OLD],Россия-РТР
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
-#EXTINF:-1 tvg-shift="0",Самара 24 (1080p)
+#EXTINF:-1 tvg-shift="0" [OLD],Самара 24 (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/samara24-hd/index.m3u8
-#EXTINF:-1 tvg-shift="4",Сибирь 24 (Красноярск) (1080p)
+#EXTINF:-1 tvg-shift="4" [OLD],Сибирь 24 (Красноярск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
-#EXTINF:-1 tvg-shift="4",Сибирь 24 (Новосибирск) (1080p)
+#EXTINF:-1 tvg-shift="4" [OLD],Сибирь 24 (Новосибирск) (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
 #EXTINF:-1,Соловьев LIVE
 https://player.smotrim.ru/iframe/stream/live_id/985d5c7b-9727-4942-a4ba-a6e852caf0c1
@@ -16993,7 +16993,7 @@ https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
 #EXTINF:-1,Xtrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1,YAAAS! (720p) [Geo-blocked]
+#EXTINF:-1 [OLD],YAAAS! (720p) [Geo-blocked]
 https://d3knqoaufvjug3.cloudfront.net/yas.m3u8
 #EXTINF:-1,ZB Cartoon (1080p)
 https://server.zillarbarta.com/zbcatun/video.m3u8
@@ -20063,7 +20063,7 @@ https://kinowalk.hopto.org/jtxonline_live
 https://kinowalk.hopto.org/perviryad_live
 #EXTINF:-1,Baragozz
 https://kinowalk.hopto.org/baragozz_tv_live
-#EXTINF:-1,Кассета
+#EXTINF:-1 [OLD],Кассета
 https://kinowalk.hopto.org/kasseta_live
 #EXTINF:-1,Мы из 90-х
 https://kinowalk.hopto.org/miiz90x_live
@@ -20095,7 +20095,7 @@ https://kinowalk.hopto.org/topmoment_live
 https://kinowalk.hopto.org/backtotheussr_live
 #EXTINF:-1 [OLD],VideoVk
 https://kinowalk.hopto.org/videovk_live
-#EXTINF:-1,InMuNa
+#EXTINF:-1 [OLD],InMuNa
 https://kinowalk.hopto.org/inmuna_live
 #EXTINF:-1,VHS кино
 https://kinowalk.hopto.org/and7610_live
@@ -20144,7 +20144,7 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/index.m3u8
 #EXTINF:-1,Кинозалы 4
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
 #EXTINF:-1,Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/index.m3u8
 #EXTINF:-1 [OLD],Кинозалы 6
 https://lbgo.bozztv.com/07/ushba-rfilrms-d/index.m3u8
 #EXTINF:-1,Кинозалы 7
@@ -21415,7 +21415,7 @@ https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/2.m
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 [OLD],Terra (2)
 http://185.78.112.47:8077/natgeo_hd/index.m3u8
-#EXTINF:-1,National Geographic Wild (2)
+#EXTINF:-1 [OLD],National Geographic Wild (2)
 http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8
 #EXTINF:-1 [OLD],Travel+Adventure (2)
 http://77.232.131.211/TravelAdventureHD/index.m3u8
@@ -22720,7 +22720,7 @@ http://hls127.freeott.top:8080/Maydan/video.m3u8
 #EXTINF:-1,Teatr (576p)
 http://hls127.freeott.top:8080/Teatr/video.m3u8
 #EXTINF:-1,Shanson TV (576p)
-http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
+http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1,Mult i muzyka (576p)
 http://stream.mcquack.net/82/index.m3u8
 #EXTINF:-1,NTV Style (576p)
@@ -23323,7 +23323,7 @@ https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
 https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 #EXTINF:-1 [OLD],Transformers
 https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8
-#EXTINF:-1,Transformers TV (720p)
+#EXTINF:-1 [OLD],Transformers TV (720p)
 https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8
 #EXTINF:-1,Gagsnetwork (576p)
 http://s7.merlive.am/gagsnetwork/index.m3u8
@@ -24037,7 +24037,7 @@ https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 https://s34351.cdn.ngenix.net/hls/CH_R03_NVC_OTT/variant.m3u8
 #EXTINF:-1 tvg-shift="0",Первый Тульский | Тульская область
 http://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_PERV_TUL/variant.m3u8
-#EXTINF:-1 tvg-shift="0",Первый Тульский (2) | Тульская область
+#EXTINF:-1 tvg-shift="0" [OLD],Первый Тульский (2) | Тульская область
 http://5.164.24.83/tula/1tv_hi/index.m3u8
 #EXTINF:-1 tvg-shift="0" [OLD],Самара 24 (2)
 https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R03_SAMARA24/variant.m3u8
@@ -24101,7 +24101,7 @@ https://cityeden.catcast.tv/content/34246/index.m3u8
 https://v2.catcast.tv/content/34114/index.m3u8
 #EXTINF:-1,ТелеНовелла
 https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:-1,TVBoom
+#EXTINF:-1 [OLD],TVBoom
 https://kb.catcast.tv/content/49702/index.m3u8
 #EXTINF:-1 [OLD],Все ТВ
 https://s.catcast.tv/content/43064/index.m3u8?token=8458ac70c9dca585e434dacbaae2fc47
@@ -24135,7 +24135,7 @@ https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 https://stream8.cinerama.uz/1037/index.m3u8
 #EXTINF:-1,BRICS (2)
 https://origin5.mediacdn.ru/live/brics/index.m3u8
-#EXTINF:-1,Живая Планета (2)
+#EXTINF:-1 [OLD],Живая Планета (2)
 http://stream.mcquack.net/83/index.m3u8
 #EXTINF:-1 [OLD],Моя планета (2)
 http://91.226.120.120/chid210/index.m3u8
@@ -24349,7 +24349,7 @@ https://serv30.vintera.tv/sochi/sochi24_tv/playlist.m3u8
 https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_LVREM/variant.m3u8
 #EXTINF:-1 tvg-shift="0",Новый век | Тамбов
 https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_NOVIY_VEK/variant.m3u8
-#EXTINF:-1 tvg-shift="0",Новый век (2) | Тамбов
+#EXTINF:-1 tvg-shift="0" [OLD],Новый век (2) | Тамбов
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Tambov/hls/1280x720@2500/playlist.m3u8
 #EXTINF:-1 tvg-shift="2" [OLD],ОТВ | Екатеринбург
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
@@ -24471,7 +24471,7 @@ https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VGRAD_VOLGOGRAD24/
 https://hls-volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-shift="0",Волжский+ | Волгоградская область
 http://flussonic.powernet.com.ru:8080/volplus/index.fmp4.m3u8
-#EXTINF:-1,Солнечный | Узбекистан
+#EXTINF:-1 [OLD],Солнечный | Узбекистан
 https://fl.biztv.media/stv_1080_bizstvvietfujeyrah/index.m3u8
 #EXTINF:-1 [OLD],Classic Music
 http://stream.mcquack.net/312/index.m3u8
@@ -24569,7 +24569,7 @@ http://185.221.213.254:8080/Mafia2/index.m3u8
 http://31.148.48.15/Kto_est_kto/index.m3u8
 #EXTINF:-1 [OLD],365 дней (2)
 https://stream8.cinerama.uz/1242/index.m3u8
-#EXTINF:-1,Кухня (3)
+#EXTINF:-1 [OLD],Кухня (3)
 http://stream.mcquack.net/179/index.m3u8
 #EXTINF:-1 [OLD],Живи! (2)
 http://89.33.29.115:8080/Zhivi/index.m3u8
@@ -24599,7 +24599,7 @@ https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R03_NASHDOM/variant.m3u8
 http://85.234.33.64/stream/c11.m3u8
 #EXTINF:-1 tvg-shift="2",Крик | Свердловская область
 https://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
-#EXTINF:-1 tvg-shift="2",Крик (2) | Свердловская область
+#EXTINF:-1 tvg-shift="2" [OLD],Крик (2) | Свердловская область
 https://cdn-01.bonus-tv.ru/kriktv_edge/index.m3u8
 #EXTINF:-1 tvg-shift="2",4 канал | Свердловская область
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
@@ -24697,7 +24697,7 @@ https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 https://stream8.cinerama.uz/1500/playlist.m3u8
 #EXTINF:-1 [OLD],Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 [OLD],like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment;Kids",Unique TV (576p)
+#EXTINF:-1,like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment;Kids",Unique TV (576p)
 https://fta.ektv.in/live/688/master.m3u8
 #EXTINF:-1,KTK HD (720p) [Not 24/7]
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
@@ -24754,23 +24754,23 @@ https://cdn-01.bonus-tv.ru/vmesterf/index.m3u8
 #EXTINF:-1,Эхо
 https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
 #EXTINF:-1,Беларусь 1 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/index.m3u8
 #EXTINF:-1,Беларусь 2 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2/index.m3u8
 #EXTINF:-1,Беларусь 3 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/index.m3u8
 #EXTINF:-1,Беларусь 4 | Беларусь
 http://46.56.85.151:8080/0.m3u8
 #EXTINF:-1,Беларусь 5 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/index.m3u8
 #EXTINF:-1,Беларусь 24 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24/index.m3u8
-#EXTINF:-1,Витебск | Беларусь
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24/index.m3u8
+#EXTINF:-1 [OLD],Витебск | Беларусь
 https://ngtrk.dc.beltelecom.by/vtv/vitebsk.stream/index.m3u8
 #EXTINF:-1,Первый информационный | Беларусь
 https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/index.m3u8
 #EXTINF:-1,СТВ | Беларусь
-https://ngtrk.dc.beltelecom.by/ctv/ctv.stream/index.m3u8
+http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:-1 tvg-id="yu" tvg-shift="6" [OLD],АСТВ | Южно-Сахалинск
 https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_ACTV/variant.m3u8
 #EXTINF:-1 tvg-id="yu" tvg-shift="6" [OLD],АСТВ (2) | Южно-Сахалинск
@@ -24799,7 +24799,7 @@ https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/ind
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
 #EXTINF:-1 tvg-shift="0",Городской телеканал | Ярославская область
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_GTREG/variant.m3u8
-#EXTINF:-1 tvg-shift="0",Городской телеканал (2) | Ярославская область
+#EXTINF:-1 tvg-shift="0" [OLD],Городской телеканал (2) | Ярославская область
 https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 tvg-shift="4",ТВК | Красноярск
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
@@ -24807,7 +24807,7 @@ http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m
 http://air.tvk6.ru/tvk24/index.m3u8
 #EXTINF:-1 tvg-shift="5",Тивиком | Бурятия
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_TIVICOM/variant.m3u8
-#EXTINF:-1 tvg-shift="5",Тивиком (2) | Бурятия
+#EXTINF:-1 tvg-shift="5" [OLD],Тивиком (2) | Бурятия
 https://stream.trafjam.ru/tvcom/studio/index.m3u8
 #EXTINF:-1 tvg-shift="2",Моя Удмуртия | Удмуртская Республика
 http://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
@@ -24865,7 +24865,7 @@ https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 https://www.omsk-kprf.ru/hls/stream.m3u8
 #EXTINF:-1 tvg-shift="3",Омск ТВ | Омск
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
-#EXTINF:-1 tvg-shift="3",Первый городской | Омск
+#EXTINF:-1 tvg-shift="3" [OLD],Первый городской | Омск
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_OMSK_1GORODSKOY/variant.m3u8
 #EXTINF:-1 tvg-shift="3",Продвижение | Омск
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_PRODVIZHENIE/variant.m3u8
@@ -24909,13 +24909,13 @@ https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Multivisión Canal 3 (720p) [Not 24/7]
 https://stream.digitalgt.com:3136/live/multivisionlive.m3u8
-#EXTINF:-1,СТВ (2) | Беларусь
+#EXTINF:-1 [OLD],СТВ (2) | Беларусь
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:-1 tvg-shift="0" [OLD],Саратов 24 (2)
 http://109.248.11.19:8081/web/c24/playlist.m3u8
 #EXTINF:-1 tvg-shift="2",С1 (2) | Сургут
 https://sitv.ru/hls/stv.m3u8
-#EXTINF:-1,Кварц | Подольск
+#EXTINF:-1 [OLD],Кварц | Подольск
 http://109.94.1.3/25/index.m3u8
 #EXTINF:-1 [OLD],S Tom Sings (1080p)
 https://vodcdn.bamboo-cloud.com/livehls/6a8408ae0630440c2f39aec3/master.m3u8
@@ -24970,7 +24970,7 @@ https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R02_IOT/variant.m3u8
 #EXTINF:-1 tvg-shift="0",Барс | Иваново
 https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_BARS/variant.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-shift="0",ННТВ | Нижегородская область
-https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R02_NNTV/variant.m3u8
+https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
 #EXTINF:-1 tvg-shift="0",К16 Саров | Нижегородская область
 https://serv25.vintera.tv/test/k16/playlist.m3u8
 #EXTINF:-1 tvg-shift="7",Телемикс | Приморский край
@@ -25065,7 +25065,7 @@ https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_DAGESTAN/variant.m3u8
 https://dagestan.mediacdn.ru/cdn/dagestan/index.m3u8
 #EXTINF:-1,Среда | Дагестан
 https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505&scheme=https
-#EXTINF:-1 tvg-shift="0",Сочи Live | Краснодарский край
+#EXTINF:-1 tvg-shift="0" [OLD],Сочи Live | Краснодарский край
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 #EXTINF:-1 tvg-shift="0",GLN 24 | Краснодарский край
 https://serv25.vintera.tv/gelendzhik/stream_1/playlist.m3u8
@@ -25095,7 +25095,7 @@ https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
 https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508&scheme=https
 #EXTINF:-1 tvg-shift="4",РТС | Хакасия
 https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_RTS/variant.m3u8
-#EXTINF:-1 tvg-shift="1",УлПравда | Ульяновск
+#EXTINF:-1 tvg-shift="1" [OLD],УлПравда | Ульяновск
 https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R01_ULPRAVDA/variant.m3u8
 #EXTINF:-1 tvg-shift="1",Репортер 73 | Ульяновск
 https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
@@ -25401,17 +25401,17 @@ https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_DZERZHINSK/variant.m3u8
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
 #EXTINF:-1 tvg-shift="0",Саратов 24 (2) | Саратовская область
 http://109.248.11.19:8081/web/c24/playlist.m3u8
-#EXTINF:-1 tvg-id="mir" tvg-shift="0",Муром | Владимирская область
+#EXTINF:-1 tvg-id="mir" tvg-shift="0" [OLD],Муром | Владимирская область
 http://62.76.73.38/hls/stream.m3u8
-#EXTINF:-1 tvg-shift="4",Ямал 1 | Ямало-Ненецкий АО
+#EXTINF:-1 tvg-shift="4" [OLD],Ямал 1 | Ямало-Ненецкий АО
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ARKTIKA24_URAL_YNF/variant.m3u8
 #EXTINF:-1 tvg-shift="4",Ямал | Ямало-Ненецкий АО
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
-#EXTINF:-1 tvg-shift="4",Муравленко 24 | Ямало-Ненецкий АО
+#EXTINF:-1 tvg-shift="4" [OLD],Муравленко 24 | Ямало-Ненецкий АО
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_MURAVLENKO_24/variant.m3u8
-#EXTINF:-1 tvg-shift="4",Вестник Надыма | Ямало-Ненецкий АО
+#EXTINF:-1 tvg-shift="4" [OLD],Вестник Надыма | Ямало-Ненецкий АО
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VESTN_URAL_NAD/variant.m3u8
-#EXTINF:-1 tvg-shift="4",Импульс Севера | Ямало-Ненецкий АО
+#EXTINF:-1 tvg-shift="4" [OLD],Импульс Севера | Ямало-Ненецкий АО
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R02_IMPULS_NBK/variant.m3u8
 #EXTINF:-1,НТРК Магас | Ингушетия
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
@@ -25439,7 +25439,7 @@ https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 #EXTINF:-1,Cine+ Kids (576p)
 http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8
-#EXTINF:-1 [OLD],Disney XD (576p)
+#EXTINF:-1,Disney XD (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1,Smurf TV (480p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
@@ -25539,33 +25539,33 @@ http://stream.mcquack.net/217/index.m3u8
 http://stream.mcquack.net/362/index.m3u8
 #EXTINF:-1,Авто 24 (2)
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
-#EXTINF:-1,Авто 24 (3)
+#EXTINF:-1 [OLD],Авто 24 (3)
 http://stream.mcquack.net/78/index.m3u8
 #EXTINF:-1 [OLD],Техно 24 Т24 (2)
 https://stream8.cinerama.uz/1037/index.m3u8
-#EXTINF:-1,National Geographic (2)
+#EXTINF:-1 [OLD],National Geographic (2)
 http://stream.mcquack.net/116/index.m3u8
 #EXTINF:-1 [OLD],Усадьба (2)
 http://stream.mcquack.net/211/index.m3u8
 #EXTINF:-1 tvg-id="che" [OLD],Приключения (2)
 http://stream.mcquack.net/198/index.m3u8
-#EXTINF:-1,Живая природа (2)
+#EXTINF:-1 [OLD],Живая природа (2)
 http://stream.mcquack.net/225/index.m3u8
-#EXTINF:-1,Дикая рыбалка
+#EXTINF:-1 [OLD],Дикая рыбалка
 http://stream.mcquack.net/275/index.m3u8
-#EXTINF:-1,Охотник и рыболов (2)
+#EXTINF:-1 [OLD],Охотник и рыболов (2)
 http://stream.mcquack.net/194/index.m3u8
 #EXTINF:-1,Охота и рыбалка (2)
-http://stream.mcquack.net/155/index.m3u8
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 [OLD],One Planet
 http://stream.mcquack.net/448/index.m3u8
-#EXTINF:-1 tvg-id="mir",В мире животных (2)
+#EXTINF:-1 tvg-id="mir" [OLD],В мире животных (2)
 http://stream.mcquack.net/241/index.m3u8
 #EXTINF:-1 [OLD],Глазами туриста (2)
 http://stream.mcquack.net/304/index.m3u8
 #EXTINF:-1 [OLD],Вопросы и ответы (2)
 http://stream.mcquack.net/76/index.m3u8
-#EXTINF:-1,Доктор (2)
+#EXTINF:-1 [OLD],Доктор (2)
 http://stream.mcquack.net/80/index.m3u8
 #EXTINF:-1 [OLD],Живи активно (2)
 https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
@@ -25573,7 +25573,7 @@ https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
 http://stream.mcquack.net/463/index.m3u8
 #EXTINF:-1 [OLD],RAZ 2
 http://stream.mcquack.net/464/index.m3u8
-#EXTINF:-1,Трофей
+#EXTINF:-1 [OLD],Трофей
 http://stream.mcquack.net/357/index.m3u8
 #EXTINF:-1 [OLD],Беларусь 5 (2) | Беларусь
 http://stream.mcquack.net/33/index.m3u8
@@ -25581,7 +25581,7 @@ http://stream.mcquack.net/33/index.m3u8
 https://stream8.cinerama.uz/1431/index.m3u8
 #EXTINF:-1 [OLD],Almaty | Казахстан
 https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv
-#EXTINF:-1,QazSport | Казахстан
+#EXTINF:-1 [OLD],QazSport | Казахстан
 http://stream.mcquack.net/72/index.m3u8
 #EXTINF:-1 [OLD],Fix & Foxi (540p)
 https://live.omni3.pl/fixfoxide/index.m3u8?token=ebnk.xyz
@@ -25617,9 +25617,9 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1,RAZ 3
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
-#EXTINF:-1,Беларусь 24 (2) | Беларусь
+#EXTINF:-1 [OLD],Беларусь 24 (2) | Беларусь
 http://ott-7.sevstar.net/belarus24/index.m3u8
-#EXTINF:-1 tvg-shift="4",Енисей (3) | Красноярск
+#EXTINF:-1 tvg-shift="4" [OLD],Енисей (3) | Красноярск
 https://tshift-1.telecoma.tv/enisei/index.m3u8
 #EXTINF:-1 tvg-shift="0",Продвижение (2) | Астрахань
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
@@ -25667,7 +25667,7 @@ http://192.162.64.99:5100/play/a02k/index.m3u8
 http://102.129.186.182:81/nick/index.m3u8
 #EXTINF:-1 [OLD],Nick Jr. Asia HD (720p)
 http://58.8.186.128:10003/bysid/2330
-#EXTINF:-1,Доктор (3)
+#EXTINF:-1 [OLD],Доктор (3)
 http://45.11.139.43:8555/doctor/index.m3u8
 #EXTINF:-1 tvg-shift="3",Омск ТВ (2) | Омск
 https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518&scheme=https
@@ -25715,13 +25715,13 @@ http://89.33.29.115:8080/SET/index.m3u8
 http://89.33.29.115:8080/dorama_hd/index.m3u8
 #EXTINF:-1 [OLD],Киносемья (3)
 http://185.121.1.163:8083/Kinosemya/index.m3u8
-#EXTINF:-1,Дикая охота (2)
+#EXTINF:-1 [OLD],Дикая охота (2)
 http://stream.mcquack.net/274/index.m3u8
 #EXTINF:-1 [OLD],Мужской (3)
 http://89.33.29.115:8080/Muzhskoy/index.m3u8
 #EXTINF:-1 [OLD],Глазами туриста (3)
 http://89.33.29.115:8080/Glazami_turista_HD/index.m3u8
-#EXTINF:-1,QazSport (2) | Казахстан
+#EXTINF:-1 [OLD],QazSport (2) | Казахстан
 https://fs.uplink.kz/qazsport_hd/index.m3u8?token=onlinetv
 #EXTINF:-1,Detskiy (576p)
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
@@ -25757,7 +25757,7 @@ http://s7.merlive.am/ktoestkto/index.m3u8
 http://str2.iptvhd.ru:8080/Nat_Geo_Wild_HD/index.m3u8
 #EXTINF:-1 [OLD],National Geographic HD (1080p)
 http://str2.iptvhd.ru:8080/National_Geo_HD/index.m3u8
-#EXTINF:-1,viju+ Sport HD (1080p)
+#EXTINF:-1 [OLD],viju+ Sport HD (1080p)
 http://46.53.200.153:7777/play/a01l/index.m3u8
 #EXTINF:-1,Teleputeshestviya (576p)
 http://str2.iptvhd.ru:8080/Teleputeshestviya/index.m3u8
@@ -25845,7 +25845,7 @@ http://89.33.29.115:8080/Eda/index.m3u8
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1,Avatar (Germany)
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
-#EXTINF:-1,BabyFirst Brazil
+#EXTINF:-1 [OLD],BabyFirst Brazil
 https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8
 #EXTINF:-1,Bob Esponja Calca Quadrada (720p)
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
@@ -25887,9 +25887,9 @@ http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 [OLD],Disney Junior (United States) (720p)
 http://23.237.104.106:8080/USA_DISNEY_JUNIOR/index.m3u8
-#EXTINF:-1,Disney XD (Poland) (576p)
+#EXTINF:-1 [OLD],Disney XD (Poland) (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1,Disney XD (United States) (720p)
+#EXTINF:-1 [OLD],Disney XD (United States) (720p)
 http://89.187.179.148:826/1368/gXwiagaXda/1672
 #EXTINF:-1,EBS Kids (400p) [Not 24/7]
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
@@ -26493,7 +26493,7 @@ http://138.59.227.20:8000/play/a05t/index.m3u8
 https://s7.merlive.am/muztv/index.m3u8
 #EXTINF:-1,Матч! Футбол 3 (2)
 http://176.100.46.245:90/matchfootball3/index.m3u8
-#EXTINF:-1,Охота и рыбалка (4)
+#EXTINF:-1 [OLD],Охота и рыбалка (4)
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - M3U.SU / Турция 🇹🇷",25
 http://ibb-media4.ibb.gov.tr:1935/live/39.stream/chunklist.m3u8
@@ -26513,13 +26513,13 @@ http://111.88.7.92:8000/play/a00o/index.m3u8
 http://116.90.120.149:8000/play/a11j/index.m3u8
 #EXTINF:-1 tvg-id="yu",Плюс минус 16
 https://media.16pm.ru/live/index.m3u8
-#EXTINF:-1,Russian Extreme Ultra (1440p)
+#EXTINF:-1 [OLD],Russian Extreme Ultra (1440p)
 http://46.53.200.153:7777/play/test_krask1/index.m3u8
-#EXTINF:-1,Nash Kinopokaz HD (576p)
+#EXTINF:-1 [OLD],Nash Kinopokaz HD (576p)
 http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
-#EXTINF:-1,Europa Plus TV Belarus (576p)
+#EXTINF:-1 [OLD],Europa Plus TV Belarus (576p)
 http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
-#EXTINF:-1,Live Music Channel HD (1080p)
+#EXTINF:-1 [OLD],Live Music Channel HD (1080p)
 http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 29.РАЗВЛЕКАТЕЛЬНЫЕ 🤡",КФУ ТВ
 https://cdn.universmotri.ru/live/kfu.sdp/playlist.m3u8
@@ -26529,7 +26529,7 @@ http://103.151.60.162:2122/play/a018/index.m3u8?hls
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 [OLD],Nicktoons (France) (1080p)
 http://193.254.245.162/NICKELODEON/index.m3u8
-#EXTINF:-1,Bug-TV (1080p)
+#EXTINF:-1 [OLD],Bug-TV (1080p)
 http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
 #EXTINF:-1 [OLD],TV8 (Moldova)
 http://178.76.68.60:7442/7/mpegts
@@ -26613,11 +26613,11 @@ http://45.132.87.69:8080/cartoon_network/index.m3u8
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8
 #EXTINF:-1 [OLD],like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Animation;Kids",Cartoonito Asia (720p)
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-#EXTINF:-1,Disney Channel (Germany) (576p)
+#EXTINF:-1 [OLD],Disney Channel (Germany) (576p)
 https://s6.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 [OLD],like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Kids",Disney Channel (Netherlands) (360p)
 https://lb.iptvnetwork.net/ls28/10014/playlist.m3u8
-#EXTINF:-1,like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Entertainment;Kids",Veronica / Disney Jr. (360p)
+#EXTINF:-1 [OLD],like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Entertainment;Kids",Veronica / Disney Jr. (360p)
 https://lb.iptvnetwork.net/ls28/10011/playlist.m3u8
 #EXTINF:-1,312 Kino (406p)
 http://176.126.166.43:1935/live/312kino/playlist.m3u8
@@ -26669,7 +26669,7 @@ https://kinowalk.hopto.org/ostorozhnomodern2_live
 https://kinowalk.hopto.org/ddator_live
 #EXTINF:-1,MAX
 https://kinowalk.hopto.org/maximum_live
-#EXTINF:-1,NEZABUDKA
+#EXTINF:-1 [OLD],NEZABUDKA
 https://kinowalk.hopto.org/nezabudka_live
 #EXTINF:-1,FRXNKL1N
 https://kinowalk.hopto.org/frxnkl1n_live
@@ -26679,7 +26679,7 @@ https://kinowalk.hopto.org/skladfilm_live
 https://kinowalk.hopto.org/re_boot_live
 #EXTINF:-1,1st_witch
 https://kinowalk.hopto.org/witch_live
-#EXTINF:-1,film4khdLIVE
+#EXTINF:-1 [OLD],film4khdLIVE
 https://kinowalk.hopto.org/film4khdclub_live
 #EXTINF:-1,Эра VHS
 https://kinowalk.hopto.org/vhs90s_live
@@ -26695,7 +26695,7 @@ https://kinowalk.hopto.org/durkalive_live
 https://kinowalk.hopto.org/kirafreak_live
 #EXTINF:-1 [OLD],Dimpon
 http://kinowalk.hopto.org/dimpon_live
-#EXTINF:-1,HGTN
+#EXTINF:-1 [OLD],HGTN
 https://v2.catcast.tv/content/34251/index.m3u8
 #EXTINF:-1 [OLD],Quadro (2160p)
 http://57.128.231.171:8080/316/index.m3u8
@@ -26750,7 +26750,7 @@ http://92.114.85.87:8009/play/a006/index.m3u8
 #EXTINF:-1 [OLD],TVP ABC (576i)
 http://92.114.85.87:8002/play/a00b/index.m3u8
 #EXTINF:-1,Shanson TV SD (576p)
-http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
+http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1,O! International (720p)
 http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
 #EXTINF:-1 [OLD],Cartoon Network Latin America Brazil (720p)
@@ -26829,7 +26829,7 @@ http://91.224.16.9:7779/Oplot_2/index.m3u8
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 #EXTINF:-1,Cartoonito HD (720p)
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
-#EXTINF:-1,Disney Channel (Germany) HD
+#EXTINF:-1 [OLD],Disney Channel (Germany) HD
 http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
 #EXTINF:-1 [OLD],Disney XD (United States) (1080p)
 http://89.187.179.148:826/1368/gXwiagaXda/1672
@@ -27029,7 +27029,7 @@ http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
 #EXTINF:-1,Nicktoons (France) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
-#EXTINF:-1,Boing (Spain) (1080p)
+#EXTINF:-1 [OLD],Boing (Spain) (1080p)
 http://90.170.214.40:9700/stream/avatel/boing/master.m3u8
 #EXTINF:-1,Cartoon Network (Japan) HD
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -27049,7 +27049,7 @@ https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist
 https://streaming.televizor-24-tochka.ru/live/618.m3u8
 #EXTINF:-1,Первый Республиканский (576p)
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
-#EXTINF:-1,Nickelodeon (Spain) HD (1080p)
+#EXTINF:-1 [OLD],Nickelodeon (Spain) HD (1080p)
 http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8
 #EXTINF:-1,Super! (720p)
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
@@ -27347,7 +27347,7 @@ https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yD
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 [OLD],КХЛ KHL (2)
 http://176.118.197.101/KHL/index.m3u8
-#EXTINF:-1,QazSport (3) | Казахстан
+#EXTINF:-1 [OLD],QazSport (3) | Казахстан
 https://fs.uplink.kz/qazsport_hd/index.m3u8?token=onlinetv2
 #EXTINF:-1,Telecafe (1080p)
 https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8
@@ -27379,6 +27379,44 @@ https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
 https://stream.smotrim.ru/hls3/fasttv08/playlist_1.m3u8
 #EXTINF:-1,100% Ток-шоу
 https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
+#EXTINF:-1,DTR ZONA 1 SD
+https://kino-stream.online/hls/DTRZONA1.m3u8
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 40.𝕄𝕦𝕤𝕚𝕔 🇷🇺",DTR MUSIC 1 SD
+https://kino-stream.online/hls/DTRMUSIC1.m3u8
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",DTR Zona 2 (720p)
+https://kino-stream.online/hls/DTRZONA2.m3u8
+#EXTINF:-1,Disney TV (576p)
+https://s6.hopslan.com/disneyX/index.m3u8
+#EXTINF:-1,Nizhniy Novgorod 24 (720p) [Not 24/7]
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+#EXTINF:-1,Vostok 24 [Geo-blocked]
+http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
+#EXTINF:-1,Фильмы и сериалы
+https://kinowalk.hopto.org/id582512126_live
+#EXTINF:-1,Romeo
+https://kinowalk.hopto.org/romeovideo_live
+#EXTINF:-1,Егор Егорыч
+https://kinowalk.hopto.org/yegor_yegorych_live
+#EXTINF:-1,BOH
+https://kinowalk.hopto.org/boh_music_live
+#EXTINF:-1,LifeZ
+https://kinowalk.hopto.org/zhekos_live
+#EXTINF:-1,МилаШ
+https://kinowalk.hopto.org/milah_live
+#EXTINF:-1,NeoVision
+https://kinowalk.hopto.org/neovisiontv_live
+#EXTINF:-1,Tyty
+https://kinowalk.hopto.org/tytytv_live
+#EXTINF:-1,FilmsSerialsEveryDay
+https://kinowalk.hopto.org/filmsserialseveryday_live
+#EXTINF:-1,VHS Store
+https://kinowalk.hopto.org/channel36774366_live
+#EXTINF:-1,Паранормальный архив
+https://kinowalk.hopto.org/paranormal404_live
+#EXTINF:-1,Все в одном
+https://kinowalk.hopto.org/vb-all-in-one_live
+#EXTINF:-1 tvg-id="ntv" tvg-shift="0",ННТВ (2) | Нижегородская область
+https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=3gXZnzCU0PlAynGXw7urtg&e=2096112146&scheme=https
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
