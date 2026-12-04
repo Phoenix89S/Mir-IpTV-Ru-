@@ -22575,7 +22575,7 @@ https://adpnetworkhd-cmd.github.io/iptv/BoltRussia.m3u8
 http://176.118.197.101/Che/index.m3u8
 #EXTINF:-1 [OLD],CuriosityStream (1080p)
 https://adpnetworkhd-cmd.github.io/iptv/CuriosityStream.m3u8
-#EXTINF:-1,Detski mir (576p)
+#EXTINF:-1 [OLD],Detski mir (576p)
 http://s7.merlive.am/DetskiMir/index.m3u8
 #EXTINF:-1 [OLD],Dialogi o rybalke (1080p)
 https://adpnetworkhd-cmd.github.io/iptv/DialogiORybalke.m3u8
@@ -26553,7 +26553,7 @@ http://tvsen7.aynascope.net/nicklodean/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1,TNT (Russia) (576p)
 http://31.148.5.241/kanal_19/index.m3u8
-#EXTINF:-1,Cartoon Network Latin America South Pacific (576p)
+#EXTINF:-1 [OLD],Cartoon Network Latin America South Pacific (576p)
 http://45.167.1.138:8000/play/a00w
 #EXTINF:-1 [OLD],Cartoon Network Latin America Brazil (720p) [Geo-blocked]
 http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
@@ -27307,7 +27307,7 @@ http://s7.merlive.am/Kinomix/index.m3u8
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 #EXTINF:-1,KTOKUDA (576p)
 http://s7.merlive.am/ktokuda/index.m3u8
-#EXTINF:-1,Mult HD (576p)
+#EXTINF:-1 [OLD],Mult HD (576p)
 http://s7.merlive.am/Mult/index.m3u8
 #EXTINF:-1,NTV Stil zhizn (576p)
 http://s7.merlive.am/ntvstil/index.m3u8
@@ -27325,7 +27325,7 @@ http://s7.merlive.am/HDLife/index.m3u8
 http://s7.merlive.am/Zvezda/index.m3u8
 #EXTINF:-1,Cartoon Network Asia Vietnam (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.16:8070
-#EXTINF:-1,Cartoon Network CEE Russia (576p)
+#EXTINF:-1 [OLD],Cartoon Network CEE Russia (576p)
 http://s7.merlive.am/CartoonNetwork/index.m3u8
 #EXTINF:-1,Cartoon Network Western Europe Portugal (1080p)
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
@@ -27387,9 +27387,9 @@ https://kino-stream.online/hls/DTRMUSIC1.m3u8
 https://kino-stream.online/hls/DTRZONA2.m3u8
 #EXTINF:-1,Disney TV (576p)
 https://s6.hopslan.com/disneyX/index.m3u8
-#EXTINF:-1,Nizhniy Novgorod 24 (720p) [Not 24/7]
+#EXTINF:-1 [OLD],Nizhniy Novgorod 24 (720p) [Not 24/7]
 https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
-#EXTINF:-1,Vostok 24 [Geo-blocked]
+#EXTINF:-1 [OLD],Vostok 24 [Geo-blocked]
 http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
 #EXTINF:-1,Фильмы и сериалы
 https://kinowalk.hopto.org/id582512126_live
@@ -27419,6 +27419,38 @@ https://kinowalk.hopto.org/vb-all-in-one_live
 https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=3gXZnzCU0PlAynGXw7urtg&e=2096112146&scheme=https
 #EXTINF:-1,Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1,like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Animation;Kids",Cartoon Network Latin America South Pacific (1080p)
+https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
+#EXTINF:-1,Cartoonito CEE Romania (576i)
+https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
+#EXTINF:-1,Disney Junior (Romania) (576i)
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
+#EXTINF:-1,Minimax (Romania) (576i)
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
+#EXTINF:-1,Arktika 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
+#EXTINF:-1,Bashkortostan 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
+#EXTINF:-1,Kavkaz 24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
+#EXTINF:-1,Nizhniy Novgorod 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
+#EXTINF:-1,Patefona TV (720p)
+https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1,Samara 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
+#EXTINF:-1,Sibir 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
+#EXTINF:-1,Sibir 24 KYA (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
+#EXTINF:-1,Ural 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
+#EXTINF:-1,Volgograd 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
+#EXTINF:-1,Vostok 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
+#EXTINF:-1,Zapad 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
