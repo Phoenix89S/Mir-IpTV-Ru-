@@ -5338,7 +5338,7 @@ http://5.188.159.128:8070/rutv/index.m3u8
 #EXTINF:-1,RU.TV (1080p)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1,RU.TV (576p)
-http://s7.merlive.am/RUTV/index.m3u8
+http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 [OLD],RU.TV (720p)
 https://rutvkids.ru/live/efir/index.m3u8
 #EXTINF:-1,RU.TV Kids (720p)
@@ -25745,8 +25745,8 @@ http://176.118.197.101/Illuzion+/index.m3u8
 http://str2.iptvhd.ru:8080/360TuneBox/index.m3u8
 #EXTINF:-1 [OLD],Bollywood (576p)
 http://str2.iptvhd.ru:8080/bollywood/index.m3u8
-#EXTINF:-1 [OLD],Bollywood HD (1080p)
-http://str2.iptvhd.ru:8080/Bollywood_HD/index.m3u8
+#EXTINF:-1,Bollywood HD (1080p)
+http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 [OLD],Extreme Sports Channel HD (1080p)
 http://str2.iptvhd.ru:8080/Extreme_Sports/index.m3u8
 #EXTINF:-1,Glazami Turista (1080p)
@@ -26413,7 +26413,7 @@ http://05cea6e8.ucomist.net/iptv/VK7YCHHWNDD8XC/15230/index.m3u8
 https://vodcdn.bamboo-cloud.com/livehls/6a9f89be0630445532152563/master.m3u8
 #EXTINF:-1 [OLD],S KPop! (480p)
 https://vodcdn.bamboo-cloud.com/livehls/6aac8803063044569e156563/master.m3u8
-#EXTINF:-1,Yalta TV (480p) [Geo-blocked]
+#EXTINF:-1 [OLD],Yalta TV (480p) [Geo-blocked]
 http://195.26.83.96:7029/play/a006
 #EXTINF:-1,Channel 8 International (576p) [Geo-blocked]
 http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
