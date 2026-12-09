@@ -189,85 +189,81 @@ http://cdn2.ntv.ru/th_serial/playlist.m3u8
 http://cdn2.ntv.ru/th_hit/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://iptvx.one/picons/ntv-style.png" group-title="Хобби и увлечения",4.1.29 НТВ Стиль
 http://cdn2.ntv.ru/th_style/playlist.m3u8
-#EXTINF:-1 tvg-name="НТВ Сериал" group-title="Фильмовые-тест",4.1.30 НТВ Сериал
-http://s2.00x00.es/10154/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НТВ Хит" group-title="Фильмовые-тест",4.1.31 НТВ Хит
-http://s2.00x00.es/10155/index.m3u8?token=0C0BB8C458E3
-#EXTINF:0,4.1.32 НТВ (+2)
+#EXTINF:0,4.1.30 НТВ (+2)
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/713/index.m3u8
-#EXTINF:0,4.1.33 НТВ‑ХИТ
+#EXTINF:0,4.1.31 НТВ‑ХИТ
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/741/index.m3u8
-#EXTINF:0,4.1.34 НТВ Сериал
+#EXTINF:0,4.1.32 НТВ Сериал
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/744/index.m3u8
-#EXTINF:0,4.1.35 НТВ Стиль
+#EXTINF:0,4.1.33 НТВ Стиль
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/745/index.m3u8
-#EXTINF:0,4.1.36 НТВ
+#EXTINF:0,4.1.34 НТВ
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/501/index.m3u8
-#EXTINF:0,4.1.37 НТВ Право
+#EXTINF:0,4.1.35 НТВ Право
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/743/index.m3u8
-#EXTINF:0,4.1.38 НТВ HD
+#EXTINF:0,4.1.36 НТВ HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/213/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl1" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.39 НТВ +1
+#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl1" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.37 НТВ +1
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.40 НТВ +2
+#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.38 НТВ +2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_2/variant.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.41 НТВ +4
+#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.39 НТВ +4
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_4/variant.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.42 НТВ +7
+#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",4.1.40 НТВ +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="ntv-xit" tvg-logo="https://ngrch.github.io/iptv/logos/ntv_hit.png",4.1.43 НТВ Хит
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="ntv-xit" tvg-logo="https://ngrch.github.io/iptv/logos/ntv_hit.png",4.1.41 НТВ Хит
 https://cdn.ntv.ru/th_hit/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы",4.1.44 НТВ Сериал
+#EXTINF:-1 group-title="Кино и сериалы",4.1.42 НТВ Сериал
 https://cdn.ntv.ru/th_serial/index.m3u8
-#EXTINF:-1 group-title="Познавательные",4.1.45 НТВ Стиль жизни
+#EXTINF:-1 group-title="Познавательные",4.1.43 НТВ Стиль жизни
 https://cdn.ntv.ru/th_style/index.m3u8
-#EXTINF:-1 group-title="Информационные",4.1.46 НТВ Право
+#EXTINF:-1 group-title="Информационные",4.1.44 НТВ Право
 https://cdn.ntv.ru/th_pravo/index.m3u8
-#EXTINF:-1 group-title="Региональные",4.1.47 ННТВ | Нижегородская область
+#EXTINF:-1 group-title="Региональные",4.1.45 ННТВ | Нижегородская область
 https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
-#EXTINF:0 group-title="Общероссийские",4.1.48 НТВ
+#EXTINF:0 group-title="Общероссийские",4.1.46 НТВ
 http://s05.wsbof.com/ntv/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Общероссийские",4.1.49 НТВ HD
+#EXTINF:0 group-title="Общероссийские",4.1.47 НТВ HD
 http://s05.wsbof.com/ntv-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Общероссийские",4.1.50 НТВ Мир
+#EXTINF:0 group-title="Общероссийские",4.1.48 НТВ Мир
 http://s05.wsbof.com/ntv-mir/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Кино",4.1.51 НТВ Хит
+#EXTINF:0 group-title="Кино",4.1.49 НТВ Хит
 http://s05.wsbof.com/ntv-hit/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Кино",4.1.52 НТВ Сериал
+#EXTINF:0 group-title="Кино",4.1.50 НТВ Сериал
 http://s05.wsbof.com/ntv-serial/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Познавательные",4.1.53 НТВ Стиль
+#EXTINF:0 group-title="Познавательные",4.1.51 НТВ Стиль
 http://s05.wsbof.com/ntv-style/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Россия +2ч",4.1.54 НТВ (+2)
+#EXTINF:0 group-title="Россия +2ч",4.1.52 НТВ (+2)
 http://s05.wsbof.com/ntv-plus-2/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Россия +4ч",4.1.55 НТВ (+4)
+#EXTINF:0 group-title="Россия +4ч",4.1.53 НТВ (+4)
 http://s05.wsbof.com/ntv-plus-4/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Россия +7ч",4.1.56 НТВ (+7)
+#EXTINF:0 group-title="Россия +7ч",4.1.54 НТВ (+7)
 http://s05.wsbof.com/ntv-plus-7/mpegts?token=a0ac444f
-#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/162.png" group-title="Общественные",4.1.57 НТВ HD
+#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/162.png" group-title="Общественные",4.1.55 НТВ HD
 http://cdn.ntv.ru/ntv0_hd/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2041.png" group-title="Русский кинозал",4.1.58 НТВ Хит
+#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2041.png" group-title="Русский кинозал",4.1.56 НТВ Хит
 http://cdn.ntv.ru/th_hit/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/1755.png" group-title="Хобби и увлечения",4.1.59 НТВ Стиль
+#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/1755.png" group-title="Хобби и увлечения",4.1.57 НТВ Стиль
 http://dmi3y-tv.ru/hls/CH_NTVSTIL.m3u8
-#EXTINF:-1 ,4.1.60 НТВ HD
+#EXTINF:-1 ,4.1.58 НТВ HD
 https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.61 НТВ HD
+#EXTINF:-1 ,4.1.59 НТВ HD
 https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.62 НТВ +1
+#EXTINF:-1 ,4.1.60 НТВ +1
 https://cdn.ntv.ru/ntv1/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.63 НТВ +2
+#EXTINF:-1 ,4.1.61 НТВ +2
 https://cdn.ntv.ru/ntv2/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.64 НТВ +4
+#EXTINF:-1 ,4.1.62 НТВ +4
 https://cdn.ntv.ru/ntv4/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.65 НТВ +7
+#EXTINF:-1 ,4.1.63 НТВ +7
 https://cdn.ntv.ru/ntv7/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.66 НТВ Хит
+#EXTINF:-1 ,4.1.64 НТВ Хит
 https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.67 НТВ Сериал
+#EXTINF:-1 ,4.1.65 НТВ Сериал
 https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.68 НТВ Право
+#EXTINF:-1 ,4.1.66 НТВ Право
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 ,4.1.69 НТВ Стиль
+#EXTINF:-1 ,4.1.67 НТВ Стиль
 https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="1HDMusicTelevision.ru@HD",1HD Music Television (1080p)
 http://176.118.197.101/1HD/index.m3u8
@@ -3399,112 +3395,8 @@ http://rusradio.hostingradio.ru/rusradio96.aacp
 http://hitfm.hostingradio.ru/hitfm128.mp3
 #EXTINF:-1 tvg-id="yumor-fm" tvg-logo="https://iptvx.one/picons/yumor-fm.png" group-title="Радио",Юмор FM
 https://pub0301.101.ru:8443/stream/air/mp3/256/102
-#EXTINF:-1,🛠🚦05.12.2026|08-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🛠🚦09.12.2026|10-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Mega
-https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Рыбалка
-http://iptv.prosto.tv:7000/ch344/video.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Motorvision TV
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя планета HD
-http://185.46.16.239:8000/Planeta_HD
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Доктор
-http://185.46.16.239:8000/Doktor
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая планета
-http://185.46.16.239:8000/Zhivaya_Planeta
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0
-http://185.46.16.239:8000/Nauka_2.0
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
-http://178.134.1.158:8081/nauka/index.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",RTG TV
-http://178.124.153.123:44400/rtg
-#EXTINF:-1 group-title="Tест-17-08",Navo
-http://185.121.1.163:8083/Navo/index.m3u8
-#EXTINF:-1 tvg-id="The Explorers" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/The%20Explorers.png" catchup-days="0", The Explorers
-https://live.uspeh.my/9486/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="TERRA" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/TERRA%20HD.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8078/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", TERRA
-https://live.uspeh.my/8078/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Нано HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D0%BD%D0%BE%20%D0%A2%D0%92.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8181/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Нано HD
-https://live.uspeh.my/8181/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Т24" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%A224%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8196/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Т24
-https://live.uspeh.my/8196/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="TLC" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/TLC%20DE.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8060/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", TLC
-https://live.uspeh.my/8060/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="viju Explore HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Viasat%20Explore.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8085/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", viju Explore HD
-https://live.uspeh.my/8085/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="viju Nature HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Viju%20Nature%20HD.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8087/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", viju Nature HD
-https://live.uspeh.my/8087/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Моя Планета" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%BE%D1%8F%20%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8154/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Моя Планета
-https://live.uspeh.my/8154/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Da Vinci" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Da%20Vinci%20Kids%20PL.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8088/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Da Vinci
-https://live.uspeh.my/8088/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="English Class HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/English%20Club%20TV%20HD%20Orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8208/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", English Class HD
-https://live.uspeh.my/8208/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="GoldLine Civilizations HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/9500.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9500/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", GoldLine Civilizations HD
-https://live.uspeh.my/9500/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Усадьба" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8017/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Усадьба
-https://live.uspeh.my/8017/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="ЕДА" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B4%D0%B0.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8140/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", ЕДА
-https://live.uspeh.my/8140/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Travel+Adventure HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Travel+Adventure%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8170/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Travel+Adventure HD
-https://live.uspeh.my/8170/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Travel Channel" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Travel%20Channel%20EN.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8083/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Travel Channel
-https://live.uspeh.my/8083/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Travel Channel HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Travel%20Channel%20HD%20RO.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8315/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Travel Channel HD
-https://live.uspeh.my/8315/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Russian Travel Guide" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/RTG%20TV%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8151/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Russian Travel Guide
-https://live.uspeh.my/8151/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Russian Travel Guide HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/RTG%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8173/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Russian Travel Guide HD
-https://live.uspeh.my/8173/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Домашние животные" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B5%20%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D0%B5%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8081/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Домашние животные
-https://live.uspeh.my/8081/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="БОБЁР" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BE%D0%B1%D1%91%D1%80.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8172/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", БОБЁР
-https://live.uspeh.my/8172/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Animal Planet" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Animal%20Planet%20HD.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8075/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Animal Planet
-https://live.uspeh.my/8075/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Animal Planet HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Animal%20Planet%20HD%20DE.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8167/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Animal Planet HD
-https://live.uspeh.my/8167/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Дикий" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B8%D0%B9%20orig.png" catchup-days="0", Дикий
-https://live.uspeh.my/9205/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Дикая охота HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B0%D1%8F%20%D0%BE%D1%85%D0%BE%D1%82%D0%B0%20HD%20orig.png" catchup-days="0", Дикая охота HD
-https://live.uspeh.my/9206/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Охота и Рыбалка" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%B0%20%D0%B8%20%D1%80%D1%8B%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8065/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Охота и Рыбалка
-https://live.uspeh.my/8065/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Охотник и рыболов HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%20%D0%B8%20%D0%A0%D1%8B%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8183/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Охотник и рыболов HD
-https://live.uspeh.my/8183/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Авто Плюс" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%90%D0%B2%D1%82%D0%BE%20%D0%9F%D0%BB%D1%8E%D1%81%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8095/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Авто Плюс
-https://live.uspeh.my/8095/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Наука" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%83%D0%BA%D0%B0%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8104/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Наука
-https://live.uspeh.my/8104/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Океан HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/OCEAN-TV.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8069/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Океан HD
-https://live.uspeh.my/8069/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Discovery Channel" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/DISCOVERY%20CHANNEL%20HD%20IL.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8076/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Discovery Channel
-https://live.uspeh.my/8076/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Discovery Channel HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Canal%20Discovery%20HD%20PL.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8180/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Discovery Channel HD
-https://live.uspeh.my/8180/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Investigation Discovery" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Investigation%20Discovery%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8074/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Investigation Discovery
-https://live.uspeh.my/8074/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="National Geographic" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/National%20Geographic%20HD%2050.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8080/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", National Geographic
-https://live.uspeh.my/8080/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="National Geographic HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/[magenta]%20National%20Geographic.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8176/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", National Geographic HD
-https://live.uspeh.my/8176/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="National Geographic Wild" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/NAT%20GEO%20WILD%20IL.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8079/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", National Geographic Wild
-https://live.uspeh.my/8079/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="National Geographic Wild HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Nat%20Geo%20Wild%20HD%20RO.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8188/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", National Geographic Wild HD
-https://live.uspeh.my/8188/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Совершенно Секретно" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8073/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Совершенно Секретно
-https://live.uspeh.my/8073/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="History International" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/History%20Channel%20HD%20TR.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8356/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", History International
-https://live.uspeh.my/8356/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="History 2 HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/HISTORY%202%20HD%20SE.png" catchup-days="0", History 2 HD
-https://live.uspeh.my/9226/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="viju History HD" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/Viju%20History%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8086/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", viju History HD
-https://live.uspeh.my/8086/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Здоровое ТВ" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%A2%D0%92%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8127/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Здоровое ТВ
-https://live.uspeh.my/8127/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Доктор" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8214/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", Доктор
-https://live.uspeh.my/8214/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="KINO ZAL",Ласкаво просимо до капкану|2013|Бойовик|Кримінал|Трилер|Велика Британія|США
 https://jk19ocmjeoyql3tj.ashdi.vip/content/stream/new/welcome_to_the_punch_2013_bdremux_1080p_163476/hls/1080/index.m3u8
 #EXTINF:-1 group-title="KINO ZAL",Машина війни 2026|Велика Британія|Австралія|Нова Зеландія|США|екшн|фантастика|трилер
@@ -8577,6 +8469,24 @@ https://edge1.socialsmart.tv/tv1/bant1/chunks.m3u8
 https://mc1.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
 #EXTINF:-1 group-title="Турция 🇹🇷",UR FANATiK TV YEDEK
 https://edge1.socialsmart.tv/urfanatiktv/bant1/chunks.m3u8
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Mega
+https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Рыбалка
+http://iptv.prosto.tv:7000/ch344/video.m3u8
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Motorvision TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя планета HD
+http://185.46.16.239:8000/Planeta_HD
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Доктор
+http://185.46.16.239:8000/Doktor
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая планета
+http://185.46.16.239:8000/Zhivaya_Planeta
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0
+http://185.46.16.239:8000/Nauka_2.0
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
+http://178.134.1.158:8081/nauka/index.m3u8
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",RTG TV
+http://178.124.153.123:44400/rtg
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
 #EXTINF:-1 group-title="SPORT 🏆", Суспільне Київ
@@ -9305,6 +9215,8 @@ https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", Капучино TV
 http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
+#EXTINF:-1 group-title="Tест-17-08",Navo
+http://185.121.1.163:8083/Navo/index.m3u8
 #EXTINF:-1 group-title="Армения test🇦🇲",VIJU TV 1000 HD
 http://91.205.196.7:8000/play/a02j
 #EXTINF:-1 group-title="Армения test🇦🇲",КИНОМИКС HD
@@ -9507,756 +9419,94 @@ http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&
 http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Datacamp Limited",VIP Serial HD
 http://185.76.10.53:8080/srv5/vip_serial_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 tvg-name="Перший HD" group-title="Україна-27.11",Перший HD
-http://s2.00x00.es/10600/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Інтер HD" group-title="Україна-27.11",Інтер HD
-http://s2.00x00.es/10601/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="1+1 Марафон HD" group-title="Україна-27.11",1+1 Марафон HD
-http://s2.00x00.es/10602/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="1+1 Марафон" group-title="Україна-27.11",1+1 Марафон
-http://s2.00x00.es/10603/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="1+1 Міжнародний" group-title="Україна-27.11",1+1 Міжнародний
-http://s2.00x00.es/10604/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ICTV2" group-title="Україна-27.11",TV2
-http://s2.00x00.es/10607/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Новий канал HD" group-title="Україна-27.11",Канал HD
-http://s2.00x00.es/10608/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Новий канал" group-title="Україна-27.11",Kанал
-http://s2.00x00.es/10609/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ТЕТ HD" group-title="Україна-27.11",ТЕТ HD
-http://s2.00x00.es/10610/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Enter-фильм HD" group-title="Україна-27.11",Enter-фильм HD
-http://s2.00x00.es/10611/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="СТБ HD" group-title="Україна-27.11",ТБ HD
-http://s2.00x00.es/10612/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="СТБ" group-title="Україна-27.11",ТБ
-http://s2.00x00.es/10613/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="RAZ1" group-title="Україна-27.11",RAZ1
-http://s2.00x00.es/10614/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Суспільне Київ HD" group-title="Україна-27.11",Суспільне Київ HD
-http://s2.00x00.es/10615/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="2+2 HD" group-title="Україна-27.11",2+2 HD
-http://s2.00x00.es/10616/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="1+1 Україна" group-title="Україна-27.11",1+1 Україна
-http://s2.00x00.es/10617/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НТН HD" group-title="Україна-27.11",НТН HD
-http://s2.00x00.es/10618/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мега HD" group-title="Україна-27.11",Мега HD
-http://s2.00x00.es/10619/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="КИЇВ 24 News" group-title="Україна-27.11",КИЇВ 24 News
-http://s2.00x00.es/10620/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Інтер+ HD" group-title="Україна-27.11",Інтер+ HD
-http://s2.00x00.es/10621/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Уніан Серіал HD" group-title="Україна-27.11",Уніан Серіал HD
-http://s2.00x00.es/10622/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="К1 HD" group-title="Україна-27.11",К1 HD
-http://s2.00x00.es/10623/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="К2 HD" group-title="Україна-27.11",К2 HD
-http://s2.00x00.es/10624/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НТК Коломия" group-title="Україна-27.11",НТК Коломия
-http://s2.00x00.es/10625/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кус-кус HD" group-title="Україна-27.11",Кус-кус HD
-http://s2.00x00.es/10626/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дача HD" group-title="Україна-27.11",Дача HD
-http://s2.00x00.es/10627/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Бігуді" group-title="Україна-27.11",Бігуді
-http://s2.00x00.es/10628/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="RAZ 3" group-title="Україна-27.11",RAZ 3
-http://s2.00x00.es/10629/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Перший автомобільний" group-title="Україна-27.11",Перший автомобільний
-http://s2.00x00.es/10630/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="24 новини" group-title="Україна-27.11",24 новини
-http://s2.00x00.es/10631/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="5 канал" group-title="Україна-27.11",5 канал
-http://s2.00x00.es/10632/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ПлюсПлюс HD" group-title="Україна-27.11",ПлюсПлюс HD
-http://s2.00x00.es/10633/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ПлюсПлюс" group-title="Україна-27.11",ПлюсПлюс
-http://s2.00x00.es/10634/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="11 канал Дніпро" group-title="Україна-27.11",11 канал Дніпро
-http://s2.00x00.es/10635/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Film.Ua Drama" group-title="Україна-27.11",Film.Ua Drama
-http://s2.00x00.es/10636/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Сонце" group-title="Україна-27.11",Сонце
-http://s2.00x00.es/10637/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Рада" group-title="Україна-27.11",Рада
-http://s2.00x00.es/10638/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Піксель HD" group-title="Україна-27.11",Піксель HD
-http://s2.00x00.es/10639/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Піксель" group-title="Україна-27.11",Піксель
-http://s2.00x00.es/10640/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Прямий HD" group-title="Україна-27.11",Прямий HD
-http://s2.00x00.es/10641/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Конкурент. Волинь" group-title="Україна-27.11",Конкурент. Волинь
-http://s2.00x00.es/10642/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Еспресо TV" group-title="Україна-27.11",Еспресо TV
-http://s2.00x00.es/10643/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Оце" group-title="Україна-27.11",Оце
-http://s2.00x00.es/10644/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="FreeДом" group-title="Україна-27.11",FreeДом
-http://s2.00x00.es/10645/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="МТМ (Запоріжжя)" group-title="Україна-27.11",МТМ (Запоріжжя)
-http://s2.00x00.es/10646/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Світло" group-title="Україна-27.11",Світло
-http://s2.00x00.es/10647/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Перший міський (Одеса)" group-title="Україна-27.11",Перший міський (Одеса)
-http://s2.00x00.es/10648/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Перший Західний" group-title="Україна-27.11",Перший Західний
-http://s2.00x00.es/10649/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kinoshka Ukraine HD" group-title="Україна-27.11",Kinoshka Ukraine HD
-http://s2.00x00.es/10650/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ТРК Київ" group-title="Україна-27.11",ТРК Київ
-http://s2.00x00.es/10651/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Comedy Central" group-title="Україна-27.11",Comedy Central
-http://s2.00x00.es/10652/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cine+" group-title="Україна-27.11",Cine+
-http://s2.00x00.es/10653/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cine+ Hit HD" group-title="Україна-27.11",Cine+ Hit HD
-http://s2.00x00.es/10654/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cine+ Legend" group-title="Україна-27.11",Cine+ Legend
-http://s2.00x00.es/10655/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cine+ Kids" group-title="Україна-27.11",Cine+ Kids
-http://s2.00x00.es/10656/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CPS Fresh UA" group-title="Україна-27.11",CPS Fresh UA
-http://s2.00x00.es/10657/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Ми - Україна" group-title="Україна-27.11",Ми - Україна
-http://s2.00x00.es/10658/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Сварожичи" group-title="Україна-27.11",Сварожичи
-http://s2.00x00.es/10659/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="AMC" group-title="Україна-27.11",AMC
-http://s2.00x00.es/10663/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="СІМЕЙНІ МЕЛОДРАМИ" group-title="Україна-27.11",СІМЕЙНІ МЕЛОДРАМИ
-http://s2.00x00.es/10664/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NIKI Junior" group-title="Україна-27.11",NIKI Junior
-http://s2.00x00.es/10665/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NIKI Kids" group-title="Україна-27.11",NIKI Kids
-http://s2.00x00.es/10666/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Super +" group-title="Україна-27.11",Super +
-http://s2.00x00.es/10667/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Твоє Кіно Hit HD" group-title="Україна-27.11",Твоє Кіно Hit HD
-http://s2.00x00.es/10668/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Твоє Кіно Action HD" group-title="Україна-27.11",Твоє Кіно Action HD
-http://s2.00x00.es/10669/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Твоє Кіно Relax HD" group-title="Україна-27.11",Твоє Кіно Relax HD
-http://s2.00x00.es/10670/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ТВІЙ СЕРІАЛ" group-title="Україна-27.11",ТВІЙ СЕРІАЛ
-http://s2.00x00.es/10671/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="RAZ 2" group-title="Україна-27.11",RAZ 2
-http://s2.00x00.es/10672/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ProKino HD" group-title="Україна-27.11",ProKino HD
-http://s2.00x00.es/10673/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KinoKazka" group-title="Україна-27.11",KinoKazka
-http://s2.00x00.es/10674/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kino Comedy HD" group-title="Україна-27.11",Kino Comedy HD
-http://s2.00x00.es/10676/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НАШЕ Ретро HD" group-title="Україна-27.11",НАШЕ Ретро HD
-http://s2.00x00.es/20927/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НАШЕ Music HD" group-title="Україна-27.11",НАШЕ Music HD
-http://s2.00x00.es/20928/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Сонце+" group-title="Україна-27.11",Сонце+
-http://s2.00x00.es/20929/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Ми Україна+ HD" group-title="Україна-27.11",Ми Україна+ HD
-http://s2.00x00.es/20930/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ДІМ HD" group-title="Україна-27.11",ДІМ HD
-http://s2.00x00.es/20931/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Масон ТВ" group-title="Україна-27.11",Масон ТВ
-http://s2.00x00.es/20932/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eco TV" group-title="Україна-27.11",Eco TV
-http://s2.00x00.es/20933/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Світ+" group-title="Україна-27.11",Світ+
-http://s2.00x00.es/20934/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="One Planet" group-title="Україна-27.11",One Planet
-http://s2.00x00.es/20935/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="UTravel" group-title="Україна-27.11",UTravel
-http://s2.00x00.es/20936/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Суспільне Культура HD" group-title="Україна-27.11",Суспільне Культура HD
-http://s2.00x00.es/20937/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Фронт HD" group-title="Україна-27.11",Фронт HD
-http://s2.00x00.es/20938/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Армія ТВ" group-title="Україна-27.11",Армія ТВ
-http://s2.00x00.es/20939/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Музвар" group-title="Україна-27.11",Музвар
-http://s2.00x00.es/20940/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ЕТНО канал HD" group-title="Україна-27.11",ЕТНО канал HD
-http://s2.00x00.es/20941/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="36.6" group-title="Україна-27.11",36.6
-http://s2.00x00.es/20942/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Зоосвіт" group-title="Україна-27.11",Зоосвіт
-http://s2.00x00.es/20943/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="InRating HD" group-title="Україна-27.11",InRating HD
-http://s2.00x00.es/20944/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="6 соток HD" group-title="Україна-27.11",6 соток HD
-http://s2.00x00.es/20945/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Бікіні" group-title="Україна-27.11",Бікіні
-http://s2.00x00.es/20946/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="UA Fashion TV" group-title="Україна-27.11",UA Fashion TV
-http://s2.00x00.es/20947/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Закон ТБ" group-title="Україна-27.11",Закон ТБ
-http://s2.00x00.es/20948/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Zoom HD" group-title="Україна-27.11",Zoom HD
-http://s2.00x00.es/20949/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="PV+" group-title="Україна-27.11",PV+
-http://s2.00x00.es/10675/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Апостроф" group-title="Україна-27.11",Апостроф
-http://s2.00x00.es/10660/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat True Crime" group-title="Україна-27.11",Viasat True Crime
-http://s2.00x00.es/20953/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Cinema" group-title="Україна-27.11",Star Cinema
-http://s2.00x00.es/20954/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Cinema HD" group-title="Україна-27.11",Star Cinema HD
-http://s2.00x00.es/20955/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Bolt UA" group-title="Україна-27.11",Bolt UA
-http://s2.00x00.es/20960/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Bolt UA HD" group-title="Україна-27.11",Bolt UA HD
-http://s2.00x00.es/20961/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KINOGRANDE" group-title="Україна-27.11",KINOGRANDE
-http://s2.00x00.es/20962/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="History HD" group-title="Україна-27.11",History HD
-http://s2.00x00.es/20963/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ITV MEDIA GROUP HD" group-title="Україна-27.11",ITV MEDIA GROUP HD
-http://s2.00x00.es/20964/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema Family HD" group-title="Україна-27.11",Cinema Family HD
-http://s2.00x00.es/20966/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema Megahit HD" group-title="Україна-27.11",Cinema Megahit HD
-http://s2.00x00.es/20967/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema Kinohit HD" group-title="Україна-27.11",Cinema Kinohit HD
-http://s2.00x00.es/20968/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema Prime HD" group-title="Україна-27.11",Cinema Prime HD
-http://s2.00x00.es/20969/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema Action HD" group-title="Україна-27.11",Cinema Action HD
-http://s2.00x00.es/20970/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema Legend HD" group-title="Україна-27.11",Cinema Legend HD
-http://s2.00x00.es/20971/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema1" group-title="Україна-27.11",Cinema1
-http://s2.00x00.es/20984/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema2" group-title="Україна-27.11",Cinema2
-http://s2.00x00.es/20985/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema3" group-title="Україна-27.11",Cinema3
-http://s2.00x00.es/20986/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema4" group-title="Україна-27.11",Cinema4
-http://s2.00x00.es/20987/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema5" group-title="Україна-27.11",Cinema5
-http://s2.00x00.es/20988/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema6" group-title="Україна-27.11",Cinema6
-http://s2.00x00.es/20989/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000" group-title="Фильмовые-тест",Viju TV1000
-http://s2.00x00.es/10101/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 HD" group-title="Фильмовые-тест",Viju TV1000 HD
-http://s2.00x00.es/10102/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Action" group-title="Фильмовые-тест",Viju TV1000 Action
-http://s2.00x00.es/10103/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Action HD" group-title="Фильмовые-тест",Viju TV1000 Action HD
-http://s2.00x00.es/10104/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Русское Кино" group-title="Фильмовые-тест",Viju TV1000 Русское Кино
-http://s2.00x00.es/10105/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Русское HD" group-title="Фильмовые-тест",Viju TV1000 Русское HD
-http://s2.00x00.es/10106/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino World" group-title="Фильмовые-тест",Viasat Kino World
-http://s2.00x00.es/10107/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino World HD" group-title="Фильмовые-тест",Viasat Kino World HD
-http://s2.00x00.es/10108/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino HD" group-title="Фильмовые-тест",Viasat Kino HD
-http://s2.00x00.es/10109/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинопоказ" group-title="Фильмовые-тест",Кинопоказ
-http://s2.00x00.es/10110/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Феникс+ Кино" group-title="Фильмовые-тест",Феникс+ Кино
-http://s2.00x00.es/10111/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kinoliving HD" group-title="Фильмовые-тест",Kinoliving HD
-http://s2.00x00.es/10112/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VHS-ка" group-title="Фильмовые-тест",VHS-ка
-http://s2.00x00.es/10113/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Epic Drama HD" group-title="Фильмовые-тест",Viasat Epic Drama HD
-http://s2.00x00.es/21000/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Новелла" group-title="Фильмовые-тест",Viju TV1000 Новелла
-http://s2.00x00.es/10114/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="viju+ Premiere" group-title="Фильмовые-тест",viju+ Premiere
-http://s2.00x00.es/10115/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="viju+ Premiere HD" group-title="Фильмовые-тест",viju+ Premiere HD
-http://s2.00x00.es/10116/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="viju+ Megahit" group-title="Фильмовые-тест",viju+ Megahit
-http://s2.00x00.es/10117/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="viju+ Megahit HD" group-title="Фильмовые-тест",viju+ Megahit HD
-http://s2.00x00.es/10118/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="viju+ Comedy" group-title="Фильмовые-тест",viju+ Comedy
-http://s2.00x00.es/10119/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="viju+ Comedy HD" group-title="Фильмовые-тест",viju+ Comedy HD
-http://s2.00x00.es/10120/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="viju+ Serial" group-title="Фильмовые-тест",viju+ Serial
-http://s2.00x00.es/10121/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Hollywood HD" group-title="Фильмовые-тест",Hollywood HD
-http://s2.00x00.es/10122/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Fox HD" group-title="Фильмовые-тест",Fox HD
-http://s2.00x00.es/10123/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Премиальное HD" group-title="Фильмовые-тест",Премиальное HD
-http://s2.00x00.es/10124/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Остросюжетное HD" group-title="Фильмовые-тест",Остросюжетное HD
-http://s2.00x00.es/10125/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дом кино Премиум HD" group-title="Фильмовые-тест",Дом кино Премиум HD
-http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Еврокино HD" group-title="Фильмовые-тест",Еврокино HD
-http://s2.00x00.es/10127/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia Premium HD" group-title="Фильмовые-тест",Amedia Premium HD
-http://s2.00x00.es/10128/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="FlixSnip" group-title="Фильмовые-тест",FlixSnip
-http://s2.00x00.es/10129/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Bollywood HD" group-title="Фильмовые-тест",Bollywood HD
-http://s2.00x00.es/10130/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Иллюзион +" group-title="Фильмовые-тест",Иллюзион +
-http://s2.00x00.es/10131/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский иллюзион" group-title="Фильмовые-тест",Русский иллюзион
-http://s2.00x00.es/10132/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Индийское кино" group-title="Фильмовые-тест",Индийское кино
-http://s2.00x00.es/10133/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинокомедия" group-title="Фильмовые-тест",Кинокомедия
-http://s2.00x00.es/10134/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинокомедия HD" group-title="Фильмовые-тест",Кинокомедия HD
-http://s2.00x00.es/10135/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киномикс" group-title="Фильмовые-тест",Киномикс
-http://s2.00x00.es/10136/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киномикс HD" group-title="Фильмовые-тест",Киномикс HD
-http://s2.00x00.es/10137/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносвидание" group-title="Фильмовые-тест",Киносвидание
-http://s2.00x00.es/10138/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносемья" group-title="Фильмовые-тест",Киносемья
-http://s2.00x00.es/10139/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносемья HD" group-title="Фильмовые-тест",Киносемья HD
-http://s2.00x00.es/10140/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносерия" group-title="Фильмовые-тест",Киносерия
-http://s2.00x00.es/10141/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносерия HD" group-title="Фильмовые-тест",Киносерия HD
-http://s2.00x00.es/10142/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинохит" group-title="Фильмовые-тест",Кинохит
-http://s2.00x00.es/10143/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинохит HD" group-title="Фильмовые-тест",Кинохит HD
-http://s2.00x00.es/10144/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мир сериала" group-title="Фильмовые-тест",Мир сериала
-http://s2.00x00.es/10145/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мир сериала HD" group-title="Фильмовые-тест",Мир сериала HD
-http://s2.00x00.es/10146/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="SONY Sci-Fi" group-title="Фильмовые-тест",SONY Sci-Fi
-http://s2.00x00.es/10147/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="TV XXI" group-title="Фильмовые-тест",TV XXI
-http://s2.00x00.es/10148/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Любимое Кино" group-title="Фильмовые-тест",Любимое Кино
-http://s2.00x00.es/10149/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Любимое Кино HD" group-title="Фильмовые-тест",Любимое Кино HD
-http://s2.00x00.es/10150/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино ТВ" group-title="Фильмовые-тест",Кино ТВ
-http://s2.00x00.es/10151/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русская Комедия" group-title="Фильмовые-тест",Русская Комедия
-http://s2.00x00.es/10152/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kino 1" group-title="Фильмовые-тест",Kino 1
-http://s2.00x00.es/10153/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский Бестселлер" group-title="Фильмовые-тест",Русский Бестселлер
-http://s2.00x00.es/10156/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский Роман" group-title="Фильмовые-тест",Русский Роман
-http://s2.00x00.es/10157/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский роман HD" group-title="Фильмовые-тест",Русский роман HD
-http://s2.00x00.es/10158/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=".red HD" group-title="Фильмовые-тест",.red HD
-http://s2.00x00.es/10159/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=".red" group-title="Фильмовые-тест",.red
-http://s2.00x00.es/10160/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=".black" group-title="Фильмовые-тест",.black
-http://s2.00x00.es/10161/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia Premium" group-title="Фильмовые-тест",Amedia Premium
-http://s2.00x00.es/10162/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НСТ" group-title="Фильмовые-тест",НСТ
-http://s2.00x00.es/10163/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Fox Life" group-title="Фильмовые-тест",Fox Life
-http://s2.00x00.es/10164/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia Hit" group-title="Фильмовые-тест",Amedia Hit
-http://s2.00x00.es/10165/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Hollywood" group-title="Фильмовые-тест",Hollywood
-http://s2.00x00.es/10166/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинопремьера HD" group-title="Фильмовые-тест",Кинопремьера HD
-http://s2.00x00.es/10167/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дом Кино" group-title="Фильмовые-тест",Дом Кино
-http://s2.00x00.es/10168/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наше новое кино" group-title="Фильмовые-тест",Наше новое кино
-http://s2.00x00.es/10169/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Родное кино" group-title="Фильмовые-тест",Родное кино
-http://s2.00x00.es/10170/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="A1" group-title="Фильмовые-тест",A1
-http://s2.00x00.es/10171/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="A2" group-title="Фильмовые-тест",A2
-http://s2.00x00.es/10172/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="A1 HD" group-title="Фильмовые-тест",A1 HD
-http://s2.00x00.es/10173/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="A2 HD" group-title="Фильмовые-тест",A2 HD
-http://s2.00x00.es/10174/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Победа" group-title="Фильмовые-тест",Победа
-http://s2.00x00.es/10175/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Победа HD" group-title="Фильмовые-тест",Победа HD
-http://s2.00x00.es/10176/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="День Победы" group-title="Фильмовые-тест",День Победы
-http://s2.00x00.es/10177/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia hit HD" group-title="Фильмовые-тест",Amedia hit HD
-http://s2.00x00.es/10178/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="КиноТВ HD" group-title="Фильмовые-тест",КиноТВ HD
-http://s2.00x00.es/10179/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мужское кино" group-title="Фильмовые-тест",Мужское кино
-http://s2.00x00.es/10180/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мужское кино HD" group-title="Фильмовые-тест",Мужское кино HD
-http://s2.00x00.es/10181/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema" group-title="Фильмовые-тест",Cinema
-http://s2.00x00.es/10182/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cinema HD" group-title="Фильмовые-тест",Cinema HD
-http://s2.00x00.es/10183/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Тайна" group-title="Фильмовые-тест",Тайна
-http://s2.00x00.es/10184/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Русский детектив" group-title="Фильмовые-тест",Русский детектив
-http://s2.00x00.es/10185/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноужас" group-title="Фильмовые-тест",Киноужас
-http://s2.00x00.es/10186/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноужас HD" group-title="Фильмовые-тест",Киноужас HD
-http://s2.00x00.es/10187/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Страшное HD" group-title="Фильмовые-тест",Страшное HD
-http://s2.00x00.es/10188/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Cinema" group-title="Фильмовые-тест",Star Cinema
-http://s2.00x00.es/10189/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Cinema HD" group-title="Фильмовые-тест",Star Cinema HD
-http://s2.00x00.es/10190/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Family" group-title="Фильмовые-тест",Star Family
-http://s2.00x00.es/10191/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Family HD" group-title="Фильмовые-тест",Star Family HD
-http://s2.00x00.es/10192/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Ретро" group-title="Фильмовые-тест",Ретро
-http://s2.00x00.es/10193/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Шокирующее" group-title="Фильмовые-тест",Шокирующее
-http://s2.00x00.es/10194/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наше крутое HD" group-title="Фильмовые-тест",Наше крутое HD
-http://s2.00x00.es/10195/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наш кинороман HD" group-title="Фильмовые-тест",Наш кинороман HD
-http://s2.00x00.es/10196/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Блокбастер HD" group-title="Фильмовые-тест",Блокбастер HD
-http://s2.00x00.es/10197/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Хит HD" group-title="Фильмовые-тест",Хит HD
-http://s2.00x00.es/10198/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наш Кинопоказ HD" group-title="Фильмовые-тест",Наш Кинопоказ HD
-http://s2.00x00.es/10199/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносат" group-title="Фильмовые-тест",Киносат
-http://s2.00x00.es/10200/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Про Любовь HD" group-title="Фильмовые-тест",Про Любовь HD
-http://s2.00x00.es/10201/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Наше Мужское HD" group-title="Фильмовые-тест",Наше Мужское HD
-http://s2.00x00.es/10202/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Камеди HD" group-title="Фильмовые-тест",Камеди HD
-http://s2.00x00.es/10203/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Романтичное HD" group-title="Фильмовые-тест",Романтичное HD
-http://s2.00x00.es/10204/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Комедийное HD" group-title="Фильмовые-тест",Комедийное HD
-http://s2.00x00.es/10205/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Trash HD" group-title="Фильмовые-тест",Trash HD
-http://s2.00x00.es/10206/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мосфильм. Золотая коллекция" group-title="Фильмовые-тест",Мосфильм. Золотая коллекция
-http://s2.00x00.es/10207/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мосфильм. Золотая коллекция HD" group-title="Фильмовые-тест",Мосфильм. Золотая коллекция HD
-http://s2.00x00.es/10208/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kino 24" group-title="Фильмовые-тест",Kino 24
-http://s2.00x00.es/10209/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносезон" group-title="Фильмовые-тест",Киносезон
-http://s2.00x00.es/10210/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BOLT" group-title="Фильмовые-тест",BOLT
-http://s2.00x00.es/10211/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Bolt HD" group-title="Фильмовые-тест",Bolt HD
-http://s2.00x00.es/10212/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Filmbox Russia" group-title="Фильмовые-тест",Filmbox Russia
-http://s2.00x00.es/10213/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Filmbox Arthouse" group-title="Фильмовые-тест",Filmbox Arthouse
-http://s2.00x00.es/10214/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Zee-TV" group-title="Фильмовые-тест",Zee-TV
-http://s2.00x00.es/10215/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Plan B" group-title="Фильмовые-тест",Plan B
-http://s2.00x00.es/10216/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="SHOT TV" group-title="Фильмовые-тест",SHOT TV
-http://s2.00x00.es/10217/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дорама" group-title="Фильмовые-тест",Дорама
-http://s2.00x00.es/10218/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дорама HD" group-title="Фильмовые-тест",Дорама HD
-http://s2.00x00.es/10219/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="КИНЕКО" group-title="Фильмовые-тест",КИНЕКО
-http://s2.00x00.es/10220/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="КИНЕКО HD" group-title="Фильмовые-тест",КИНЕКО HD
-http://s2.00x00.es/10221/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="САПФИР" group-title="Фильмовые-тест",САПФИР
-http://s2.00x00.es/10222/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="САПФИР HD" group-title="Фильмовые-тест",САПФИР HD
-http://s2.00x00.es/10223/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="OTV (Латвия)" group-title="Фильмовые-тест",OTV (Латвия)
-http://s2.00x00.es/10224/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KINOWOOD HD" group-title="Фильмовые-тест",KINOWOOD HD
-http://s2.00x00.es/10225/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NOW Series HD" group-title="Фильмовые-тест",NOW Series HD
-http://s2.00x00.es/10226/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Криминальное HD" group-title="Фильмовые-тест",Криминальное HD
-http://s2.00x00.es/10227/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Timeless Dizi Channel" group-title="Фильмовые-тест",Timeless Dizi Channel
-http://s2.00x00.es/10228/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="КиноБоевик HD KZ" group-title="Фильмовые-тест",КиноБоевик HD KZ
-http://s2.00x00.es/10229/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Семейное Кино HD KZ" group-title="Фильмовые-тест",Семейное Кино HD KZ
-http://s2.00x00.es/10230/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Премиум Кино HD KZ" group-title="Фильмовые-тест",Премиум Кино HD KZ
-http://s2.00x00.es/10231/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Мировое Кино HD KZ" group-title="Фильмовые-тест",Мировое Кино HD KZ
-http://s2.00x00.es/10232/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино 1" group-title="Фильмовые-тест",Кино 1
-http://s2.00x00.es/10233/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино 2" group-title="Фильмовые-тест",Кино 2
-http://s2.00x00.es/10234/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Военное кино" group-title="Фильмовые-тест",Военное кино
-http://s2.00x00.es/10235/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноджем 1 HD" group-title="Фильмовые-тест",Киноджем 1 HD
-http://s2.00x00.es/10236/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноджем 2 HD" group-title="Фильмовые-тест",Киноджем 2 HD
-http://s2.00x00.es/10237/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="DetectiveJam" group-title="Фильмовые-тест",DetectiveJam
-http://s2.00x00.es/10238/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="FamilyJam" group-title="Фильмовые-тест",FamilyJam
-http://s2.00x00.es/10239/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KION ХИТ" group-title="Фильмовые-тест",KION ХИТ
-http://s2.00x00.es/10240/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино без границ HD" group-title="Фильмовые-тест",Кино без границ HD
-http://s2.00x00.es/10241/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Смотрим HD" group-title="Фильмовые-тест",Смотрим HD
-http://s2.00x00.es/10242/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Патриот" group-title="Фильмовые-тест",Патриот
-http://s2.00x00.es/10244/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="4ever Cinema HD" group-title="Фильмовые-тест",4ever Cinema HD
-http://s2.00x00.es/10270/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="4ever Drama HD" group-title="Фильмовые-тест",4ever Drama HD
-http://s2.00x00.es/10271/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="4ever Theater HD" group-title="Фильмовые-тест",4ever Theater HD
-http://s2.00x00.es/10272/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кино 1 International" group-title="Фильмовые-тест",Кино 1 International
-http://s2.00x00.es/10273/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="START AIR" group-title="Фильмовые-тест",START AIR
-http://s2.00x00.es/10274/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="START WORLD" group-title="Фильмовые-тест",START WORLD
-http://s2.00x00.es/10275/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Киносерия HD" group-title="Фильмовые-тест",KLI Киносерия HD
-http://s2.00x00.es/10276/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Horror FHD" group-title="Фильмовые-тест",KLI Horror FHD
-http://s2.00x00.es/10277/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Action HD" group-title="Фильмовые-тест",KLI Action HD
-http://s2.00x00.es/10278/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI KINOZAKAZ HD" group-title="Фильмовые-тест",KLI KINOZAKAZ HD
-http://s2.00x00.es/10279/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI DRAMA HD" group-title="Фильмовые-тест",KLI DRAMA HD
-http://s2.00x00.es/10280/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Fantasy HD" group-title="Фильмовые-тест",KLI Fantasy HD
-http://s2.00x00.es/10281/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI ДЕТЕКТИВЫ HD" group-title="Фильмовые-тест",KLI ДЕТЕКТИВЫ HD
-http://s2.00x00.es/10282/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI VHS HD" group-title="Фильмовые-тест",KLI VHS HD
-http://s2.00x00.es/10283/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Thriller HD" group-title="Фильмовые-тест",KLI Thriller HD
-http://s2.00x00.es/10284/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI CCCP HD" group-title="Фильмовые-тест",KLI CCCP HD
-http://s2.00x00.es/10285/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Family HD" group-title="Фильмовые-тест",KLI Family HD
-http://s2.00x00.es/10286/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Новинки 4k" group-title="Фильмовые-тест",KLI Новинки 4k
-http://s2.00x00.es/10287/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Comedy HD" group-title="Фильмовые-тест",KLI Comedy HD
-http://s2.00x00.es/10288/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Premium HD" group-title="Фильмовые-тест",KLI Premium HD
-http://s2.00x00.es/10290/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Russian HD" group-title="Фильмовые-тест",KLI Russian HD
-http://s2.00x00.es/10291/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Fantastic HD" group-title="Фильмовые-тест",KLI Fantastic HD
-http://s2.00x00.es/10292/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Marvel HD" group-title="Фильмовые-тест",KLI Marvel HD
-http://s2.00x00.es/10294/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI Новинки HD" group-title="Фильмовые-тест",KLI Новинки HD
-http://s2.00x00.es/10295/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KLI UHD 4K" group-title="Фильмовые-тест",KLI UHD 4K
-http://s2.00x00.es/10296/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="1FILMAX" group-title="Фильмовые-тест",1FILMAX
-http://s2.00x00.es/10317/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="2FILMAX" group-title="Фильмовые-тест",2FILMAX
-http://s2.00x00.es/10318/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="SeriesTV" group-title="Фильмовые-тест",SeriesTV
-http://s2.00x00.es/10319/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="TDM TV - FMC" group-title="Фильмовые-тест",TDM TV - FMC
-http://s2.00x00.es/10320/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="FOX" group-title="Фильмовые-тест",FOX
-http://s2.00x00.es/10321/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS 60FPS" group-title="Фильмовые-тест",VeleS 60FPS
-http://s2.00x00.es/10322/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Киноплёнка" group-title="Фильмовые-тест",VeleS Киноплёнка
-http://s2.00x00.es/10323/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Киносерия" group-title="Фильмовые-тест",VeleS Киносерия
-http://s2.00x00.es/10324/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Premiere" group-title="Фильмовые-тест",VeleS Premiere
-http://s2.00x00.es/10325/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Страшное" group-title="Фильмовые-тест",VeleS Страшное
-http://s2.00x00.es/10326/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS СССР" group-title="Фильмовые-тест",VeleS СССР
-http://s2.00x00.es/10327/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Movie Hits" group-title="Фильмовые-тест",VeleS Movie Hits
-http://s2.00x00.es/10328/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Криминальный" group-title="Фильмовые-тест",VeleS Криминальный
-http://s2.00x00.es/10329/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Premiere Ultra 4K" group-title="Фильмовые-тест",BCU Premiere Ultra 4K
-http://s2.00x00.es/10330/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Ultra 4K" group-title="Фильмовые-тест",BCU Ultra 4K
-http://s2.00x00.es/10331/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Kinozakaz Premiere 4K" group-title="Фильмовые-тест",BCU Kinozakaz Premiere 4K
-http://s2.00x00.es/10332/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=" BCU Кинозал Premiere 1 HD" group-title="Фильмовые-тест", BCU Кинозал Premiere 1 HD
-http://s2.00x00.es/10333/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=" BCU Кинозал Premiere 2 HD" group-title="Фильмовые-тест", BCU Кинозал Premiere 2 HD
-http://s2.00x00.es/10334/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=" BCU Кинозал Premiere 3 HD" group-title="Фильмовые-тест", BCU Кинозал Premiere 3 HD
-http://s2.00x00.es/10335/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Fantastic HD" group-title="Фильмовые-тест",BCU Fantastic HD
-http://s2.00x00.es/10336/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Marvel" group-title="Фильмовые-тест",BCU Marvel
-http://s2.00x00.es/10337/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Premiere HD" group-title="Фильмовые-тест",BCU Premiere HD
-http://s2.00x00.es/10338/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Russian HD" group-title="Фильмовые-тест",BCU Russian HD
-http://s2.00x00.es/10339/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Comedy HD" group-title="Фильмовые-тест",BCU Comedy HD
-http://s2.00x00.es/10340/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Cinema HD" group-title="Фильмовые-тест",BCU Cinema HD
-http://s2.00x00.es/10341/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Cinema+ HD" group-title="Фильмовые-тест",BCU Cinema+ HD
-http://s2.00x00.es/10342/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Catastrophe HD" group-title="Фильмовые-тест",BCU Catastrophe HD
-http://s2.00x00.es/10343/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Action HD" group-title="Фильмовые-тест",BCU Action HD
-http://s2.00x00.es/10344/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU STARS HD" group-title="Фильмовые-тест",BCU STARS HD
-http://s2.00x00.es/10345/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU FilMystic HD" group-title="Фильмовые-тест",BCU FilMystic HD
-http://s2.00x00.es/10346/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU History HD" group-title="Фильмовые-тест",BCU History HD
-http://s2.00x00.es/10347/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Kinorating HD" group-title="Фильмовые-тест",BCU Kinorating HD
-http://s2.00x00.es/10348/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Romantic HD" group-title="Фильмовые-тест",BCU Romantic HD
-http://s2.00x00.es/10349/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU VHS HD" group-title="Фильмовые-тест",BCU VHS HD
-http://s2.00x00.es/10350/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU СССР HD" group-title="Фильмовые-тест",BCU СССР HD
-http://s2.00x00.es/10351/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU RuSerial HD" group-title="Фильмовые-тест",BCU RuSerial HD
-http://s2.00x00.es/10352/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Леонид Гайдай" group-title="Фильмовые-тест",MiTV Леонид Гайдай
-http://s2.00x00.es/10391/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Беларусьфильм" group-title="Фильмовые-тест",MiTV Беларусьфильм
-http://s2.00x00.es/10392/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Сергей Бодров" group-title="Фильмовые-тест",MiTV Сергей Бодров
-http://s2.00x00.es/10393/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Улицы разбитых фонарей" group-title="Фильмовые-тест",MiTV Улицы разбитых фонарей
-http://s2.00x00.es/10394/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Бригада" group-title="Фильмовые-тест",MiTV Бригада
-http://s2.00x00.es/10395/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Эльдар Рязанов" group-title="Фильмовые-тест",MiTV Эльдар Рязанов
-http://s2.00x00.es/10396/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Луи де Фюнес" group-title="Фильмовые-тест",MiTV Луи де Фюнес
-http://s2.00x00.es/10397/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Джеки Чан" group-title="Фильмовые-тест",MiTV Джеки Чан
-http://s2.00x00.es/10398/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Ментовские войны" group-title="Фильмовые-тест",MiTV Ментовские войны
-http://s2.00x00.es/10399/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="MiTV Фильмы в переводе Гоблина" group-title="Фильмовые-тест",MiTV Фильмы в переводе Гоблина
-http://s2.00x00.es/10400/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino Action HD" group-title="Фильмовые-тест",Viasat Kino Action HD
-http://s2.00x00.es/10009/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino Megahit HD" group-title="Фильмовые-тест",Viasat Kino Megahit HD
-http://s2.00x00.es/10008/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Kino Comedy HD" group-title="Фильмовые-тест",Viasat Kino Comedy HD
-http://s2.00x00.es/10007/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viasat Serial HD" group-title="Фильмовые-тест",Viasat Serial HD
-http://s2.00x00.es/10006/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan" group-title="Фильмовые-тест",CineMan
-http://s2.00x00.es/20972/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Action" group-title="Фильмовые-тест",CineMan Action
-http://s2.00x00.es/20973/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan VHS" group-title="Фильмовые-тест",CineMan VHS
-http://s2.00x00.es/20974/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan РуКино" group-title="Фильмовые-тест",CineMan РуКино
-http://s2.00x00.es/20975/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Top" group-title="Фильмовые-тест",CineMan Top
-http://s2.00x00.es/20976/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Катастрофы" group-title="Фильмовые-тест",CineMan Катастрофы
-http://s2.00x00.es/20977/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Ужасы" group-title="Фильмовые-тест",CineMan Ужасы
-http://s2.00x00.es/20978/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Мелодрама" group-title="Фильмовые-тест",CineMan Мелодрама
-http://s2.00x00.es/20979/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Комедия" group-title="Фильмовые-тест",CineMan Комедия
-http://s2.00x00.es/20980/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Thriller" group-title="Фильмовые-тест",CineMan Thriller
-http://s2.00x00.es/20981/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan MiniSeries" group-title="Фильмовые-тест",CineMan MiniSeries
-http://s2.00x00.es/20982/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Premium" group-title="Фильмовые-тест",CineMan Premium
-http://s2.00x00.es/20983/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Blaze" group-title="Фильмовые-тест",NEXT Blaze
-http://s2.00x00.es/21106/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Volt" group-title="Фильмовые-тест",NEXT Volt
-http://s2.00x00.es/21107/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Spark" group-title="Фильмовые-тест",NEXT Spark
-http://s2.00x00.es/21108/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Mythic" group-title="Фильмовые-тест",NEXT Mythic
-http://s2.00x00.es/21109/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Shadow" group-title="Фильмовые-тест",NEXT Shadow
-http://s2.00x00.es/21110/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Nova" group-title="Фильмовые-тест",NEXT Nova
-http://s2.00x00.es/21111/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Vibe" group-title="Фильмовые-тест",NEXT Vibe
-http://s2.00x00.es/21112/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Aura" group-title="Фильмовые-тест",NEXT Aura
-http://s2.00x00.es/21113/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Venture" group-title="Фильмовые-тест",NEXT Venture
-http://s2.00x00.es/21114/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Epic" group-title="Фильмовые-тест",NEXT Epic
-http://s2.00x00.es/21115/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Horizon" group-title="Фильмовые-тест",NEXT Horizon
-http://s2.00x00.es/21116/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Joy" group-title="Фильмовые-тест",NEXT Joy
-http://s2.00x00.es/21117/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Echo" group-title="Фильмовые-тест",NEXT Echo
-http://s2.00x00.es/21118/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Fusion" group-title="Фильмовые-тест",NEXT Fusion
-http://s2.00x00.es/21119/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Vision" group-title="Фильмовые-тест",NEXT Vision
-http://s2.00x00.es/21120/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Bolt" group-title="Фильмовые-тест",NEXT Bolt
-http://s2.00x00.es/21121/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Pulse" group-title="Фильмовые-тест",NEXT Pulse
-http://s2.00x00.es/21122/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Strike" group-title="Фильмовые-тест",NEXT Strike
-http://s2.00x00.es/21123/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Quest" group-title="Фильмовые-тест",NEXT Quest
-http://s2.00x00.es/21124/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Peak" group-title="Фильмовые-тест",NEXT Peak
-http://s2.00x00.es/21125/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Media" group-title="Фильмовые-тест",Eye Media
-http://s2.00x00.es/21126/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Oscar" group-title="Фильмовые-тест",Eye Oscar
-http://s2.00x00.es/21127/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Frozen" group-title="Фильмовые-тест",Eye Frozen
-http://s2.00x00.es/21128/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Criminal" group-title="Фильмовые-тест",Eye Criminal
-http://s2.00x00.es/21129/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Modern" group-title="Фильмовые-тест",Eye Modern
-http://s2.00x00.es/21130/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Family" group-title="Фильмовые-тест",Eye Family
-http://s2.00x00.es/21131/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye History" group-title="Фильмовые-тест",Eye History
-http://s2.00x00.es/21132/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Western" group-title="Фильмовые-тест",Eye Western
-http://s2.00x00.es/21133/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Drive" group-title="Фильмовые-тест",Eye Drive
-http://s2.00x00.es/21134/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Eye Cyber" group-title="Фильмовые-тест",Eye Cyber
-http://s2.00x00.es/21135/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Инт-тв (VPN)",Hollywood
+http://176.113.48.221:8986/94
+#EXTINF:-1 group-title="Инт-тв (VPN)",Иллюзион+
+http://176.113.48.221:8986/73
+#EXTINF:-1 group-title="Инт-тв (VPN)",Мужское кино
+http://176.113.48.221:8986/136
+#EXTINF:-1 group-title="Инт-тв (VPN)",КИНОМИКС HD
+http://176.113.48.221:8986/67
+#EXTINF:-1 group-title="Инт-тв (VPN)",КИНОКОМЕДИЯ
+http://176.113.48.221:8986/113
+#EXTINF:-1 group-title="Инт-тв (VPN)",.Red
+http://176.113.48.221:8986/111
+#EXTINF:-1 group-title="Инт-тв (VPN)",.Black
+http://176.113.48.221:8986/123
+#EXTINF:-1 group-title="Инт-тв (VPN)",КИНЕКО
+http://176.113.48.221:8986/115
+#EXTINF:-1 group-title="Инт-тв (VPN)",Amedia 2
+http://176.113.48.221:8986/128
+#EXTINF:-1 group-title="Инт-тв (VPN)",Vip Serial HD
+http://176.113.48.221:8986/68
+#EXTINF:-1 group-title="Инт-тв (VPN)",ИНДИЙСКОЕ КИНО
+http://176.113.48.221:8986/85
+#EXTINF:-1 group-title="Инт-тв (VPN)",Bollywood HD
+http://176.113.48.221:8986/71
+#EXTINF:-1 group-title="Инт-тв (VPN)",ХИТ
+http://176.113.48.221:8986/54
+#EXTINF:-1 group-title="Инт-тв (VPN)",Родное Кино
+http://176.113.48.221:8986/33
+#EXTINF:-1 group-title="Инт-тв (VPN)",Новое Кино
+http://176.113.48.221:8986/34
+#EXTINF:-1 group-title="Инт-тв (VPN)",Дом Кино
+http://176.113.48.221:8986/36
+#EXTINF:-1 group-title="Инт-тв (VPN)",Бестселлер
+http://176.113.48.221:8986/44
+#EXTINF:-1 group-title="Инт-тв (VPN)",Детектив
+http://176.113.48.221:8986/45
+#EXTINF:-1 group-title="Инт-тв (VPN)",Роман
+http://176.113.48.221:8986/43
+#EXTINF:-1 group-title="Инт-тв (VPN)",Любимое Кино
+http://176.113.48.221:8986/129
+#EXTINF:-1 group-title="Инт-тв (VPN)",Авто Плюс
+http://176.113.48.221:8986/133
+#EXTINF:-1 group-title="Инт-тв (VPN)",365 Дней
+http://176.113.48.221:8986/135
+#EXTINF:-1 group-title="Инт-тв (VPN)",ЧЕ!
+http://176.113.48.221:8986/82
+#EXTINF:-1 group-title="Инт-тв (VPN)",RTG TV
+http://176.113.48.221:8986/104
+#EXTINF:-1 group-title="Инт-тв (VPN)",Big planet
+http://176.113.48.221:8986/87
+#EXTINF:-1 group-title="Инт-тв (VPN)",viju+ Planet
+http://176.113.48.221:8986/98
+#EXTINF:-1 group-title="Инт-тв (VPN)",viju+ Planet HD
+http://176.113.48.221:8986/116
+#EXTINF:-1 group-title="Инт-тв (VPN)",viju+ Planet HD р
+http://176.113.48.221:8986/31
+#EXTINF:-1 group-title="Инт-тв (VPN)",viju History
+http://176.113.48.221:8986/40
+#EXTINF:-1 group-title="Инт-тв (VPN)",viju NATURE
+http://176.113.48.221:8986/59
+#EXTINF:-1 group-title="Инт-тв (VPN)",Усадьба
+http://176.113.48.221:8986/188
+#EXTINF:-1 group-title="Инт-тв (VPN)",Cartoon Classic
+http://176.113.48.221:8986/142
+#EXTINF:-1 group-title="Инт-тв (VPN)",Fashion TV HD
+http://176.113.48.221:8986/144
+#EXTINF:-1 group-title="Инт-тв (VPN)",ДОКТОР
+http://176.113.48.221:8986/122
+#EXTINF:-1 group-title="Инт-тв (VPN)",ЖИВИ!
+http://176.113.48.221:8986/55
+#EXTINF:-1 group-title="Инт-тв (VPN)",Зоопарк
+http://176.113.48.221:8986/145
+#EXTINF:-1 group-title="Инт-тв (VPN)",ДИКАЯ охота и рыбалка
+http://176.113.48.221:8986/80
+#EXTINF:-1 group-title="Инт-тв (VPN)",Da Vinci
+http://176.113.48.221:8986/77
+#EXTINF:-1 group-title="Инт-тв (VPN)",FAN Ексклюзив
+http://176.113.48.221:8986/141
+#EXTINF:-1 group-title="Инт-тв (VPN)",Бобёр
+http://176.113.48.221:8986/39
+#EXTINF:-1 group-title="Инт-тв (VPN)",Мультиландия
+http://176.113.48.221:8986/69
+#EXTINF:-1 group-title="Инт-тв (VPN)",Солнце
+http://176.113.48.221:8986/42
+#EXTINF:-1 group-title="Инт-тв (VPN)",Trasesport stars
+http://176.113.48.221:8986/63
+#EXTINF:-1 group-title="Инт-тв (VPN)",Extreme Sports
+http://176.113.48.221:8986/27
 #EXTINF:-1 tvg-id="viju TV1000 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8048/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", viju TV1000 HD
 https://live.uspeh.my/8048/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="viju TV1000 action HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20Action%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8049/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", viju TV1000 action HD
@@ -12991,6 +12241,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="domkino-premium" tvg-logo="https://ngrch.github.io/iptv/logos/dom_premium.png", Дом Кино Премиум
 http://185.76.10.53:8080/srv5/dom_kino_premium/playlist.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="tv1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png", Viju TV1000
+http://217.11.177.56/streams/media/tv1000_720x576/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History
 http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinokomedia" tvg-logo="https://ngrch.github.io/iptv/logos/kinokomedia.png", Кинокомедия
