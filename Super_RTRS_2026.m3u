@@ -4663,6 +4663,8 @@ https://tvcdn01.oktv.kz/tv/mir/index.m3u8
 https://tvcdn01.oktv.kz/tv/mir/index.m3u8
 #EXTINF:-1 tvg-id="mir",Мир Ехо
 https://kinowalk.hopto.org/mirdobro_live
+#EXTINF:-1 tvg-id="mir",КАДР Мир
+https://live.antenna-tv.com/kadr-mir/index.m3u8
 
 # ===== Кнопка 19 =====
 #EXTINF:-1 tvg-id="tnt",ТНТ
@@ -15203,7 +15205,7 @@ http://194.26.229.213/souzmultfilm/index.m3u8
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 #EXTINF:-1,Дорама HD
 https://stream8.cinerama.uz/blocked/index.m3u8
-#EXTINF:-1,Tiji
+#EXTINF:-1 [OLD],Tiji
 https://stream8.cinerama.uz/1441/index.m3u8
 #EXTINF:-1 [OLD],TV25 GE
 http://80.77.52.3/streams/media/tv-25_720x576/index.m3u8
@@ -16401,7 +16403,7 @@ http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs10
 http://vjl8lxsx.megatv.fun/iptv/PSQ3LNVTTR4RSG8FC4UXC5CX/14001/index.m3u8
 #EXTINF:-1 [OLD],Nautical Channel
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
-#EXTINF:-1,NHK World
+#EXTINF:-1 [OLD],NHK World
 https://stream8.cinerama.uz/1449/index.m3u8
 #EXTINF:-1 [OLD],Niki Junior
 https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
@@ -21077,8 +21079,8 @@ https://streaming.thestream.cyou/live/213-req_offset_28000000-req_window_0-1k_v5
 http://primestreams.tv:826/live/mookie22/49aV7nBsK4/119515.m3u8
 #EXTINF:-1 [OLD],Sumiko
 http://cdn.kubteltv.workers.dev/?ID=343
-#EXTINF:-1 [OLD],Timeless Dizi Channel
-http://93.84.115.174:10181/dizi
+#EXTINF:-1,Timeless Dizi Channel
+https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 [OLD],Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 [OLD],Vajeu
@@ -22391,8 +22393,8 @@ http://78.140.197.238:9877/msk_KalynaK_1a
 http://media.govoritmoskva.ru:8000/gm.mp3
 #EXTINF:-1 [OLD],Маруся
 http://msk1.radio-holding.ru:9000/stream_site_marus_hls
-#EXTINF:-1 [OLD],Детское
-http://23.105.238.4/gpm-detifm495.aacp
+#EXTINF:-1,Детское
+https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 [OLD],Рекорд Chill-Out
 https://hls-01-radiorecord.hostingradio.ru/record-chil/playlist.m3u8
 #EXTINF:-1 [OLD],Рекорд Deep
@@ -25441,7 +25443,7 @@ https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 #EXTINF:-1 [OLD],Cine+ Kids (576p)
 http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8
-#EXTINF:-1,Disney XD (576p)
+#EXTINF:-1 [OLD],Disney XD (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1,Smurf TV (480p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
@@ -25478,7 +25480,7 @@ http://stream.mcquack.net/455/index.m3u8
 #EXTINF:-1 [OLD],Мама (2)
 https://s7.merlive.am/mama/index.m3u8
 #EXTINF:-1,Смайл
-https://stream8.cinerama.uz/1425/index.m3u8
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043&scheme=https
 #EXTINF:-1 [OLD],Tiji (2)
 http://stream.mcquack.net/111/index.m3u8
 #EXTINF:-1 [OLD],Капитан Фантастика (2)
@@ -25889,7 +25891,7 @@ http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 [OLD],Disney Junior (United States) (720p)
 http://23.237.104.106:8080/USA_DISNEY_JUNIOR/index.m3u8
-#EXTINF:-1 [OLD],Disney XD (Poland) (576p)
+#EXTINF:-1,Disney XD (Poland) (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1 [OLD],Disney XD (United States) (720p)
 http://89.187.179.148:826/1368/gXwiagaXda/1672
@@ -26745,7 +26747,7 @@ http://92.114.85.87:8013/play/a004/index.m3u8
 http://92.114.85.87:8013/play/a005/index.m3u8
 #EXTINF:-1,Nicktoons (Poland) (576i)
 http://92.114.85.87:8013/play/a008/index.m3u8
-#EXTINF:-1,TeenNick (Poland) (576i)
+#EXTINF:-1 [OLD],TeenNick (Poland) (576i)
 http://92.114.85.87:8010/play/a009/index.m3u8
 #EXTINF:-1,Teletoon+ HD (1080i)
 http://92.114.85.87:8009/play/a006/index.m3u8
@@ -26833,8 +26835,8 @@ https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJ
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 #EXTINF:-1 [OLD],Disney Channel (Germany) HD
 http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
-#EXTINF:-1 [OLD],Disney XD (United States) (1080p)
-http://89.187.179.148:826/1368/gXwiagaXda/1672
+#EXTINF:-1,Disney XD (United States) (1080p)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
 #EXTINF:-1 [OLD],NTV Svoya igra (1080p)
 https://cdn-dvr.ntv.ru/th_svoya_igra/index.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1,Match! Premier (576p)
@@ -27561,6 +27563,198 @@ http://138.201.201.47/playlist.php?id=belsattv
 https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=9hAEgQVJTbD0hD0vxzRTlw&e=2095678977&scheme=https
 #EXTINF:-1,Дорамы
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209&scheme=https
+#EXTINF:-1,Memorias TV Toons (1080p)
+http://190.60.41.52:25000/play/a054/index.m3u8
+#EXTINF:-1,Nick Jr. (Israel)
+https://allinonereborn2.online/xc/index.php?id=260738
+#EXTINF:-1,Nickelodeon (Israel)
+https://allinonereborn2.online/xc/index.php?id=260737
+#EXTINF:-1,TeenNick (Israel)
+https://allinonereborn2.online/xc/index.php?id=812449
+#EXTINF:-1,TeenNick (Poland) (1080p)
+https://allinonereborn2.online/xc/index.php?id=689741
+#EXTINF:-1,TVG Infantil (1080p)
+https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
+#EXTINF:-1,4Y
+https://allinonereborn2.online/xc/index.php?id=293545
+#EXTINF:-1,Timeless Dizi Channel (Russia)
+https://allinonereborn2.online/xc/index.php?id=293310
+#EXTINF:-1,Кино 2000-х
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1,Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1,Кино 80-х
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1,Аморал
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1,Аниме
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1,Боевые искусства
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1,Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1,Для всей семьи
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1,Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1,Сваты
+https://live.antenna-tv.com/eshe-svaty/index.m3u8
+#EXTINF:-1,Фэнтези
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1,Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1,Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1,Комедийные боевики
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1,Комедии ужасов
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1,Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1,Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1,Монстры и зомбы
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1,Немецкое
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1,Нуар
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1,Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1,Новогоднее
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:-1,Ограбления
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1,Подростковое
+https://live.antenna-tv.com/podrostki/index.m3u8
+#EXTINF:-1,Ретро-фантастика
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="che",Романтические комедии
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:-1,Семейные комедии
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1,Шпионское
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:-1,Скандинавское
+https://live.antenna-tv.com/skandinavskoe/index.m3u8
+#EXTINF:-1,Сказки
+https://live.antenna-tv.com/skazki/index.m3u8
+#EXTINF:-1,Российское
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:-1,Российские комедии
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="che",Великая Отечественная
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:-1,Советское
+https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:-1,Советские комедии
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1,Советские детективы
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:-1,Турецкое
+https://live.antenna-tv.com/tureckoe/index.m3u8
+#EXTINF:-1,Индийское
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:-1,Корейское
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1,Азиатские ужасы
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:-1,Азиатские боевики
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
+#EXTINF:-1,Восточная Европа
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:-1,Китай и Гонконг
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1,Японское
+https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:-1,Канада и Австралия
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 tvg-id="yu",Тюрьма и побег
+https://live.antenna-tv.com/tyurma/index.m3u8
+#EXTINF:-1,Ужасы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1,Вестерны
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1,Военные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1,Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:-1,Женское
+https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:-1,Боевики
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:-1,Мелодрамы
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:-1 tvg-id="yu",Мюзиклы
+https://live.antenna-tv.com/myuzikly/index.m3u8
+#EXTINF:-1,Криминальные комедии
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:-1,Мистика
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:-1,По реальным событиям
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1,Космос и будущее
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:-1,Высокий рейтинг
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 tvg-id="che",Психологические триллеры
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1,Про животных
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1,Экранизации
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+#EXTINF:-1,КАДР Боевик
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:-1,КАДР Детектив
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+#EXTINF:-1,КАДР Хиты
+https://live.antenna-tv.com/kadr-hity/index.m3u8
+#EXTINF:-1,КАДР Малыши
+https://live.antenna-tv.com/kadr-malyshi/index.m3u8
+#EXTINF:-1,КАДР Мульт
+https://live.antenna-tv.com/kadr-mult/index.m3u8
+#EXTINF:-1,КАДР Наука
+https://live.antenna-tv.com/kadr-nauka/index.m3u8
+#EXTINF:-1,КАДР Новинки
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
+#EXTINF:-1,КАДР Родное
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:-1,КАДР Советское
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
+#EXTINF:-1,КАДР Триллер
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+#EXTINF:-1,КАДР Ужасы
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+#EXTINF:-1,КАДР Военное
+https://live.antenna-tv.com/kadr-voennoe/index.m3u8
+#EXTINF:-1,КАДР Кино
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+#EXTINF:-1,КАДР Комедия
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+#EXTINF:-1,КАДР Мелодрама
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+#EXTINF:-1,КАДР Фантастика
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="che",КАДР Приключения
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+#EXTINF:-1,КАДР Артхаус
+https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:-1,КАДР Культ
+https://live.antenna-tv.com/kadr-kult/index.m3u8
+#EXTINF:-1,КАДР Аниме
+https://live.antenna-tv.com/kadr-anime/index.m3u8
+#EXTINF:-1,КАДР Болливуд
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:-1,КАДР Турция
+https://live.antenna-tv.com/kadr-turciya/index.m3u8
+#EXTINF:-1,КАДР Семья
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:-1,КАДР Док
+https://live.antenna-tv.com/kadr-dok/index.m3u8
+#EXTINF:-1,КАДР История
+https://live.antenna-tv.com/kadr-istoriya/index.m3u8
+#EXTINF:-1,КАДР Природа
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
