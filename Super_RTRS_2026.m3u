@@ -16569,7 +16569,7 @@ http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m
 http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_8CHANNEL/variant.m3u8
 #EXTINF:-1 [OLD],Канал International
 http://v4.proofix.ru:80/8tv-europe/index.m3u8
-#EXTINF:-1 [OLD],Кино 18+
+#EXTINF:-1,Кино 18+
 https://autopilot.catcast.tv/content/40381/index.m3u8
 #EXTINF:-1 [OLD],КиноТВ
 https://vod.tuva.ru/kinotv/index.m3u8
@@ -19688,7 +19688,7 @@ http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/1058/index.m3u8
 #EXTINF:-1,1+1
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/994/index.m3u8
 #EXTINF:-1,2+2
-http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/995/index.m3u8
+http://138.201.201.47//playlist.php?id=2plus2
 #EXTINF:-1,UKRAINE 1
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/997/index.m3u8
 #EXTINF:-1,НТА
@@ -20119,8 +20119,8 @@ https://kinowalk.hopto.org/www.konoval_tv_live
 http://kinowalk.hopto.org/alex.films_live
 #EXTINF:-1 [OLD],ZubrilomFilm
 https://kinowalk.hopto.org/zubrilomfilm_live
-#EXTINF:-1 [OLD],JTX Online
-https://kinowalk.hopto.org/jtxonline_live
+#EXTINF:-1,JTX Online
+http://kinowalk.hopto.org/jtxonline_live
 #EXTINF:-1,Первый ряд
 https://kinowalk.hopto.org/perviryad_live
 #EXTINF:-1,Baragozz
@@ -20160,7 +20160,7 @@ https://kinowalk.hopto.org/videovk_live
 #EXTINF:-1 [OLD],InMuNa
 https://kinowalk.hopto.org/inmuna_live
 #EXTINF:-1,VHS кино
-https://kinowalk.hopto.org/and7610_live
+http://kinowalk.hopto.org/and7610_live
 #EXTINF:-1,Cinema Time
 http://kinowalk.hopto.org/cinematime_live
 #EXTINF:-1,IGROComp
@@ -26750,7 +26750,7 @@ https://kinowalk.hopto.org/apricus_live
 #EXTINF:-1,ВИДЕОКАССЕТА
 http://kinowalk.hopto.org/vhs90e_live
 #EXTINF:-1,Фильмоскоп
-https://kinowalk.hopto.org/filmscope_live
+http://kinowalk.hopto.org/filmscope_live
 #EXTINF:-1,Х-TV
 https://kinowalk.hopto.org/durkalive_live
 #EXTINF:-1,Kira_freak
@@ -32959,6 +32959,26 @@ https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=Rq
 https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=7e16kFowncLriG9eElNY7g&e=2070623512
 #EXTINF:-1 tvg-shift="0",Липецкое время 24
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511
+#EXTINF:-1,Шурентий Live
+http://kinowalk.hopto.org/shurentiy_live_live
+#EXTINF:-1,LEGION TV
+http://kinowalk.hopto.org/legion-tv_live
+#EXTINF:-1,Legion tv
+https://kinowalk.hopto.org/legion-tv_live
+#EXTINF:-1,TopMoment TV
+http://kinowalk.hopto.org/topmoment_live
+#EXTINF:-1,OldClip TV
+http://kinowalk.hopto.org/oldclip_live
+#EXTINF:-1,mp4_collection
+http://kinowalk.hopto.org/mp4_collection_live
+#EXTINF:-1,Um! Music
+http://kinowalk.hopto.org/umelyiretro_live
+#EXTINF:-1,1+1 Марафон HD
+http://138.201.201.47//playlist.php?id=1plus1-hd
+#EXTINF:-1,1+1 International HD
+http://138.201.201.47//playlist.php?id=1plus1_international_hd
+#EXTINF:-1,Трофей HD
+http://138.201.201.47//playlist.php?id=trofey-hd
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
