@@ -16301,22 +16301,22 @@ https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=U_
 http://devyatka.iptv2022.com/tracks-v1a1/mono.m3u8
 #EXTINF:-1 [OLD],Пинск ТВ
 http://178.124.207.1:1780/tvp
-#EXTINF:-1 [OLD],Среда
-https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505&scheme=https
+#EXTINF:-1,Среда
+https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505
 #EXTINF:-1 [OLD],Восток ТВ
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:-1,Жар Птица
 https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=2r54ZPgnc2r3TX_Z4F-zEg&e=2070623526&scheme=https
 #EXTINF:-1 tvg-shift="2" [OLD],86 Сургут
 https://sitv.ru/hls/s86.m3u8
-#EXTINF:-1 tvg-shift="4" [OLD],Абакан 24
-https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508&scheme=https
-#EXTINF:-1 [OLD],Барс
-https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=ZrXipYUZHniVrAVSwMJWhQ&e=2070623501&scheme=https
+#EXTINF:-1 tvg-shift="4",Абакан 24
+https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508
+#EXTINF:-1,Барс
+https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=ZrXipYUZHniVrAVSwMJWhQ&e=2070623501
 #EXTINF:-1 tvg-shift="2" [OLD],Башкортостан 24
 http://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
-#EXTINF:-1 tvg-shift="2" [OLD],Вся Уфа
-https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504&scheme=https
+#EXTINF:-1 tvg-shift="2",Вся Уфа
+https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504
 #EXTINF:-1 tvg-shift="0" [OLD],Городской Телеканал-Ярославль
 https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 tvg-shift="0" [OLD],Доверие (Москва)
@@ -16325,8 +16325,8 @@ http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=na5lRe1FycA0nFHRZrfcsg&e=2070623514&scheme=https
 #EXTINF:-1 [OLD],Кавказ 24
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-#EXTINF:-1 tvg-shift="3" [OLD],Омск ТВ
-https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518&scheme=https
+#EXTINF:-1 tvg-shift="3",Омск ТВ
+https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518
 #EXTINF:-1 [OLD],Первоуральск ТВ
 https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=RqQza13Ro4UeKu7IwmQbHA&e=2070623502&scheme=https
 #EXTINF:-1,Первый Тульский
@@ -17291,8 +17291,8 @@ http://176.113.48.221:8986/55
 https://sitv.ru/hls/s86.m3u8
 #EXTINF:-1 [OLD],Аист ТВ
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
-#EXTINF:-1 [OLD],Арис 24
-http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
+#EXTINF:-1,Арис 24
+https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194
 #EXTINF:-1 [OLD],Енисей
 https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 #EXTINF:-1 [OLD],Ингушетия ТВ
@@ -20042,7 +20042,7 @@ https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
 #EXTINF:-1,World Fashion
 https://cdn.wfc.tv/cdn/stream-rus.m3u8
 #EXTINF:-1,RuTube
-https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942&scheme=https
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942
 #EXTINF:-1 [OLD],Инсайт
 https://stream8.cinerama.uz/1416/index.m3u8
 #EXTINF:-1 [OLD],Дорама (2)
@@ -20098,9 +20098,9 @@ http://kinowalk.hopto.org/blockbusterstime_live
 #EXTINF:-1,Kinolampa
 https://kinowalk.hopto.org/kinolampa_live
 #EXTINF:-1,VideoArsenal
-https://kinowalk.hopto.org/videoarsenal_live
+http://kinowalk.hopto.org/videoarsenal_live
 #EXTINF:-1,Kino Jam
-https://kinowalk.hopto.org/kinojam_live
+http://kinowalk.hopto.org/kinojam_live
 #EXTINF:-1,Scripach
 https://kinowalk.hopto.org/scripachtv_live
 #EXTINF:-1,SeleCaoTV
@@ -20130,15 +20130,15 @@ https://kinowalk.hopto.org/kasseta_live
 #EXTINF:-1,Мы из 90-х
 http://kinowalk.hopto.org/miiz90x_live
 #EXTINF:-1,Aisman
-https://kinowalk.hopto.org/aisman_live
+http://kinowalk.hopto.org/aisman_live
 #EXTINF:-1,VHS Forever
-https://kinowalk.hopto.org/vhs-forever_live
+http://kinowalk.hopto.org/vhs-forever_live
 #EXTINF:-1,LampoTV
 https://kinowalk.hopto.org/lampotv_live
 #EXTINF:-1,Video Channel
 http://kinowalk.hopto.org/video_channel_live
 #EXTINF:-1,swat2k
-https://kinowalk.hopto.org/swat2k_live
+http://kinowalk.hopto.org/swat2k_live
 #EXTINF:-1,Wfliq
 http://kinowalk.hopto.org/wfliq_live
 #EXTINF:-1 [OLD],Snoochies Boochies
@@ -20162,13 +20162,13 @@ https://kinowalk.hopto.org/inmuna_live
 #EXTINF:-1,VHS кино
 https://kinowalk.hopto.org/and7610_live
 #EXTINF:-1,Cinema Time
-https://kinowalk.hopto.org/cinematime_live
+http://kinowalk.hopto.org/cinematime_live
 #EXTINF:-1,IGROComp
-https://kinowalk.hopto.org/igrocomp_live
+http://kinowalk.hopto.org/igrocomp_live
 #EXTINF:-1,Kycman
 http://kinowalk.hopto.org/kycman_live
 #EXTINF:-1,dj Zour
-https://kinowalk.hopto.org/zsmedia_live
+http://kinowalk.hopto.org/zsmedia_live
 #EXTINF:-1 [OLD],КиноНонСтоп
 https://kinowalk.hopto.org/nonestopmovie_live
 #EXTINF:-1,Priest_kod
@@ -20281,7 +20281,7 @@ http://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 http://cdn.universmotri.ru/live/univer.sdp_1080p/playlist.m3u8
 #EXTINF:-1,555 Hunt Fishing TV
 http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
-#EXTINF:-1,Охотник и рыболов Int.
+#EXTINF:-1 [OLD],Охотник и рыболов Int.
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
 #EXTINF:-1,Конгресс
 http://live-3.otcnet.ru/congresstv/index.m3u8
@@ -21284,7 +21284,7 @@ http://dmitry-tv.ddns.net/hls/smotrim/region/CH_LENTV24HD_SPB.m3u8
 #EXTINF:-1,Simon (720p) [Geo-blocked]
 https://hls.simon.ua/live-HD/live/playlist.m3u8
 #EXTINF:-1,Волейбол
-https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462&scheme=https
+https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1,100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
 #EXTINF:-1,100% Классика
@@ -21905,8 +21905,8 @@ http://live24.1tvcrimea.ru/switcher.m3u8
 http://89.218.30.37/ktklive/live.hd/playlist.m3u8
 #EXTINF:-1 [OLD],Кулинар тв
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-#EXTINF:-1 tvg-shift="0" [OLD],Липецк 24
-https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508&scheme=https
+#EXTINF:-1 tvg-shift="0",Липецк 24
+https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508
 #EXTINF:-1 [OLD],Мамонт ТВ FHD
 http://live-saha.cdnvideo.ru/saha/mamont/playlist.m3u8
 #EXTINF:-1,Мосфильм
@@ -22757,8 +22757,8 @@ http://194.152.35.17/kino-tv/index.m3u8
 http://37.186.70.39:40/play/54/index.m3u8
 #EXTINF:-1 [OLD],Amedia Premium (3)
 http://37.186.70.39:40/play/60/index.m3u8
-#EXTINF:-1 [OLD],Viasat Kino Comedy
-http://ukr2.ukrainske.tv/493/video.m3u8
+#EXTINF:-1,Viasat Kino Comedy
+http://138.201.201.47//playlist.php?id=viasat_comedy
 #EXTINF:-1 [OLD],Viasat Kino Comedy (2)
 http://ukr2.ukrainske.tv/493/video.m3u8
 #EXTINF:-1 [OLD],О!2 (2)
@@ -24214,7 +24214,7 @@ https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u
 #EXTINF:-1 tvg-shift="0" [OLD],Астрахань 24 (2)
 https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_ASTRAKHAN24/variant.m3u8
 #EXTINF:-1 tvg-shift="2",Арис 24 | Башкортостан
-https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
+https://serv25.vintera.tv/test/aris/playlist.m3u8
 #EXTINF:-1 tvg-shift="2" [OLD],Арис 24 (2) | Башкортостан
 https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
 #EXTINF:-1 tvg-shift="0" [OLD],Белгород 24 (3)
@@ -25125,7 +25125,7 @@ https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/varia
 https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_DAGESTAN/variant.m3u8
 #EXTINF:-1 [OLD],РГВК (2) | Дагестан
 https://dagestan.mediacdn.ru/cdn/dagestan/index.m3u8
-#EXTINF:-1,Среда | Дагестан
+#EXTINF:-1 [OLD],Среда | Дагестан
 https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505&scheme=https
 #EXTINF:-1 tvg-shift="0" [OLD],Сочи Live | Краснодарский край
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
@@ -25133,7 +25133,7 @@ http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 https://serv25.vintera.tv/gelendzhik/stream_1/playlist.m3u8
 #EXTINF:-1 tvg-shift="2",Эхо 24 | Свердловская область
 http://stream.novouralsk-news.ru/echotv24/live.m3u8
-#EXTINF:-1 tvg-shift="2",ПТВ | Свердловская область
+#EXTINF:-1 tvg-shift="2" [OLD],ПТВ | Свердловская область
 https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=RqQza13Ro4UeKu7IwmQbHA&e=2070623502&scheme=https
 #EXTINF:-1 tvg-shift="2",Тагил | Свердловская область
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_TAGILTV_URAL_TAG/variant.m3u8
@@ -25153,7 +25153,7 @@ https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KOSTROMA_RUS/vari
 http://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R01_SAMPOTV/variant.m3u8
 #EXTINF:-1 tvg-shift="4",ТВ7 | Хакасия
 https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
-#EXTINF:-1 tvg-shift="4",Абакан 24 | Хакасия
+#EXTINF:-1 tvg-shift="4" [OLD],Абакан 24 | Хакасия
 https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508&scheme=https
 #EXTINF:-1 tvg-shift="4",РТС | Хакасия
 https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_RTS/variant.m3u8
@@ -25451,7 +25451,7 @@ https://tvbelgorod.ru:90/izvestiya/index.m3u8
 https://s84942.cdn.ngenix.net/hls/CH_R28_GOROD24/variant.m3u8
 #EXTINF:-1 tvg-shift="2",Башкортостан 24 | Башкортостан
 https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
-#EXTINF:-1 tvg-shift="2",Вся Уфа | Башкортостан
+#EXTINF:-1 tvg-shift="2" [OLD],Вся Уфа | Башкортостан
 https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504&scheme=https
 #EXTINF:-1 tvg-shift="6",Алмазный край | Якутия
 https://s34351.cdn.ngenix.net/hls/CH_R14_ALMAZNYJKRAJHD/variant.m3u8
@@ -25538,7 +25538,7 @@ http://stream.mcquack.net/455/index.m3u8
 #EXTINF:-1 [OLD],Мама (2)
 https://s7.merlive.am/mama/index.m3u8
 #EXTINF:-1,Смайл
-https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043&scheme=https
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
 #EXTINF:-1 [OLD],Tiji (2)
 http://stream.mcquack.net/111/index.m3u8
 #EXTINF:-1 [OLD],Капитан Фантастика (2)
@@ -25747,7 +25747,7 @@ https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
 https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_LIPETSK_VOTTV/variant.m3u8
 #EXTINF:-1 tvg-shift="0" [OLD],Липецкое время 24 (3) | Липецкая область
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511&scheme=https
-#EXTINF:-1 tvg-shift="0",Липецк 24 | Липецкая область
+#EXTINF:-1 tvg-shift="0" [OLD],Липецк 24 | Липецкая область
 https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508&scheme=https
 #EXTINF:-1 tvg-shift="0",Саров 24 | Нижегородская область
 https://serv30.vintera.tv/sarov/sarov_stream/playlist.m3u8
@@ -26710,9 +26710,9 @@ https://kinowalk.hopto.org/jtxonline_live
 #EXTINF:-1,FoxKids
 https://kinowalk.hopto.org/foxkids_remastered_live
 #EXTINF:-1,Мультфильмы VHS
-https://kinowalk.hopto.org/myvhs_live
+http://kinowalk.hopto.org/myvhs_live
 #EXTINF:-1,grislytoe
-https://kinowalk.hopto.org/grislytoe_live
+http://kinowalk.hopto.org/grislytoe_live
 #EXTINF:-1,ВсеТВ
 https://kinowalk.hopto.org/maldrvsetv_live
 #EXTINF:-1,TopMoment Live
@@ -26731,8 +26731,8 @@ https://kinowalk.hopto.org/ostorozhnomodern2_live
 https://kinowalk.hopto.org/ddator_live
 #EXTINF:-1,MAX
 https://kinowalk.hopto.org/maximum_live
-#EXTINF:-1 [OLD],NEZABUDKA
-https://kinowalk.hopto.org/nezabudka_live
+#EXTINF:-1,NEZABUDKA
+http://kinowalk.hopto.org/nezabudka_live
 #EXTINF:-1,FRXNKL1N
 http://kinowalk.hopto.org/frxnkl1n_live
 #EXTINF:-1,Кладовая Фильмов
@@ -27402,9 +27402,9 @@ https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-i
 #EXTINF:-1 [OLD],Nickelodeon (Portugal) (1080p)
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
 #EXTINF:-1,Наше Аниме
-https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=xnLCaCP1x_dY6PgDuaR9wg&e=2095679016&scheme=https
+https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=xnLCaCP1x_dY6PgDuaR9wg&e=2095679016
 #EXTINF:-1,Ретро Аниме
-https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017&scheme=https
+https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017
 #EXTINF:-1 [OLD],Волейбол (2)
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 [OLD],КХЛ KHL (2)
@@ -27597,7 +27597,7 @@ http://138.201.201.47/playlist.php?id=viasat_kino
 http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1,like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Comedy;Movies",Viasat Kino Comedy
 http://138.201.201.47/playlist.php?id=viasat_comedy
-#EXTINF:-1 tvg-shift="0",Москва 24 М24
+#EXTINF:-1 tvg-shift="0" [OLD],Москва 24 М24
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
 #EXTINF:-1 tvg-shift="0",Липецкое время 24 | Липецкая область
 https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_LVREM/variant.m3u8
@@ -27618,9 +27618,9 @@ https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1,like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="General",Belsat TV
 http://138.201.201.47/playlist.php?id=belsattv
 #EXTINF:-1,Индийские фильмы
-https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=9hAEgQVJTbD0hD0vxzRTlw&e=2095678977&scheme=https
+https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=9hAEgQVJTbD0hD0vxzRTlw&e=2095678977
 #EXTINF:-1,Дорамы
-https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209&scheme=https
+https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209
 #EXTINF:-1,Memorias TV Toons (1080p)
 http://190.60.41.52:25000/play/a054/index.m3u8
 #EXTINF:-1 [OLD],Nick Jr. (Israel)
@@ -32877,6 +32877,88 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
 #EXTINF:-1,Yoyo
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-shift="0",Осетия-Ирыстон
+https://catchup.videoline.ru/iriston/tracks-v1a1/mono.m3u8
+#EXTINF:-1,ОПАСНЫЙ ПАССАЖИР
+https://v.mover.uz/4r9iEFBY_m.mp4
+#EXTINF:-1,АЛАРУМ (2025)
+https://v.mover.uz/FduWmrcs_m.mp4
+#EXTINF:-1,Baragozz_TV
+http://kinowalk.hopto.org/baragozz_tv_live
+#EXTINF:-1,lampoTV
+http://kinowalk.hopto.org/lampotv_live
+#EXTINF:-1,TopMoment LiVE
+http://kinowalk.hopto.org/topmomentlive_live
+#EXTINF:-1,ВАСЬКИНЫ ЗАБАВЫ
+http://kinowalk.hopto.org/poe2proxodim_live
+#EXTINF:-1,Киномульт_HD
+http://kinowalk.hopto.org/kinomult_hd_live
+#EXTINF:-1,NeoVision TV
+http://kinowalk.hopto.org/neovisiontv_live
+#EXTINF:-1,AkudjiTV
+http://kinowalk.hopto.org/akudjitv_live
+#EXTINF:-1,Евгений / Эра VHS
+http://kinowalk.hopto.org/vhs90s_live
+#EXTINF:-1,Дикарка
+http://kinowalk.hopto.org/dikarka_live
+#EXTINF:-1,VKTV HD CINEMA
+http://kinowalk.hopto.org/vktv_hd_cinema_live
+#EXTINF:-1,MetalAlex
+http://kinowalk.hopto.org/metalalex_live
+#EXTINF:-1,DVD online
+http://kinowalk.hopto.org/kinostream_rezerv_live
+#EXTINF:-1,ПАРАНОРМАЛЬНЫЙ АРХИВ
+http://kinowalk.hopto.org/paranormal404_live
+#EXTINF:-1,ScripachTV
+http://kinowalk.hopto.org/scripachtv_live
+#EXTINF:-1,МузCOVERрадио
+http://kinowalk.hopto.org/muzcoverradio_live
+#EXTINF:-1,Kira_freak1993
+http://kinowalk.hopto.org/kirafreak_live
+#EXTINF:-1,Йохан грохан
+http://kinowalk.hopto.org/johan_grohan_live
+#EXTINF:-1,SeverTV
+http://kinowalk.hopto.org/severtv_live
+#EXTINF:-1,SANSEY_RU
+http://kinowalk.hopto.org/sansey_ru_live
+#EXTINF:-1,CZM Music
+http://kinowalk.hopto.org/czmmusic_live
+#EXTINF:-1,NZTV
+http://kinowalk.hopto.org/nztv_live
+#EXTINF:-1,VB_GH_and_RandB
+http://kinowalk.hopto.org/gh_and_randb_live
+#EXTINF:-1,POP World TV (720p)
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+#EXTINF:-1,Russian r
+http://live.redtraffic.xyz/russian.m3u8
+#EXTINF:-1,magic disney
+http://185.76.10.53:8080/srv5/magic_disney/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1,FilmBox + ONE
+https://live.uspeh.my/8938/video.m3u8?token=WhobqY9BarAQSVrK
+#EXTINF:-1,BCU FilMystic HDR
+https://live.uspeh.my/8880/video.m3u8?token=WhobqY9BarAQSVrK
+#EXTINF:-1,BOX Apocalypse HD
+https://live.uspeh.my/8441/video.m3u8?token=WhobqY9BarAQSVrK
+#EXTINF:-1,Baraem (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+#EXTINF:-1,Cartoon Network MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1,JeemTV (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1,Nick Jr. Arabia (1080p)
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1,Nicktoons Arabia (1080i)
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1,Rai Yoyo (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-shift="0",М24 Москва
+https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
+#EXTINF:-1,ПТВ
+https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=RqQza13Ro4UeKu7IwmQbHA&e=2070623502
+#EXTINF:-1,Рифей
+https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=7e16kFowncLriG9eElNY7g&e=2070623512
+#EXTINF:-1 tvg-shift="0",Липецкое время 24
+https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
