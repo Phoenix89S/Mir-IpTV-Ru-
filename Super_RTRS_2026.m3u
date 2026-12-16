@@ -25951,8 +25951,8 @@ https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
 http://23.237.104.106:8080/USA_DISNEY_JUNIOR/index.m3u8
 #EXTINF:-1,Disney XD (Poland) (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1 [OLD],Disney XD (United States) (720p)
-http://89.187.179.148:826/1368/gXwiagaXda/1672
+#EXTINF:-1,Disney XD (United States) (720p)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
 #EXTINF:-1,EBS Kids (400p) [Not 24/7]
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1,ETV 2 (720p)
@@ -27613,7 +27613,7 @@ http://194.213.121.1:4321/udp/228.0.0.229:1234
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1,Botflix Kids (1080p)
 https://hls.botflix.tv/kids/index.m3u8
-#EXTINF:-1,Tooncast Brasil (480p)
+#EXTINF:-1 [OLD],Tooncast Brasil (480p)
 https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1,like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="General",Belsat TV
 http://138.201.201.47/playlist.php?id=belsattv
@@ -32250,7 +32250,7 @@ https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=7y
 #EXTINF:-1,Кинолаффка
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=BRP1-xdKcp_An8IGzRTh4w&e=2097192833
 #EXTINF:-1,Кино и Жизнь
-https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=SdTvLCeA4uPCEa_3CFZC0w&e=2097192834
 #EXTINF:-1,Пес и Ко
 http://185.46.16.239:8000/Pes_i_Ko
 #EXTINF:-1,НАШЕ НОВОЕ КИНО
@@ -32985,7 +32985,7 @@ https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 https://live.uspeh.my/8151/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1,Russian Travel Guide HD
 https://live.uspeh.my/8173/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1,🚦❄️15.12.2026|15-55|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 [OLD],🚦❄️15.12.2026|15-55|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1,Light Channel
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
@@ -33105,6 +33105,22 @@ https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=Vg
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=cTa5paUkUsRWerAc78AGEA&e=2097192869
 #EXTINF:-1 tvg-id="che" tvg-shift="0",12 Череповец
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
+#EXTINF:-1,.Red
+http://178.124.152.238:8088/sony
+#EXTINF:-1,🚦❄️16.12.2026|10-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:-1,BabyTV MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1,Urban Kids (720p)
+https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
+#EXTINF:-1,Marvel
+https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=Ksn6bOw861kgW75is65SvA&e=2097192842
+#EXTINF:-1,HHQ
+https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=k6sed2FVQwnGwyD76w0jfw&e=2097192844
+#EXTINF:-1,Сангат
+https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=Jov-SkwDhZHcTs2ieF2vmw&e=2097192852
+#EXTINF:-1 tvg-shift="4",Ямал
+https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=nLi8JiM-U93nAtcqryZUnw&e=2097192866
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
