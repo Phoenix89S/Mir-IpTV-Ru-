@@ -21170,7 +21170,7 @@ https://live.uspeh.my/8065/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1,Психология
 http://tv.ttk.mx:9033
 #EXTINF:-1 tvg-id="yu",Союзный
-https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vbnHdt_1ME7w0ugoljQnjg&e=2093347105&
+https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1 [OLD],Таврия ТВ
 https://rtpmedia-pull-hls.cdnvideo.ru/rtpmedia-pull/stream1/playlist.m3u8
 #EXTINF:-1 tvg-shift="3" [OLD],Томское время
@@ -26889,7 +26889,7 @@ https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 http://91.224.16.9:7779/Oplot_2/index.m3u8
 #EXTINF:-1,Boing (Italy) HD (1080p)
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
-#EXTINF:-1,Cartoonito HD (720p)
+#EXTINF:-1 [OLD],Cartoonito HD (720p)
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 #EXTINF:-1 [OLD],Disney Channel (Germany) HD
 http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
@@ -27241,11 +27241,11 @@ https://streaming.televizor-24-tochka.ru/live/29.m3u8
 https://streaming.televizor-24-tochka.ru/live/24.m3u8
 #EXTINF:-1,ТВ3
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
-#EXTINF:-1 [OLD],Canal J (1080p)
+#EXTINF:-1,Canal J (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
 #EXTINF:-1 [OLD],Cartoon Network Western Europe Portugal (576p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F327818589842dbaee1327c
-#EXTINF:-1 [OLD],Disney Channel (France)
+#EXTINF:-1,Disney Channel (France)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
 #EXTINF:-1 [OLD],Nickelodeon (Portugal)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F398241518529a84217dd1f
@@ -33121,6 +33121,42 @@ https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=k6
 https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=Jov-SkwDhZHcTs2ieF2vmw&e=2097192852
 #EXTINF:-1 tvg-shift="4",Ямал
 https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=nLi8JiM-U93nAtcqryZUnw&e=2097192866
+#EXTINF:-1,У КРАЯ БЕЗДНЫ
+http://kinowalk.hopto.org/ddator_live
+#EXTINF:-1,Boomerang (United Kingdom) (1080p)
+http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+#EXTINF:-1,Cartoon Network (United Kingdom) (1080p)
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1,Cartoonito (Italy) HD (720p)
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1,Cartoonito (United Kingdom) (576p)
+http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
+#EXTINF:-1,FunBox (1080p)
+http://186.148.196.100:8000/play/a00d
+#EXTINF:-1,Nickelodeon (United Kingdom) (1080p)
+http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
+#EXTINF:-1,Sky Kids (720p)
+http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1,Smurf TV (1080p)
+https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
+#EXTINF:-1,Tooncast Brasil
+https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
+#EXTINF:-1,Upin & Ipin Channel (360p)
+https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
+#EXTINF:-1,like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Viasat Kino World
+http://138.201.201.47/playlist.php?id=viasat_world
+#EXTINF:-1,Анимач
+https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852
+#EXTINF:-1,Рик и Морти
+https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=kmXLJjh3VgpaL_M8man53A&e=2097192871
+#EXTINF:-1,Мультимейшин
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=fF8kTTy4tz4TAYspwEunTA&e=2097192872
+#EXTINF:-1,Мультач
+https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=1BFfixHvZoUuC4ebgWjtzA&e=2097192872
+#EXTINF:-1,Мультаташечки
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=Koa_0sl2VHILt72vXCvkbA&e=2097192873
+#EXTINF:-1 tvg-id="yu",Ключайка
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=WWdk4KZ8pSY3wiQ3X4qrhA&e=2097192874
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
