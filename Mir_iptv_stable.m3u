@@ -8285,6 +8285,8 @@ https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5c
 http://91.235.165.117:8002/play/a070/index.m3u8
 #EXTINF:-1 group-title="Казахстан 🇰🇿",Казахстан 24
 https://stream8.cinerama.uz/1408/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Казахстан 🇰🇿",Qazaqstan KZ
+https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кыргызстан 🇰🇬",312
 http://176.126.166.43:1935/live/312musik/chunklist_w1516016500.m3u8
 #EXTINF:-1 group-title="Кыргызстан 🇰🇬",Silk Way KG
@@ -8903,7 +8905,7 @@ https://d9rd4243pcy92.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
 #EXTINF:-1 group-title="RELAX 💐" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" ,Fireplace 4K
 https://jmp2.uk/stvp-KRBD44000025L
-#EXTINF:-1 group-title="RELAX 💐"Stingray Naturescape
+#EXTINF:-1 group-title="RELAX 💐",Stingray Naturescape
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
 #EXTINF:-1 group-title="RELAX 💐",КАМИН
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=83
