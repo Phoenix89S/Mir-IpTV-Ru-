@@ -13,135 +13,137 @@ http://31.148.48.15/Match_Igra/index.m3u8
 http://31.148.48.15/Match_Nash_Sport/index.m3u8
 #EXTINF:-1 tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png" group-title="Спортивные",3.0.7 Матч!
 http://catchup.videoline.ru/match/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO ZAL (VPN)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-11/0d/f2/0df2456f085894351d2e7ef88e44d7f6.jpg",3.0.8 Матч (2025)
+#EXTINF:-1 group-title="ТЕСТ-19-12",3.0.8 Матч ТВ
+http://185.249.173.133:3333/play/a0as/index.m3u8
+#EXTINF:-1 group-title="KINO ZAL (VPN)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-11/0d/f2/0df2456f085894351d2e7ef88e44d7f6.jpg",3.0.9 Матч (2025)
 https://river-6-604.rtbcdn.ru/hls-vod/i0rCkqE2VAPYmAMUC-74dw/1797687538/2586/0x5000039ce820356d/0f7c933293334c999e8120ce6606c2f1.mp4.m3u8?i=1280x720_838&streams=v1a1
-#EXTINF:-1 group-title="SPORT 🏆",3.0.9 Матч ТВ
-http://5.188.221.43:8080/play/match
 #EXTINF:-1 group-title="SPORT 🏆",3.0.10 Матч ТВ
+http://5.188.221.43:8080/play/match
+#EXTINF:-1 group-title="SPORT 🏆",3.0.11 Матч ТВ
 http://31.131.141.195:8000/play/1030/index.m3u8
-#EXTINF:-1 group-title="Инет",3.0.11 Матч ТВ
+#EXTINF:-1 group-title="Инет",3.0.12 Матч ТВ
 http://185.46.16.239:8000/Match_TV
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.12 Матч ТВ
+#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.13 Матч ТВ
 https://flussonic.mkpnet.ru/tv-d3098523a4409835/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.13 Матч! Арена
+#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.14 Матч! Арена
 https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.14 Матч! Игра
+#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.15 Матч! Игра
 https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.15 Матч! Премьер
+#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.16 Матч! Премьер
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.16 Матч! Страна
+#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",3.0.17 Матч! Страна
 https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
-#EXTINF:-1 group-title="Армения test🇦🇲",3.0.17 МАТЧ БОЕЦ
+#EXTINF:-1 group-title="Армения test🇦🇲",3.0.18 МАТЧ БОЕЦ
 http://91.205.196.7:8000/play/a02s
-#EXTINF:-1 group-title="Армения test🇦🇲",3.0.18 МАТЧ ПЛАНЕТА
+#EXTINF:-1 group-title="Армения test🇦🇲",3.0.19 МАТЧ ПЛАНЕТА
 http://91.205.196.7:8000/play/a02u
-#EXTINF:-1 group-title="Армения test🇦🇲",3.0.19 МАТЧ ФУТБОЛ 1 HD
+#EXTINF:-1 group-title="Армения test🇦🇲",3.0.20 МАТЧ ФУТБОЛ 1 HD
 http://91.205.196.7:8000/play/a02z
-#EXTINF:-1 group-title="Армения test🇦🇲",3.0.20 МАТЧ ФУТБОЛ 2 HD
+#EXTINF:-1 group-title="Армения test🇦🇲",3.0.21 МАТЧ ФУТБОЛ 2 HD
 http://91.205.196.7:8000/play/a030
-#EXTINF:-1 group-title="Antenna TV",3.0.21 Матч! Футбол 1 HD
+#EXTINF:-1 group-title="Antenna TV",3.0.22 Матч! Футбол 1 HD
 https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
-#EXTINF:-1 group-title="Antenna TV",3.0.22 Матч! Футбол 2 HD
+#EXTINF:-1 group-title="Antenna TV",3.0.23 Матч! Футбол 2 HD
 https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
-#EXTINF:-1 group-title="Antenna TV",3.0.23 Матч! Футбол 3 HD
+#EXTINF:-1 group-title="Antenna TV",3.0.24 Матч! Футбол 3 HD
 https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
-#EXTINF:-1 group-title="Antenna TV",3.0.24 Матч! Арена
+#EXTINF:-1 group-title="Antenna TV",3.0.25 Матч! Арена
 https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
-#EXTINF:-1 group-title="Antenna TV",3.0.25 Матч! Страна
+#EXTINF:-1 group-title="Antenna TV",3.0.26 Матч! Страна
 https://fr-01.smotret-televizor.sbs/live/Q4_YkTfCeHt6JZ3s.m3u8
-#EXTINF:-1 group-title="Antenna TV",3.0.26 Матч! Планета
+#EXTINF:-1 group-title="Antenna TV",3.0.27 Матч! Планета
 https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8
-#EXTINF:0,3.0.27 МАТЧ! СТРАНА
+#EXTINF:0,3.0.28 МАТЧ! СТРАНА
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/107/index.m3u8
-#EXTINF:0,3.0.28 Матч! Планета
+#EXTINF:0,3.0.29 Матч! Планета
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/123/index.m3u8
-#EXTINF:0,3.0.29 Матч! Футбол 1
+#EXTINF:0,3.0.30 Матч! Футбол 1
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/124/index.m3u8
-#EXTINF:0,3.0.30 МАТЧ ПРЕМЬЕР
+#EXTINF:0,3.0.31 МАТЧ ПРЕМЬЕР
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/531/index.m3u8
-#EXTINF:0,3.0.31 Матч! Футбол 3
+#EXTINF:0,3.0.32 Матч! Футбол 3
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/522/index.m3u8
-#EXTINF:0,3.0.32 Матч! Арена
+#EXTINF:0,3.0.33 Матч! Арена
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/528/index.m3u8
-#EXTINF:0,3.0.33 Матч! Игра
+#EXTINF:0,3.0.34 Матч! Игра
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/529/index.m3u8
-#EXTINF:0,3.0.34 Матч! Футбол 2
+#EXTINF:0,3.0.35 Матч! Футбол 2
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/530/index.m3u8
-#EXTINF:0,3.0.35 Матч ТВ
+#EXTINF:0,3.0.36 Матч ТВ
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/535/index.m3u8
-#EXTINF:0,3.0.36 Матч! Боец
+#EXTINF:0,3.0.37 Матч! Боец
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/150/index.m3u8
-#EXTINF:0,3.0.37 Матч! Футбол 3 HD
+#EXTINF:0,3.0.38 Матч! Футбол 3 HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/206/index.m3u8
-#EXTINF:0,3.0.38 Матч! Арена HD
+#EXTINF:0,3.0.39 Матч! Арена HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/207/index.m3u8
-#EXTINF:0,3.0.39 Матч! Футбол 2 HD
+#EXTINF:0,3.0.40 Матч! Футбол 2 HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/211/index.m3u8
-#EXTINF:0,3.0.40 Матч! HD
+#EXTINF:0,3.0.41 Матч! HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/212/index.m3u8
-#EXTINF:0,3.0.41 МАТЧ ПРЕМЬЕР HD
+#EXTINF:0,3.0.42 МАТЧ ПРЕМЬЕР HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/220/index.m3u8
-#EXTINF:0,3.0.42 Матч! Футбол 1 HD
+#EXTINF:0,3.0.43 Матч! Футбол 1 HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/222/index.m3u8
-#EXTINF:0,3.0.43 Матч! Игра HD
+#EXTINF:0,3.0.44 Матч! Игра HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/225/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png",3.0.44 Матч!
+#EXTINF:-1 group-title="Основные" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png",3.0.45 Матч!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
-#EXTINF:-1 group-title="Спортивные",3.0.45 Матч! Футбол 3
+#EXTINF:-1 group-title="Спортивные",3.0.46 Матч! Футбол 3
 http://185.57.68.33/110/index.m3u8
-#EXTINF:-1 group-title="Кинозалы Rutube" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png",3.0.46 Матч!
+#EXTINF:-1 group-title="Кинозалы Rutube" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png",3.0.47 Матч!
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=PcjbkgzSvU1di3dLLdw45Q&e=2096976208
-#EXTINF:0 group-title="Спорт",3.0.47 Матч Премьер
+#EXTINF:0 group-title="Спорт",3.0.48 Матч Премьер
 http://s05.wsbof.com/nash-futbol/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.48 Матч Премьер HD
+#EXTINF:0 group-title="Спорт",3.0.49 Матч Премьер HD
 http://s05.wsbof.com/match-premier-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.49 МАТЧ! Футбол 1
+#EXTINF:0 group-title="Спорт",3.0.50 МАТЧ! Футбол 1
 http://s05.wsbof.com/match-futbol-1/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.50 МАТЧ! Футбол 1 HD
+#EXTINF:0 group-title="Спорт",3.0.51 МАТЧ! Футбол 1 HD
 http://s05.wsbof.com/match-futbol-1-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.51 МАТЧ! Футбол 2
+#EXTINF:0 group-title="Спорт",3.0.52 МАТЧ! Футбол 2
 http://s05.wsbof.com/match-futbol-2/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.52 МАТЧ! Футбол 2 HD
+#EXTINF:0 group-title="Спорт",3.0.53 МАТЧ! Футбол 2 HD
 http://s05.wsbof.com/match-futbol-2-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.53 МАТЧ! Футбол 3
+#EXTINF:0 group-title="Спорт",3.0.54 МАТЧ! Футбол 3
 http://s05.wsbof.com/match-futbol-3/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.54 МАТЧ! Футбол 3 HD
+#EXTINF:0 group-title="Спорт",3.0.55 МАТЧ! Футбол 3 HD
 http://s05.wsbof.com/match-futbol-3-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.55 Матч ТВ
+#EXTINF:0 group-title="Спорт",3.0.56 Матч ТВ
 http://s05.wsbof.com/match/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.56 Матч ТВ HD
+#EXTINF:0 group-title="Спорт",3.0.57 Матч ТВ HD
 http://s05.wsbof.com/match-tv-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.57 Матч! Игра
+#EXTINF:0 group-title="Спорт",3.0.58 Матч! Игра
 http://s05.wsbof.com/match-igra/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.58 Матч! Игра HD
+#EXTINF:0 group-title="Спорт",3.0.59 Матч! Игра HD
 http://s05.wsbof.com/match-igra-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.59 Матч! Арена
+#EXTINF:0 group-title="Спорт",3.0.60 Матч! Арена
 http://s05.wsbof.com/match-arena/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.60 Матч! Арена HD
+#EXTINF:0 group-title="Спорт",3.0.61 Матч! Арена HD
 http://s05.wsbof.com/match-arena-hd-orig/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.61 Матч! Страна
+#EXTINF:0 group-title="Спорт",3.0.62 Матч! Страна
 http://s05.wsbof.com/match-nash-sport/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.62 Матч! Страна HD
+#EXTINF:0 group-title="Спорт",3.0.63 Матч! Страна HD
 http://s05.wsbof.com/match-strana-hd/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.63 Матч! Планета
+#EXTINF:0 group-title="Спорт",3.0.64 Матч! Планета
 http://s05.wsbof.com/match-planeta/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.64 МАТЧ! Боец
+#EXTINF:0 group-title="Спорт",3.0.65 МАТЧ! Боец
 http://s05.wsbof.com/match-boec/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Спорт",3.0.65 Матч! Боец HD
+#EXTINF:0 group-title="Спорт",3.0.66 Матч! Боец HD
 http://s05.wsbof.com/match-boec-hd/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Россия +2ч",3.0.66 Матч ТВ (+2)
+#EXTINF:0 group-title="Россия +2ч",3.0.67 Матч ТВ (+2)
 http://s05.wsbof.com/match-plus-2/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Россия +4ч",3.0.67 Матч ТВ (+4)
+#EXTINF:0 group-title="Россия +4ч",3.0.68 Матч ТВ (+4)
 http://s05.wsbof.com/match-plus-4/mpegts?token=a0ac444f
-#EXTINF:0 group-title="Россия +7ч",3.0.68 Матч ТВ (+7)
+#EXTINF:0 group-title="Россия +7ч",3.0.69 Матч ТВ (+7)
 http://s05.wsbof.com/match-plus-7/mpegts?token=a0ac444f
-#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2042.png" group-title="Спортивные",3.0.69 Матч! СТРАНА
+#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2042.png" group-title="Спортивные",3.0.70 Матч! СТРАНА
 http://bl.uma.media/live/291663/HLS/4614144_3/2/1/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2044.png" group-title="Спортивные",3.0.70 Матч! ФУТБОЛ 1 HD
+#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2044.png" group-title="Спортивные",3.0.71 Матч! ФУТБОЛ 1 HD
 http://bl.uma.media/live/126863/HLS/6866944_4/2/1/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2003.png" group-title="Спортивные",3.0.71 Матч! АРЕНА HD
+#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2003.png" group-title="Спортивные",3.0.72 Матч! АРЕНА HD
 http://bl.uma.media/live/126868/HLS/6866944_4/2/1/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2043.png" group-title="Спортивные",3.0.72 Матч! ПЛАНЕТА
+#EXTINF:-1 tvg-logo="http://epg.it999.ru/img2/2043.png" group-title="Спортивные",3.0.73 Матч! ПЛАНЕТА
 http://bl.uma.media/live/126869/HLS/6866944_3/2/1/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@Plus1",4.1.1 НТВ +1 (576p)
 https://cdn.ntv.ru/ntv1/playlist.m3u8
@@ -3281,7 +3283,7 @@ http://rusradio.hostingradio.ru/rusradio96.aacp
 http://hitfm.hostingradio.ru/hitfm128.mp3
 #EXTINF:-1 tvg-id="yumor-fm" tvg-logo="https://iptvx.one/picons/yumor-fm.png" group-title="Радио",Юмор FM
 https://pub0301.101.ru:8443/stream/air/mp3/256/102
-#EXTINF:-1,🚦❄️18.12.2026|11-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️19.12.2026|11-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
@@ -3303,6 +3305,34 @@ http://178.134.1.158:8081/nauka/index.m3u8
 http://178.124.153.123:44400/rtg
 #EXTINF:-1 group-title="Tест-17-08",Navo
 http://185.121.1.163:8083/Navo/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Planet
+http://185.249.173.133:3333/play/a07b/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju Explore
+http://185.249.173.133:3333/play/a0b3/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju Nature
+http://185.249.173.133:3333/play/a0b5/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Наука
+http://185.249.173.133:3333/play/a09l/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Дикий
+http://185.249.173.133:3333/play/a0ak/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Живи активно HD
+http://185.249.173.133:3333/play/a08l/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Загородная жизнь
+http://185.249.173.133:3333/play/a07q/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Моя Планета
+http://185.249.173.133:3333/play/a09m/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мужской
+http://185.249.173.133:3333/play/a07p/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Детский Мир
+http://185.249.173.133:3333/play/a07w/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мульт
+http://185.249.173.133:3333/play/a09o/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мультиландия
+http://185.249.173.133:3333/play/a0ae/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Sport Plus Kazakhstan
+http://185.249.173.133:3333/play/a0c0/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",QAZSPORT HD
+http://185.249.173.133:3333/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="The Explorers" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/The%20Explorers.png" catchup-days="0", The Explorers
 https://live.uspeh.my/9486/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="TERRA" group-title="Познавательные"  tvg-logo="https://icon.uspeh.my/icon/TERRA%20HD.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8078/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14", TERRA
@@ -9333,6 +9363,66 @@ https://kgtv.online/live/1vbl08oct2/index.m3u8
 https://kgtv.online/live/4y8tli9oj3/master.m3u8
 #EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784480207/ge3k4tie4i65obkvmgpw.jpg",TRT Müzik
 https://kgtv.online/live/c7rd14cojp/master.m3u8
+#EXTINF:-1 group-title="Tube(VPN)",Киножелезо
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=OfV8xH1tsWAfCV1aZiCc0g&e=2097366147&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Кинолаффка
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=1wF074zk90sqXtSCo-74ag&e=2097366147&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Кино и Жизнь
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=9K3J-xkv1JMAsoOemt3Cvw&e=2097366148&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Fox
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=R70cIToaPbmo8iUc-O2E3Q&e=2097366148&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Fox Life
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=WJsIxS252jbUAOt6OHoeJA&e=2097366148&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Мелодрамы
+https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=3H7SWVzafRiqzxuGW2-wxQ&e=2097366149&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Дорамы
+https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=Uu1bGB03bvYDPTofcnthxg&e=2097366149&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Фэнтези фильмы
+https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=ZZWWCrNs_Sk3m6eHWQkl5g&e=2097366149&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Триллеры фильмы
+https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=4G-3laoNAkMOy-tikqseOg&e=2097366149&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Ужасы фильмы
+https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=PSYoau3crWNWjxVc3OgVWw&e=2097366150&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Криминальные фильмы
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=UXmjIMtp8d6_9F3czU1VoA&e=2097366150&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Фантастические фильмы
+https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=8MRUVhTRx6wa7rHoxX8taA&e=2097366151&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Экшн фильмы
+https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=mwlFUSg_joNmE9DfU6ZaHQ&e=2097366151&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Комедийные фильмы
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=nn6eVgrCuQea01uMj5VJhg&e=2097366151&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Приключенческие фильмы
+https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=gDduJUNGQKoNoxw3CJzp1g&e=2097366152&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Индийские фильмы
+https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=imCAlkIgmsjSlqtb4K2HAg&e=2097366152&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Турецкие фильмы
+https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=dAWlA92aLGgHHntzOMsIRA&e=2097366152&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Латиноамериканские фильмы
+https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=F90YpFW-pFRrQ0DOT6a1Xg&e=2097366152&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Детективы каждый день
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=uzhWwQqRqLFEVBX_Lp1CaQ&e=2097366153&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Фильмач
+https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=0L32GntJ_DtoD5tSnaNwlw&e=2097366153&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Apple TV+Action Time
+https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=PMHkh6o3BhBiiH_pD1kJrQ&e=2097366154&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Драматические фильмы
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=DKxgXVu4F2Y3yEEc3lXo6Q&e=2097366154&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Epic Media Love
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=DWvYQ6pdF4h0SRK7DqXwow&e=2097366154&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Epic Media Plus
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=L3DU70H2011saJTdMrazCw&e=2097366154&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Amazon Prime Video mans' club
+https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=_hgBWTC3Z_LoSXt2HRiFXg&e=2097366155&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Звездные войны
+https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=ICEV_8vum7z_7mA7OQnAig&e=2097366155&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Гарри Поттер
+https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=X0sOXa2OVsFFC2itfxNlQw&e=2097366155&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Властелин колец
+https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=3tdkbkT5Vj09kPK3GCy-_w&e=2097366155&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Marvel
+https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=FuFZNcNGLgOEjrJm9tg_Xg&e=2097366156&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Вселенная DC
+https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=JRcInIusHD3tXif4QRRcFQ&e=2097366156&scheme=https
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", UA:Перший
 https://ext.cdn.nashnet.tv/228.0.2.45/index.m3u8
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", Прямий
@@ -9377,6 +9467,38 @@ https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", Капучино TV
 http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Amedia 1
+http://185.249.173.133:3333/play/a07i/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",TV XXI
+http://185.249.173.133:3333/play/a09n/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Zee Russia
+http://185.249.173.133:3333/play/a08y/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",FilmBox
+http://185.249.173.133:3333/play/a08s/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Star Cinema
+http://185.249.173.133:3333/play/a0a9/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Star Family
+http://185.249.173.133:3333/play/a0a8/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000
+http://185.249.173.133:3333/play/a0b2/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000 action
+http://185.249.173.133:3333/play/a0b1/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000 р
+http://185.249.173.133:3333/play/a0b0/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Comedy
+http://185.249.173.133:3333/play/a073/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Megahit
+http://185.249.173.133:3333/play/a0ao/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Premiere
+http://185.249.173.133:3333/play/a071/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Serial
+http://185.249.173.133:3333/play/a07c/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Кино 24
+http://185.249.173.133:3333/play/a09p/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Кино ТВ HD
+http://185.249.173.133:3333/play/a07a/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",НСТВ
+http://185.249.173.133:3333/play/a09r/index.m3u8
 #EXTINF:-1 group-title="Армения test🇦🇲",VIJU TV 1000 HD
 http://91.205.196.7:8000/play/a02j
 #EXTINF:-1 group-title="Армения test🇦🇲",КИНОМИКС HD
