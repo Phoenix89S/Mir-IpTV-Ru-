@@ -3143,7 +3143,7 @@ http://rusradio.hostingradio.ru/rusradio96.aacp
 http://hitfm.hostingradio.ru/hitfm128.mp3
 #EXTINF:-1 tvg-id="yumor-fm" tvg-logo="https://iptvx.one/picons/yumor-fm.png" group-title="Радио",Юмор FM
 https://pub0301.101.ru:8443/stream/air/mp3/256/102
-#EXTINF:-1,🚦❄️22.12.2026|06-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️24.12.2026|11-05|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
@@ -3491,6 +3491,80 @@ http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936907/video.m3u8?token=bWFn
 http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/SETANTA_EVENT_2/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:0 tvg-id="elb3473" catchup="flussonic" catchup-days="3" tvg-name="Загородная жизнь" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zagorodnaya-zhizn.png",Загородная жизнь
 http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/zagorodnayazhiznhd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:-1 group-title="TVPLUS LLC",Бобёр
+https://str5.tvcom.uz/128/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Загородный
+https://str2.tvcom.uz/97/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Живи
+https://str2.tvcom.uz/71/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Живи Активно
+https://str2.tvcom.uz/81/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Охота и рыбалка
+https://str5.tvcom.uz/46/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Охотник и Рыболов
+https://str5.tvcom.uz/154/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Драйв
+https://str5.tvcom.uz/77/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Авто Плюс
+https://str5.tvcom.uz/44/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Дикая Охота
+https://str5.tvcom.uz/203/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Дикая Рыбалка
+https://str5.tvcom.uz/226/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Приключения
+https://str2.tvcom.uz/159/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Точка Отрыва
+https://str5.tvcom.uz/248/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Insight TV
+https://str2.tvcom.uz/158/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Глазами Туриста
+https://str2.tvcom.uz/163/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Museum TV
+https://str5.tvcom.uz/258/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Живая Природа
+https://str5.tvcom.uz/101/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Discovery Channel
+https://str5.tvcom.uz/59/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Viasat Nature
+https://str5.tvcom.uz/141/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Viasat Explore
+https://str5.tvcom.uz/49/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Viasat History
+https://str5.tvcom.uz/50/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",National Geographic
+https://str2.tvcom.uz/20/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Nat Geo Wild
+https://str5.tvcom.uz/168/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Animal Planet
+https://str5.tvcom.uz/17/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",В мире животных
+https://str5.tvcom.uz/82/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Живая Планета
+https://str5.tvcom.uz/162/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",OCEAN TV
+https://str5.tvcom.uz/175/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Техно 24
+https://str2.tvcom.uz/45/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Наука
+https://str2.tvcom.uz/123/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Первый Космический
+https://str5.tvcom.uz/155/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Тайны галактики
+https://str2.tvcom.uz/134/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Культура
+https://str2.tvcom.uz/52/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Усадьба
+https://str2.tvcom.uz/99/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Здоровое ТВ
+https://str2.tvcom.uz/73/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Кухня ТВ
+https://str2.tvcom.uz/19/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Загородная жизнь
+https://str2.tvcom.uz/132/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",ZooПарк
+https://str2.tvcom.uz/89/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Домашние Животные
+https://str5.tvcom.uz/57/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="KINO ZAL",Ласкаво просимо до капкану|2013|Бойовик|Кримінал|Трилер|Велика Британія|США
 https://jk19ocmjeoyql3tj.ashdi.vip/content/stream/new/welcome_to_the_punch_2013_bdremux_1080p_163476/hls/1080/index.m3u8
 #EXTINF:-1 group-title="KINO ZAL",Машина війни 2026|Велика Британія|Австралія|Нова Зеландія|США|екшн|фантастика|трилер
@@ -8227,6 +8301,10 @@ https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXA
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 group-title="KINO+📺",Бровари Кіно TV
 https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
+#EXTINF:-1 group-title="KINO+📺",Scream HD
+http://88.218.242.237:8001/Scream_HD
+#EXTINF:-1 group-title="KINO+📺",Detective Jam HD
+http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 group-title="KINO+📺",Hollywood
 http://212.42.102.51:802/play/hollywood
 #EXTINF:-1 group-title="KINO+📺",Иллюзион+
@@ -9593,14 +9671,10 @@ http://185.249.173.133:3333/play/a09p/index.m3u8
 http://185.249.173.133:3333/play/a07a/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-19-12",НСТВ
 http://185.249.173.133:3333/play/a09r/index.m3u8
-#EXTINF:-1 group-title="TEST-29",detective_lam_hd HD
-http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 group-title="TEST-29",explorers_hd HD
 http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 group-title="TEST-29",magnat HD
 http://88.218.242.237:8001/Magnat_HD
-#EXTINF:-1 group-title="TEST-29",Scream HD
-http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 group-title="TEST-29",Еда
 http://88.218.242.237:8001/eda
 #EXTINF:-1 group-title="TEST-29",romance_hd HD
