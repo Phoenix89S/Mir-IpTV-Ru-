@@ -25133,7 +25133,7 @@ https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_TAKT/variant.m3u8
 https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_SEIM/variant.m3u8
 #EXTINF:-1 tvg-id="yu" tvg-shift="2",Новое время | ХМАО-Югра
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RADUZNYI/variant.m3u8
-#EXTINF:-1,ТСВ | Приднестровье
+#EXTINF:-1 [OLD],ТСВ | Приднестровье
 https://tsv.md/stream/hls/tsv-online/index.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Radio Brianza TV
 https://57068da1deb21.streamlock.net/radiorbs/radiorbs/playlist.m3u8
@@ -25761,7 +25761,7 @@ https://live.uspeh.my/9487/video.m3u8?token=CnzFfhGywnYLtwQr
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
 #EXTINF:-1 [OLD],Беларусь 5 (3) | Беларусь
 http://radio.tvs.by/BT5/index.m3u8
-#EXTINF:-1,TV1 KG | Кыргызстан
+#EXTINF:-1 [OLD],TV1 KG | Кыргызстан
 http://212.2.225.30:1935/live/site.stream/playlist.m3u8
 #EXTINF:-1 [OLD],Nickelodeon (720p)
 http://198.58.104.90:8989/nickelodeon/index.m3u8
@@ -26794,7 +26794,7 @@ http://kinowalk.hopto.org/vhs90e_live
 #EXTINF:-1,Фильмоскоп
 http://kinowalk.hopto.org/filmscope_live
 #EXTINF:-1,Х-TV
-https://kinowalk.hopto.org/durkalive_live
+http://kinowalk.hopto.org/durkalive_live
 #EXTINF:-1,Kira_freak
 https://kinowalk.hopto.org/kirafreak_live
 #EXTINF:-1 [OLD],Dimpon
@@ -27475,7 +27475,7 @@ https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 http://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 [OLD],Univer Универ (2)
 http://cdn.universmotri.ru/live/univer.sdp_1080p/playlist.m3u8
-#EXTINF:-1,Кинозалы 6s
+#EXTINF:-1 [OLD],Кинозалы 6s
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/index.m3u8
 #EXTINF:-1,100% Горького
 https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
