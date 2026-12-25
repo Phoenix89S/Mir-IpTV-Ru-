@@ -126,7 +126,7 @@ http://stream-tv.ew21.ru/006/video.m3u8?hash=TN66TE4YB
 #EXTINF:-1,Россия К
 https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="culture",Культура
-http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/941/index.m3u8
+https://str2.tvcom.uz/52/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 [OLD],Арктика 24
 https://vk.com/video-213370539_456239018
 #EXTINF:-1 tvg-shift="2",Башкортостан 24 HD
@@ -6324,7 +6324,7 @@ https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
 #EXTINF:-1 [OLD],Zoopark (576i)
 https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
 #EXTINF:-1,NTV HD (1080p)
-http://flussonic.linkintel.ru/ntv/index.m3u8
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
 #EXTINF:-1,Subbota! (1080p)
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 #EXTINF:-1,U (720p)
@@ -16857,8 +16857,8 @@ https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 [OLD],Babyfirst
 https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8
-#EXTINF:-1 [OLD],BabyTV Spain (1080p)
-http://181.78.12.119:16123/play/ch01/index.m3u8
+#EXTINF:-1,BabyTV Spain (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
 #EXTINF:-1 [OLD],Balapan TV (1080p)
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 [OLD],Banijay Mr Bean Animé (1080p)
@@ -16974,7 +16974,7 @@ https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 #EXTINF:-1 [OLD],Minimax (576p) (576p)
 http://88.212.15.19/live/test_minimax/playlist.m3u8
 #EXTINF:-1,Moonbug Kids (1080p)
-https://moonbug-rokuus.amagi.tv/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
 #EXTINF:-1,Mr Bean Live Action (1080p)
 https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 [OLD],Mr. Bean Animated (1080p)
@@ -17072,7 +17072,7 @@ https://dltiqboxjw21d.cloudfront.net/index.m3u8
 #EXTINF:-1,Tiguerito TV (720p) [Not 24/7]
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1,Tiny Pop (1080p)
-https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
+https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-rakutenuk/cb7d3e4f7b726f8c9999376cd9f547f3d1006681563ad7316cad5e9420c91853d7b9f7c0e74feb690dbd7ba33e40340d0136d41cc07c11dfa32bfb086a384837c293a20287dd4755a2a55e793acc190e39ee0f15ce24562999fb0c52d468e137555aa82e6b553982f25bad7752c5810a8a6f5fd2ef88376635455e9a5943e5b24aa0ade75a44df64a9ac14489c2f58e68314c8c915ee84dc469745d722f247999aa482db16888cab43f803f10b1a4c3078988d709dce62bfdee82f53d8227a431a04b5a696b3186ad6450e08fafbcef267f942cbc470d13064ec549e1fd136df3af071cd8e4fa4be84db475730a7c164753eb0e0d2ef915624b864a1ea83af72788ac913794af66ed730393d9cfcdf1b96b167fcc672d3e23c456f99c211cbc9e5d2b6e7df10e64fbac6f08b025242621d079462b59369cf21af1ec2aa42780e1d1ed8f03bc582ca613467598f835beb1f16ada9e8e9be5f61b80a715bec73e656047ec731780e81479b8f3736f54c7884312ec44a21967dffb722e1a2d5f13932b1aca1289b3ab8ed5288b668d16c384a3da1e63a60464373c4eb68190f75c24be3c6cbe6727b648695c8f09a125276381341338af2f74f889acf3b1829d4412a12187a7d8405dd7ccb05474e3adf44afc6667581151e29e3b1365e5f539bc9ba84f5bfa023b376c1cafb3637611909cb32013551d0b9834df8365f41795c940a634caf0e5f5198f3a381b0a14c9fc636c050631070fae007480d2035094ecdc23b840db1c745f4cd9d0f95a2d943118771fa07479b9d8a39febf8493185bc6fd064f3deab957c4773ef813d13d81d175e7bd5a0219303221a8e973da719cedb3e471e346c24e076dd57cbe8aeab0d3594fe290584155633146260526767dd2bdd4601344e9b231943b8c8f45bb4d50697b2db283044db9f87818a3216770a0d2bfe1dfda0f11d36be665c86706995a042af3c334e6d9c89997866b473fcca5ae5e84b59191c9a4a34c191d652392d550472d9d4c9e8d03f2921c6cffb689f0d46a9b709046d1f5b521e972b2cab71bba9593eaed39005b580d6ea39d8a15dfaf3542bf6bc9722e179299e1fa718967de6dc2887ed18b3e3dbe394f53f0f8eb03e92899c41b0fc9a4677fd25513e0c1de073de9058429035cd0ecb7363cece22ec76cbc94d5386daf1e19c5667f408d32c3a69e484ec09d322170cc2a49a55a87dbeb447a27ada651032108383f58e06c4f09e1075b9d4ba1c5e5b66301af20ab2c1e96708ee074838329c7d1f5d2fefc1d448ed63f37d02ec6289801e7f8a6da1a8672508b63b23b6583fef9dfe9cdee96eefc3f7817bf65b828df54bbef80b057272b58fb2d1a6b0add3ee22a0072b5e574eb866e45a7d9dc35e2277164093511ea3898b730696002a8c75cbcfe4369486b11c9e227963295642aa57e569f3b4e3b2e267b6083b1ec3ad920db5690c57821e2a4968307c68d1effae81cf9f6803e373076f69b894aea0f16032ddb5abb0044da0ca449431543e0aa0fb836618e3e42301d987ac559a9d528e39172b4ef3a98f13ee5ea313cb7e7efb1af0de6c4cecac3d151aa41eb7ec526087079970759616fd0d7eda126a534a39b87ac769146c5b8917e7f7ae5228019600d40f1246dadde98a983d5e1c01531119617d12db4832a26b4321f55761f99099c29f859e1d1131e35db3db838b4a498386a499875db2d787fce6b7011d1aad370a1ff20e409172cb1815d2b252bd78869297865f07ba8275a03f85e655767210e98b316b192c68938740c15624de0dffda8af0c46ac3cdf237306e7e770a42d36f866463460de97dbec4193cf4ff9e6b0ad08ff2a3e4cfb38553e2a0f2509a9a446ad5fab530f0ebb436f55d0655850b571607b9b0505b39cc20a9ebd7e94303a22e954d582dece7fd3bb1b7147e539661b460ab772f53856e0168710b8bc55d8adcc55a7a2515490cedd4638a5e08a5742301c093438adf8f06c10090c0afff406a1c7134f87436233582496c5105fcb9f2c31c3be406f02b65a6d9b99e1a54698a9b58959d3e748194b800c871ec75ef72ff2c461c7dc7777d719d3e240a2d7b2018a94921e59aa6ecb4348c2dfc7b4cc800a57d37ba92021b82df7d8e7d7d539fd21441af67a13fa6998850e6786ee58eebcc0a/27/1920x1080_5903040/index.m3u8
 #EXTINF:-1 [OLD],Tom And Jerry (720p)
 https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 [OLD],Toon Goggles Junior (720p)
@@ -21200,7 +21200,7 @@ http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DIKAYARYBALKA/video.m3u8?token
 #EXTINF:-1 [OLD],Дом Кино Премиум
 http://185.76.10.53:8080/srv5/dom_kino_premium/playlist.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1,Живи Активно
-https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+https://str2.tvcom.uz/81/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 [OLD],Моя стихия
 http://stream.mcquack.net/141/index.m3u8
 #EXTINF:-1,Наша тема
@@ -21317,8 +21317,8 @@ http://162.19.246.113/OBN/index.m3u8
 https://player.smotrim.ru/iframe/stream/live_id/29d87e02-f367-48b1-b63e-6ce7923ab089
 #EXTINF:-1 [OLD],VIVA RUSSIA
 https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/playlist.m3u8
-#EXTINF:-1 [OLD],Живая Природа
-http://cdn.kubteltv.workers.dev/?ID=339
+#EXTINF:-1,Живая Природа
+https://str5.tvcom.uz/101/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="yu",Ключ
 http://cdn.kubteltv.workers.dev/?ID=277
 #EXTINF:-1 [OLD],Лен ТВ 24 HD
@@ -21909,12 +21909,12 @@ https://s06.watcher.uz/118/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VESTN_URAL_NAD/variant.m3u8
 #EXTINF:-1 [OLD],Вот ТВ HD
 http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 [OLD],Глазами Туриста
-https://s70378.cdn.ngenix.net/glazami_turista/1/index.m3u8
+#EXTINF:-1,Глазами Туриста
+https://str2.tvcom.uz/163/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 [OLD],ЕВРОКИНО HD
 http://91.205.196.7:8000/play/a02o
 #EXTINF:-1,Живи
-http://fs.uplink.kz/zhivi/tracks-v1a1/mono.ts.m3u8?token=onlinetv
+https://str2.tvcom.uz/71/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 [OLD],Живи!ᴴᴰ
 http://31148.rafail1982.uz/Zhivi/index.m3u8
 #EXTINF:-1 [OLD],Загородный Int. HD
@@ -22207,8 +22207,8 @@ https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R02_9TV/variant.m3u8
 http://31148.rafail1982.uz/Evrokino/index.m3u8
 #EXTINF:-1 tvg-shift="0" [OLD],Осетия-Ирыстон HD
 http://osir.mediacdn.ru/cdn/osetia/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 [OLD],Охотник и Рыболов
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
+#EXTINF:-1,Охотник и Рыболов
+https://str5.tvcom.uz/154/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 [OLD],Радость Моя FD
 http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 #EXTINF:-1 [OLD],Русский хит
@@ -22286,7 +22286,7 @@ https://x1colegal.com/hls/stream.m3u8
 #EXTINF:-1 [OLD],Jibek Joly (1080p)
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 #EXTINF:-1,Mir (576p)
-http://31.148.5.241/kanal_18/index.m3u8
+http://45.153.24.78/MIR/index.m3u8
 #EXTINF:-1 [OLD],BelRos (720p)
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1 [OLD],Kinopokaz HD (1080p)
@@ -22354,7 +22354,7 @@ https://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 [OLD],STS kids (576p)
 http://s7.merlive.am/STSkids/index.m3u8
 #EXTINF:-1,Spas (576p)
-http://31.148.5.241/kanal_12/index.m3u8
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1,TV-3 (576p)
 http://31.148.5.241/kanal_15/index.m3u8
 #EXTINF:-1,Smile TV (720p)
@@ -22363,9 +22363,9 @@ https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/play
 http://31.148.5.241/kanal_13/index.m3u8
 #EXTINF:-1,REN TV (576p)
 http://31.148.5.241/kanal_11/index.m3u8
-#EXTINF:-1,Channel 5 (576p)
+#EXTINF:-1 [OLD],Channel 5 (576p)
 http://31.148.5.241/kanal_5/index.m3u8
-#EXTINF:-1,Zvezda (576p)
+#EXTINF:-1 [OLD],Zvezda (576p)
 http://31.148.5.241/kanal_17/index.m3u8
 #EXTINF:-1,OTR (576p)
 http://31.148.5.241/kanal_9/index.m3u8
@@ -22432,7 +22432,7 @@ http://31.148.5.241/kanal_1/index.m3u8
 #EXTINF:-1,Zvezda (1080p)
 http://51.158.144.33:2021/zvezda/index.m3u8
 #EXTINF:-1,TV Centr (576p)
-http://31.148.5.241/kanal_10/index.m3u8
+https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 #EXTINF:-1 [OLD],Bolt (576p)
 http://hls127.freeott.top:8080/Bolt/video.m3u8
 #EXTINF:-1,Mosfilm Gold Collection (576p)
@@ -22561,7 +22561,7 @@ https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
 https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8
 #EXTINF:-1,God Stands Kids Club TV Urdu
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
-#EXTINF:-1,JimJam Europe (720p)
+#EXTINF:-1 [OLD],JimJam Europe (720p)
 http://212.5.144.156:8080/jimjam/index.m3u8
 #EXTINF:-1 [OLD],like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids",Nickelodeon (1080p)
 http://193.239.186.231/NICK/index.m3u8
@@ -22715,7 +22715,7 @@ https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
 https://adpnetworkhd-cmd.github.io/iptv/Aqlvoy.m3u8
 #EXTINF:-1 [OLD],Cocuk Smart (1080p)
 https://adpnetworkhd-cmd.github.io/iptv/CocukSmart.m3u8
-#EXTINF:-1,Belarus-5 HD (1080p)
+#EXTINF:-1 [OLD],Belarus-5 HD (1080p)
 http://178.124.179.122:8080/BT5/index.m3u8
 #EXTINF:-1 [OLD],Duo 3 (1080p)
 https://adpnetworkhd-cmd.github.io/iptv/Duo3.m3u8
@@ -22805,7 +22805,7 @@ http://138.201.201.47//playlist.php?id=viasat_comedy
 http://ukr2.ukrainske.tv/493/video.m3u8
 #EXTINF:-1 [OLD],О!2 (2)
 http://77.232.131.211/O2TV/index.m3u8
-#EXTINF:-1,Russia-1 (576p)
+#EXTINF:-1 [OLD],Russia-1 (576p)
 http://31.148.5.241/kanal_2/index.m3u8
 #EXTINF:-1 [OLD],Rybolov (576p)
 http://stream.mcquack.net/264/index.m3u8
@@ -23055,13 +23055,13 @@ http://176.118.197.101/KinoTvHD/playlist.m3u8
 http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
 #EXTINF:-1,Doctor (576p)
 http://178.134.1.158:8081/doktor/index.m3u8
-#EXTINF:-1,Domashniy (576p)
+#EXTINF:-1 [OLD],Domashniy (576p)
 http://31.148.5.241/kanal_14/index.m3u8
 #EXTINF:-1,Friday! (576p)
-http://31.148.5.241/kanal_16/index.m3u8
+https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1,TNT (576p)
 http://31.148.5.241/kanal_19/index.m3u8
-#EXTINF:-1,Russia-K (576p)
+#EXTINF:-1 [OLD],Russia-K (576p)
 http://31.148.5.241/kanal_6/index.m3u8
 #EXTINF:-1,Zagorodnaya Zhizn (576p)
 http://185.57.68.33/40/index.m3u8
@@ -23309,8 +23309,8 @@ https://edge55.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_w_b
 https://edge56.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/chunklist_w1793694951_b5160000_sleng.m3u8
 #EXTINF:-1 [OLD],Диалоги о рыбалке HD
 http://ott.watch/stream/6HAPZWKKG3/264.m3u8
-#EXTINF:-1 [OLD],Дикая Рыбалка
-http://188.113.190.15/69/tracks-v1a1/index.m3u8
+#EXTINF:-1,Дикая Рыбалка
+https://str5.tvcom.uz/226/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 [OLD],Живая Природа HD
 http://tv.ttk.mx:9066
 #EXTINF:-1 [OLD],Известия ТВ
@@ -23495,10 +23495,10 @@ https://stream8.cinerama.uz/1501/playlist.m3u8
 https://stream8.cinerama.uz/1502/playlist.m3u8
 #EXTINF:-1,Mir Kazakhstan (576p)
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
-#EXTINF:-1,viju History (576p)
+#EXTINF:-1 [OLD],viju History (576p)
 http://46.53.200.153:7777/play/a01j/index.m3u8
 #EXTINF:-1,KVN TV (576p)
-http://178.124.179.122:8080/KVN-TV/index.m3u8
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 [OLD],alpha Funny (1080p)
 https://live.15plusmg.ru/memfs/90b76c71-a86e-488a-aac4-cb66d6f88781.m3u8
 #EXTINF:-1,Alpha Funnyᴴᴰ
@@ -23539,11 +23539,11 @@ http://188.113.190.13/1/video.m3u8
 http://109.207.243.18/2/index.m3u8
 #EXTINF:-1,TV Centr SD (576p)
 http://185.71.81.6:8080/10/index.m3u8
-#EXTINF:-1,Soyuzny (480p)
+#EXTINF:-1 [OLD],Soyuzny (480p)
 http://178.124.179.122:8080/TRO/index.m3u8
 #EXTINF:-1,Carousel (720p)
 http://185.37.150.46/Karusel/index.m3u8
-#EXTINF:-1,Okko Futbol (576p)
+#EXTINF:-1 [OLD],Okko Futbol (576p)
 http://178.124.179.122:8080/Setanta1/index.m3u8
 #EXTINF:-1,Subbota! SD (576p)
 http://46.32.176.50/subbota/index.m3u8
@@ -23973,7 +23973,7 @@ http://stream.mcquack.net/178/index.m3u8
 http://stream.mcquack.net/169/index.m3u8
 #EXTINF:-1 [OLD],Match! Arena (576p)
 http://stream.mcquack.net/163/index.m3u8
-#EXTINF:-1,viju+ Sport (576p)
+#EXTINF:-1 [OLD],viju+ Sport (576p)
 http://31.148.5.241/Viasat_Sport/index.m3u8
 #EXTINF:-1,Prodvizhenie (1080p)
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
@@ -24361,7 +24361,7 @@ http://stream.mcquack.net/491/index.m3u8
 http://stream.mcquack.net/492/index.m3u8
 #EXTINF:-1 [OLD],Okko Prajm Sport (1080p)
 http://stream.mcquack.net/493/index.m3u8
-#EXTINF:-1,Mult (576p)
+#EXTINF:-1 [OLD],Mult (576p)
 http://flussonic.linkintel.ru/Mult/index.m3u8
 #EXTINF:-1 [OLD],Carousel SD (576p)
 http://stream.mcquack.net/120/index.m3u8
@@ -25295,12 +25295,12 @@ http://194.143.148.28:8080/Mir24/index.m3u8
 http://194.143.148.28:8080/Aist/index.m3u8
 #EXTINF:-1,TNT4 (576p)
 http://flussonic.linkintel.ru/tnt4/index.m3u8
-#EXTINF:-1,Amedia Hit (576p)
+#EXTINF:-1 [OLD],Amedia Hit (576p)
 http://flussonic.linkintel.ru/amedia-hit/index.m3u8
-#EXTINF:-1,Cinema (576p)
+#EXTINF:-1 [OLD],Cinema (576p)
 http://flussonic.linkintel.ru/cinema/index.m3u8
 #EXTINF:-1,Kino TV (576p)
-http://flussonic.linkintel.ru/kino-tv/index.m3u8
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1,Match! Ultra (576p)
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 [OLD],CBeebies Asia (576p)
@@ -25909,7 +25909,7 @@ http://str2.iptvhd.ru:8080/Kinopokaz_HD2/index.m3u8
 http://str2.iptvhd.ru:8080/pro_lyubov/index.m3u8
 #EXTINF:-1 [OLD],BRIDGE Fresh (1080p)
 http://str2.iptvhd.ru:8080/Bridge_TV_HD/index.m3u8
-#EXTINF:-1,Match! Ultra (1080p)
+#EXTINF:-1 [OLD],Match! Ultra (1080p)
 http://31.148.5.241/kanal_3/index.m3u8
 #EXTINF:-1 [OLD],Match! Igra HD (1080p)
 http://str2.iptvhd.ru:8080/Match_Igra_HD/index.m3u8
@@ -26235,7 +26235,7 @@ https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 #EXTINF:-1 [OLD],BST (576p)
 https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
-#EXTINF:-1,Channel 5 (Russia) (576p)
+#EXTINF:-1 [OLD],Channel 5 (Russia) (576p)
 http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 [OLD],Channel 7 (Kazakhstan) (576p)
 http://stream.mcquack.net/27/index.m3u8
@@ -26374,7 +26374,7 @@ https://cdn.ntv.ru/ntv4/playlist.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; W
 #EXTINF:-1,NTV (Russia) +7 (576p)
 https://cdn.ntv.ru/ntv7/playlist.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1,NTV (Russia) HD (1080p)
-http://flussonic.linkintel.ru/ntv/index.m3u8
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
 #EXTINF:-1,NVK Sakha (1080p) [Not 24/7]
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 #EXTINF:-1,Obshchestvennoe Nezavisimoe Televidenie (576p)
@@ -26447,7 +26447,7 @@ http://315e5a5d.ottrast.com/iptv/8KSD5KFDXA6H88/2454/index.m3u8
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
 #EXTINF:-1,TV Rain (1080p) [Geo-blocked]
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:-1,TV-3 Belarus (576p)
+#EXTINF:-1 [OLD],TV-3 Belarus (576p)
 http://178.124.179.122:8080/TB-3/index.m3u8
 #EXTINF:-1,Tvoe TV (1080p)
 http://tvoetv.space:8080/tvoetv/index.m3u8
@@ -26601,7 +26601,7 @@ http://176.100.46.245:90/matchfootball3/index.m3u8
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - M3U.SU / Турция 🇹🇷",25
 http://ibb-media4.ibb.gov.tr:1935/live/39.stream/chunklist.m3u8
-#EXTINF:-1,Rus (576p)
+#EXTINF:-1 [OLD],Rus (576p)
 http://31.148.5.241/kanal_21/index.m3u8
 #EXTINF:-1,Gorodskoy telekanal (720p)
 https://gtk.tv/hls/gtyar.m3u8
@@ -26999,8 +26999,8 @@ http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
 https://freem3u.xyz/api/live/play.m3u8?vid=178
 #EXTINF:-1 [OLD],Техно 24 Т24
 https://stream8.cinerama.uz/1037/index.m3u8
-#EXTINF:-1 [OLD],Cartoon Network CEE
-http://193.33.39.108:9007/play/a00l
+#EXTINF:-1,Cartoon Network CEE
+http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
 #EXTINF:-1 [OLD],Cartoonito CEE
 http://193.33.39.108:9019/play/a00t
 #EXTINF:-1 tvg-id="yu",Шокирующее
@@ -33339,7 +33339,7 @@ http://138.201.201.47//playlist.php?id=4ever-theater-hd
 http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 #EXTINF:-1,Cartoonito Latin America Mexico (720p)
 https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
-#EXTINF:-1,CBeebies (Poland) (360p)
+#EXTINF:-1 [OLD],CBeebies (Poland) (360p)
 https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8
 #EXTINF:-1,Cufo (576p)
 http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
@@ -33391,7 +33391,7 @@ https://livetv.mylifeisgood.net.ru/channels/strvf.m3u8
 https://livetv.mylifeisgood.net.ru/channels/muztvhd.m3u8
 #EXTINF:-1,TERRA HD
 https://livetv.mylifeisgood.net.ru/channels/terra.m3u8
-#EXTINF:-1,🚦❄️22.12.2026|06-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 [OLD],🚦❄️22.12.2026|06-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1,TravelXP HD
 http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/dtx/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
@@ -33572,7 +33572,7 @@ http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/TV1000_ACTION_CEE/video.m3u8
 #EXTINF:-1,Viasat Kino Comedy HD CEE
 http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/dmlwY29tZWR5Q0VF/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:-1,Detective Jam HD
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DETECTIVE_JAM/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1,Синема
 http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/cinema/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:-1,Cinema Космос ТВ HD
@@ -33735,6 +33735,56 @@ http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/08936904/video.m3u8?token=bWFn
 http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/08936910/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA=
 #EXTINF:-1,Nickelodeon (United States) (1080p) [Not 24/7]
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:-1,🚦❄️24.12.2026|11-05|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:-1,Дикая Охота
+https://str5.tvcom.uz/203/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1,Insight TV
+https://str2.tvcom.uz/158/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1,Museum TV
+https://str5.tvcom.uz/258/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1,OCEAN TV
+https://str5.tvcom.uz/175/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 tvg-id="che",Первый Космический
+https://str5.tvcom.uz/155/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1,Тайны галактики
+https://str2.tvcom.uz/134/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1,6 соток
+http://138.201.201.47//playlist.php?id=6-sotok
+#EXTINF:-1,BabyTV Netherlands
+http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
+#EXTINF:-1,Balastan
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1,Cartoon Network CEE France (720p)
+http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
+#EXTINF:-1,Cartoon Network CEE Poland (720p)
+http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8
+#EXTINF:-1,Cartoon Network Western Europe Sweden (720p)
+http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8
+#EXTINF:-1,Cartoonito CEE Germany (576p)
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
+#EXTINF:-1,Cartoonito Western Europe Norway (720p)
+http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
+#EXTINF:-1,CBBC HD [Not 24/7]
+http://41.180.140.146:4202/bysid/6972
+#EXTINF:-1,Disney Channel (France) (720p)
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
+#EXTINF:-1,Disney Junior (Bulgaria)
+http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
+#EXTINF:-1,JimJam Czechia
+http://88.212.15.50/live/test_jim_jam/playlist.m3u8
+#EXTINF:-1,JimJam Europe (720p) [Geo-blocked]
+http://212.5.144.156:8080/jimjam/index.m3u8
+#EXTINF:-1,Nickelodeon (Poland) (404p)
+http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8
+#EXTINF:-1,Nicktoons Scandinavia (576p)
+http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
+#EXTINF:-1,Arirang TV (1080p)
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1,Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1,UTRK
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
