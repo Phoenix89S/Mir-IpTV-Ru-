@@ -1685,6 +1685,8 @@ https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/k17wucHThUOOa1bzIVGCog/1798913867
 https://s6.mvzd.ru/content/0k/y7/Boetz_chopper887_1080p.m3u8
 #EXTINF:-1 [OLD],МАТЧ БОЕЦ
 http://91.205.196.7:8000/play/a02s
+#EXTINF:-1,МАТЧ! БОЕЦ
+http://91.205.196.18:8000/play/a02s
 
 # ===== Кнопка 4 =====
 #EXTINF:-1 tvg-id="ntv",НТВ
@@ -2111,8 +2113,8 @@ http://178.124.153.123:44400/5kanal
 # ===== Кнопка 8 =====
 #EXTINF:-1 tvg-id="karusel",Карусель
 http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
-#EXTINF:-1 tvg-id="karusel" [OLD],КАРУСЕЛЬ
-http://185.46.16.239:8000/Karusel
+#EXTINF:-1 tvg-id="karusel",КАРУСЕЛЬ
+http://91.205.196.18:8000/play/a01o
 #EXTINF:-1 tvg-id="karusel",Карусель +2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1 tvg-id="karusel",Карусель +4
@@ -3157,6 +3159,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_4/variant.m3u8|User-Agent=Mozill
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1 tvg-id="sts",СТС Kids
 http://195.26.83.96:7006/play/a00z/index.m3u8
+#EXTINF:-1 tvg-id="sts",СТС KIDS
+http://91.205.196.18:8000/play/a01k
 #EXTINF:-1 tvg-id="sts",СТС Love
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1 tvg-id="sts" [OLD],СТС International
@@ -3487,10 +3491,12 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_4/variant.m3u8|User-Agent=Mo
 http://31.131.141.195:8000/play/2030/index.m3u8
 #EXTINF:-1 tvg-id="sts",СТС суб
 http://85.117.61.84/sts/index.m3u8
+#EXTINF:-1 tvg-id="sts",СТС Kids International
+http://91.205.196.18:8000/play/a03a
 
 # ===== Кнопка 14 =====
-#EXTINF:-1 tvg-id="domashniy" [OLD],ДОМАШНИЙ
-http://stream-tv.ew21.ru/014/video.m3u8?hash=TN66TE4YB
+#EXTINF:-1 tvg-id="domashniy",ДОМАШНИЙ
+http://91.205.196.18:8000/play/a01b
 #EXTINF:-1 tvg-id="domashniy",Домашний
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1 tvg-id="domashniy",Домашний HD
@@ -3503,6 +3509,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY_4/variant.m3u8|User-Agent=
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1 tvg-id="domashniy" [OLD],Домашний International
 https://stream8.cinerama.uz/1436/index.m3u8
+#EXTINF:-1 tvg-id="domashniy",Домашний international
+http://91.205.196.18:8000/play/a037
 #EXTINF:-1 tvg-id="domashniy",Домашний (540p) [Geo-blocked]
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1 tvg-id="domashniy",Домашний Int.
@@ -3921,6 +3929,8 @@ http://radio.tvs.by/TB-3/index.m3u8
 # ===== Кнопка 16 =====
 #EXTINF:-1 tvg-id="friday",Пятница
 https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
+#EXTINF:-1 tvg-id="friday",ПЯТНИЦА
+http://91.205.196.18:8000/play/a01a
 #EXTINF:-1 tvg-id="friday",Пятница +2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_2/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1 tvg-id="friday",Пятница +4
@@ -5201,6 +5211,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8|User-Agent=Mozill
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:117.0; ru-RU) Gecko/20100101 Firefox/117.0&Referer=https://wink.ru/&X-Forwarded-For=95.24.0.1
 #EXTINF:-1,Перец
 https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
+#EXTINF:-1,ПЕРЕЦ
+http://91.205.196.18:8000/play/a01d
 #EXTINF:-1 [OLD],Перец International
 https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
 #EXTINF:-1 tvg-id="mir" tvg-shift="0",<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - Zabava / Владимир",Че! (Владимир)
@@ -5437,6 +5449,8 @@ http://77.232.131.211/RUTV/index.m3u8
 # ===== Кнопка 26 =====
 #EXTINF:-1,TV1000
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+#EXTINF:-1,TV1000 HD
+http://91.205.196.18:8000/play/a02j
 #EXTINF:-1 [OLD],TV1000 action
 http://80.77.52.3/streams/media/tv1000action_720x576/index.m3u8
 #EXTINF:-1,TV1000 Action
@@ -5953,7 +5967,7 @@ http://185.15.109.62:8091/hls/live.stream.m3u8
 http://live.idnes.cz/slow/planespotting/playlist.m3u8
 #EXTINF:-1 tvg-id="che",<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - M3U.SU / Чешская Республика 🇨🇿",Бегемоты
 http://live.idnes.cz/slow/hrosi/playlist.m3u8
-#EXTINF:-1 tvg-id="che" [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - M3U.SU / Чешская Республика 🇨🇿",Ж/д вокзал Вршовице
+#EXTINF:-1 tvg-id="che",<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - M3U.SU / Чешская Республика 🇨🇿",Ж/д вокзал Вршовице
 http://live.idnes.cz/slow/vrsovice/playlist.m3u8
 #EXTINF:-1 tvg-id="che" [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - M3U.SU / Чешская Республика 🇨🇿",Ж/д королевство
 http://live.idnes.cz/slow/kralovstvizeleznic/playlist.m3u8
@@ -6133,7 +6147,7 @@ https://fl1003.bozztv.com/ushba27/tracks-v1a1/mono.m3u8
 http://timeshift.arpinet.am/233/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Generator - SmotrimIPTV",Yumor tv
 https://fl1004.bozztv.com/ushba45/tracks-v1a1/mono.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Generator - SmotrimIPTV",Диалоги о рыбалке
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Generator - SmotrimIPTV",Диалоги о рыбалке
 http://hls.peers.tv/streaming/dialogi_o_rybalke/16/vh1w/playlist.m3u8?token=d680c0c502834299a358e0c1783e9f94&amp;
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Generator - SmotrimIPTV",Индийское кино
 http://188.113.190.12/329/mono.m3u8
@@ -7273,7 +7287,7 @@ http://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_PERVOBL/variant.m3u8
 http://live-3.otcnet.ru/pskov/index.m3u8
 #EXTINF:-1 tvg-shift="0",Первый Ростовский
 https://rost.mediacdn.ru/cdn/rostov1/tracks-v2a1/mono.m3u8
-#EXTINF:-1 [OLD],Первый Ярославский
+#EXTINF:-1,Первый Ярославский
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 #EXTINF:-1 tvg-shift="4",Прима HD (Красноярск)
 http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8
@@ -8665,7 +8679,7 @@ https://cdn1.live-tv.cloud/1tvkr/1tvkr-abr-lq/playlist.m3u8
 http://91.194.79.46:8081/stream2/channel2/chunks.m3u8
 #EXTINF:-1,Перший міськийᴴᴰ (Одеса)
 http://91.194.79.46:8081/stream1/channel1/chunks.m3u8
-#EXTINF:-1 [OLD],ПИНСК ТВ SD
+#EXTINF:-1,ПИНСК ТВ SD
 http://87.252.229.200:8083/pinsk
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982",Пловдивска Православна ТВᴴᴰ
 http://tv.plovdivskamitropolia.bg:1935/live/pptv.stream/playlist.m3u8
@@ -8751,7 +8765,7 @@ https://live.teleradiocom.tj/12/3m.m3u8
 https://w1.manasat.com/tvmana-leste/tvmana-leste/chunklist.m3u8
 #EXTINF:-1,ТВ МАНА ВАШᴴᴰ
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:-1 [OLD],Спортивный
+#EXTINF:-1,Спортивный
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 [OLD],ТВ Сугд (Худжанд)
 https://live.teleradiocom.tj/14/3m.m3u8
@@ -9201,7 +9215,7 @@ http://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlis
 http://pl.seetv.cc/play/8788/F153046F2E99D25/video.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 33.SPORT ⛹🏿‍",Golf Channel
 http://ua.online24.pm/play/1138/350B326FB34F4B8/video.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 33.SPORT ⛹🏿‍",Regbi TV SD
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 33.SPORT ⛹🏿‍",Regbi TV SD
 http://92.54.205.149:80/rtv/index.m3u8?token=test
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 33.SPORT ⛹🏿‍",SportsTV Plus HD
 https://d3s7x6kmqcnb6b.cloudfront.net/hls/IHLRQ4A/E62BDCC2CDD4/m.m3u8
@@ -9335,9 +9349,9 @@ http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/chunks.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 41.𝕄𝕦𝕤𝕚𝕔 🇪🇺",Hit FM SD
 https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 41.𝕄𝕦𝕤𝕚𝕔 🇪🇺",Kalac TV HD
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 41.𝕄𝕦𝕤𝕚𝕔 🇪🇺",Kalac TV HD
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 41.𝕄𝕦𝕤𝕚𝕔 🇪🇺",KalacTVᴴᴰ
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 41.𝕄𝕦𝕤𝕚𝕔 🇪🇺",KalacTVᴴᴰ
 https://tvradiozap.eu/958
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 41.𝕄𝕦𝕤𝕚𝕔 🇪🇺",Kissᴴᴰ
 http://livestream.siliconweb.com:80/live/kissfm/index.m3u8
@@ -9425,7 +9439,7 @@ https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/chunklist_w85043
 https://59ec5453559f0.streamlock.net/energytvmusic/smil:VIVALIVETV/chunklist_w2089520607_b1896000.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 42.DANCE TV 🎧",Fun Radioᴴᴰ
 https://edge15.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 42.DANCE TV 🎧",Fun Vision SD
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 42.DANCE TV 🎧",Fun Vision SD
 https://edge20.vedge.infomaniak.com/livecast/ik:funradiovisionhd/chunklist_w1759423602_b1800720.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 42.DANCE TV 🎧",Maqui TV Señal Dos SD
 https://live20.bozztv.com/akamaissh101/ssh101/maquitv2/chunks.m3u8
@@ -10063,11 +10077,11 @@ http://194.26.229.213/intro/index.m3u8
 http://194.26.229.213/zastavka/index.m3u8
 #EXTINF:-1,CGTN Русский (576p)
 https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
-#EXTINF:-1 [OLD],Music Box Russia
+#EXTINF:-1,Music Box Russia
 http://hls.peers.tv/streaming/musboxru/126/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3Njg1OTMzMjAsImlhdCI6MTc2ODUwNjkyMCwiY2lkIjo2LCJ1aWQiOjk4OTc0NTg5OCwicmVnIjpmYWxzZSwiaXAiOjM1ODU1NTM4NTcsImFkdWx0IjpmYWxzZX0.3RsypXinlGbYQcyvJumh4v5HdTO9IE3YYDnT3XxDGZ8&offset=10
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Peers",Song TV Russia
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Peers",Song TV Russia
 http://hls.peers.tv/streaming/songtv_russia/126/copy/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3Njg1OTMzMjAsImlhdCI6MTc2ODUwNjkyMCwiY2lkIjo2LCJ1aWQiOjk4OTc0NTg5OCwicmVnIjpmYWxzZSwiaXAiOjM1ODU1NTM4NTcsImFkdWx0IjpmYWxzZX0.3RsypXinlGbYQcyvJumh4v5HdTO9IE3YYDnT3XxDGZ8&offset=10
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Peers (VPN)",Смайлик ТВ
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Peers (VPN)",Смайлик ТВ
 http://hls.peers.tv/streaming/smayliktv/126/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NjkzNzE0MzcsImlhdCI6MTc2OTI4NTAzNywiY2lkIjo2LCJ1aWQiOjk5NDA5NTQwOSwicmVnIjpmYWxzZSwiaXAiOjM1ODU1NTI1MzksImFkdWx0IjpmYWxzZX0.aw-SMLv4DIjdQfys3QFRQ4lw88adQz2Jll0VJausa7U&offset=10
 #EXTINF:-1 [OLD],Deluxe Lounge HD
 https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/9a087b26-8be4-11eb-a7de-bacfe1f83627/0/master.m3u8?country=DE&optout=0&uid=749544ec3d9a45d48c600d03cac91dfd&vendor=philips
@@ -10677,7 +10691,7 @@ http://5b33b873179a2.streamlock.net:1935/catve2/catve2/playlist.m3u8
 http://5b33b873179a2.streamlock.net:1935/mastertv/livestream/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Бразилия",RBA TV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Бразилия",Rede Bela Alianca TV
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Бразилия",Rede Bela Alianca TV
 http://streaming03.zas.media:1935/rbatv/rbatv/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Бразилия",Rede Brasil
 http://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
@@ -11433,7 +11447,7 @@ http://tv2.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
 http://k20.usastreams.com:8080/telered/index.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Латинская Америка",Tevex TV
 http://v4.tustreaming.cl/tevexinter/tracks-v1a1/mono.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Латинская Америка",Tripotay Lakay
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Латинская Америка",Tripotay Lakay
 http://server2.lakayonline.com/TripotayLakay/tracks-v1a1/mono.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Латинская Америка",TV Famille
 http://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
@@ -11609,7 +11623,7 @@ http://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhd
 http://5857499ee635b.streamlock.net/radiowesertv-live/_definst_/mp4:livestreamTV/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Музыкальные",RADIO ZETA HD TV
 http://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/chunklist.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Музыкальные",Rararadio
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Музыкальные",Rararadio
 http://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Музыкальные",Retro TV
 http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w2024688549.m3u8
@@ -11861,7 +11875,7 @@ http://s8.rafail1982.uz/1231/tracks-v1a1a1/mono.m3u8
 http://141.95.55.143/CH4039/index.m3u8
 #EXTINF:-1,HDL
 http://188.113.190.15/330/tracks-v1a1/index.m3u8
-#EXTINF:-1 [OLD],Leomax 24
+#EXTINF:-1,Leomax 24
 http://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 #EXTINF:-1,Love Nature 4K
 http://starcius-cinema.com/10840/index.m3u8?token=010101010101
@@ -11977,7 +11991,7 @@ http://utv.iptv2022.com/tracks-v1a1/mono.m3u8
 http://195.26.83.96:7029/play/a006
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / РЕЛАКС- расслабление",КАМИН
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=83
-#EXTINF:-1 tvg-shift="0" [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Радио",Радио Краснодар
+#EXTINF:-1 tvg-shift="0",<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Радио",Радио Краснодар
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar2/tvkrasnodarradio/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Радио",Радио МСМ
 http://tv.streams.baikal-telecom.net/MCM/tracks-v1a1/mono.m3u8
@@ -13217,7 +13231,7 @@ https://60417ddeaf0d9.streamlock.net/telemetrika3/smil:telemetrika3.smil/playlis
 https://avantstreaming.es/hls/canal3.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Canal 3 La Pampa (1080p)
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Canal 3 Las Heras (720p)
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Canal 3 Las Heras (720p)
 https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Canal 33 Madrid
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
@@ -14985,7 +14999,7 @@ https://video09.logicahost.com.br/tvmodelo/tvmodelo/playlist.m3u
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",TV Nuevo León Canal 28 (XHMNL-TDT) (720p)
 https://s5.mexside.net:1936/canal28/canal28/playlist.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",TV Opoja (720p) [Not 24/7]
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",TV Opoja (720p) [Not 24/7]
 http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",TV Padre Cicero (720p)
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
@@ -19161,7 +19175,7 @@ http://178.134.1.158:8081/viasatsport/index.m3u8
 http://timeshift.arpinet.am/236/index.m3u8
 #EXTINF:-1 [OLD],SUPERTÜRK TV ᵀᵛˢʰᵃᵐ
 http://75.119.144.48/SUPERTURK_TV_STREAM/index.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982",ИЗВЕСТИЯᴴᴰ
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982",ИЗВЕСТИЯᴴᴰ
 http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / 15.VIJU+КИНО 📽",viju+ Megahit HD
 https://stream2.somon.tv/vipmegahit/index.m3u8
@@ -19554,7 +19568,7 @@ http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/215/index.m3u8
 #EXTINF:-1,Fox HD
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/219/index.m3u8
 #EXTINF:-1,КИНОПРЕМЬЕРА HD
-http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/224/index.m3u8
+http://91.205.196.18:8000/play/a02m
 #EXTINF:-1,HD Life
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/226/index.m3u8
 #EXTINF:-1,Discovery Channel HD
@@ -21075,7 +21089,7 @@ http://212.102.60.80/Infosport/index.m3u8
 https://movil.ejeserver.com/live/nets.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Chiloe Red 25
 https://v2.tustreaming.cl/chiloered/index.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Colors Tamil HD (360p)
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Colors Tamil HD (360p)
 http://198.27.83.207:2550/COLORS_TAMIL_SD/index.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",DD Malayalam (576p)
 https://mumt02.tangotv.in/DDMALAYALAM/index.m3u8
@@ -21085,11 +21099,11 @@ https://goliveafrica.media:9998/live/625965017ed69/index.m3u8
 https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Numerica TV (1080p)
 https://tnt-television.com/NUMERICA/index.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Star Vijay HD (360p)
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Star Vijay HD (360p)
 http://198.27.83.207:2550/STAR_VIJAY_SD/index.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",TV Oasis Monay
 https://live20.bozztv.com/akamaissh101/ssh101/oasistv123/playlist.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Vaanavil TV (360p)
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Vaanavil TV (360p)
 http://198.27.83.207:2550/VAANAVIL_SD/index.m3u8
 #EXTINF:-1 [OLD],Swerve Sports
 https://stream8.cinerama.uz/blocked/index.m3u8
@@ -21285,7 +21299,7 @@ http://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
 http://stream.ecable.tv/afrobeats/tracks-v1a1a1/mono.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Canal 10 (720p) [Geo-blocked]
 https://acceso.mediosdecostarica.com:3606/live/canal10costaricalive.m3u8
-#EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",ILTV (720p)
+#EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",ILTV (720p)
 https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",Onda TV (720p)
 https://cnn.hostlagarto.com/ondatv/index.m3u8
@@ -21428,7 +21442,7 @@ http://162.19.246.113/H2/index.m3u8
 #EXTINF:-1,DetectiveJam
 https://live.uspeh.my/8963/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1,Известия HD
-http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+http://hls-igi.cdnvideo.ru/igi/igi_sq/playlist.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="Aggregator - Rafail1982 / Бразилия",Difusora TV
 https://stream.amsolution.net.br:8443/live/66db1cf131d45/index.m3u8
 #EXTINF:-1 [OLD],<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"><rect width="28" height="28" rx="3" fill="%230b1018"/><text x="14" y="19" font-size="10" text-anchor="middle" fill="%232a3848" font-family="monospace">TV</text></svg>" group-title="GitHub - iptv-org",LBFD RTV (1080p)
@@ -21929,8 +21943,8 @@ https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VESTN_URAL_NAD/variant.
 http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 [OLD],Глазами Туриста
 https://str2.tvcom.uz/163/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 [OLD],ЕВРОКИНО HD
-http://91.205.196.7:8000/play/a02o
+#EXTINF:-1,ЕВРОКИНО HD
+http://91.205.196.18:8000/play/a02o
 #EXTINF:-1 [OLD],Живи
 https://str2.tvcom.uz/71/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 [OLD],Живи!ᴴᴰ
@@ -24491,7 +24505,7 @@ https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_49CHANNEL/varian
 http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_8CHANNEL/variant.m3u8
 #EXTINF:-1 tvg-shift="0",Осетия Ирыстон | Владикавказ
 https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R01_IRISTON/variant.m3u8
-#EXTINF:-1 tvg-shift="0" [OLD],Первый Псковский | Псковская область
+#EXTINF:-1 tvg-shift="0",Первый Псковский | Псковская область
 https://live-3.otcnet.ru/pskov/index.m3u8
 #EXTINF:-1 tvg-shift="0" [OLD],ЯПервый | Ярославская облась
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
@@ -26693,12 +26707,12 @@ http://tvsen7.aynascope.net/teennick/index.m3u8
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 [OLD],Match! Premier (480p) [Geo-blocked]
 http://192.162.64.99:5000/play/a02b/index.m3u8
-#EXTINF:-1 [OLD],Discovery Channel (1080p)
-http://stream.mcquack.net/177/index.m3u8
+#EXTINF:-1,Discovery Channel (1080p)
+http://217.113.17.129/Discovery/index.m3u8
 #EXTINF:-1 [OLD],Investigation Discovery (1080p)
 http://stream.mcquack.net/205/index.m3u8
-#EXTINF:-1 [OLD],TLC (1080p)
-http://stream.mcquack.net/168/index.m3u8
+#EXTINF:-1,TLC (1080p)
+http://217.113.17.129/Tlc/index.m3u8
 #EXTINF:-1 [OLD],Animal Planet (1080p)
 http://stream.mcquack.net/114/index.m3u8
 #EXTINF:-1 [OLD],Food Network (1080p)
@@ -26711,8 +26725,8 @@ https://zg9mhld.s.gy/HD-NICK-IT.ts
 http://stream.mcquack.net/114/index.m3u8
 #EXTINF:-1 [OLD],Da Vinci (Russia) (576p)
 http://116.90.120.149:8000/play/a0s6/index.m3u8
-#EXTINF:-1 [OLD],Discovery Channel (Russia) (1080p)
-http://stream.mcquack.net/177/index.m3u8
+#EXTINF:-1,Discovery Channel (Russia) (1080p)
+http://217.113.17.129/Discovery/index.m3u8
 #EXTINF:-1,Eurosport 1 Russia (1080p)
 https://s7.iptv-24.net/1439/playlist.m3u8
 #EXTINF:-1,Eurosport 2 Russia (1080p)
@@ -26753,8 +26767,8 @@ http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
 http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 [OLD],Tooncast SouthAmerica (1080p)
 http://200.62.239.170:830/play/a07n/index.m3u8
-#EXTINF:-1 [OLD],TLC (Russia) (1080p)
-http://stream.mcquack.net/168/index.m3u8
+#EXTINF:-1,TLC (Russia) (1080p)
+http://217.113.17.129/Tlc/index.m3u8
 #EXTINF:-1 [OLD],Travel Channel (Russia) (1080p)
 http://stream.mcquack.net/231/index.m3u8
 #EXTINF:-1 [OLD],Кинокомедия International
@@ -28608,7 +28622,7 @@ https://river-4-403.rtbcdn.ru/hls-vod/-_K7NlHArcts6sxMGPAMTQ/1798913887/3302/0x5
 #EXTINF:-1,Твоя мать твоя мать твоя мать (2026)
 https://river-4-478.rtbcdn.ru/hls-vod/F1ST2JYKoXKP-rXaT12cLw/1798913887/3586/0x5000c500fad7f0de/6eaa579d634a45d88a4e5549f38e6e9a.mp4.m3u8?i=1800x1080_7955&streams=v1a1
 #EXTINF:-1,Остров забвения (2026)
-https://river-4-451.rtbcdn.ru/hls-vod/0Ob3tA9Tu-Ll1u_sEgxkRg/1798365398/1848/0x5000cca2842330ec/f3333edd7f754a74acda8f9f0c1e6bcd.mp4.m3u8?i=1920x1080_4513&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/_JH1RIqTKW9uHvYdxSbqEQ/1798913968/1848/0x5000cca2842330ec/f3333edd7f754a74acda8f9f0c1e6bcd.mp4.m3u8?i=1920x1080_4513&streams=v1a1
 #EXTINF:-1,Ирумуди (2026)
 https://river-4-472.rtbcdn.ru/hls-vod/nl1GGxDZHCVPCdIerR1NRg/1798913889/3582/0x5000c500fae0adc2/e9c50a8ba2564f19b9253500a8e6fe97.mp4.m3u8?i=1920x1080_3730&streams=v1a1
 #EXTINF:-1,Тараканы (2026)
@@ -28810,7 +28824,7 @@ https://river-4-428.rtbcdn.ru/hls-vod/N27bcEv42AyDLoG_vlSuGA/1798913979/3354/0x5
 #EXTINF:-1,Альфа (2026)
 https://river-3-349.rtbcdn.ru/hls-vod/vI00fl8KZ2e7dj-5LL7O2A/1798913980/3588/0x5000c500faeca559/b58db7449a2844b5a4ee8c9f2cc78335.mp4.m3u8?i=1920x800_6181&streams=v1a1
 #EXTINF:-1,Левитация (2026)
-https://river-4-451.rtbcdn.ru/hls-vod/3Y2CIBmkD_vLFjFNlUp6bw/1798365495/2654/0x5000039ce82b87ed/f246ca4c583e41fbbf1d74b920191731.mp4.m3u8?i=848x354_1169&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/kKW56iy7BGTShKKwe4W_jQ/1798914004/2654/0x5000039ce82b87ed/f246ca4c583e41fbbf1d74b920191731.mp4.m3u8?i=848x354_1169&streams=v1a1
 #EXTINF:-1,Приговор нечисти (2026)
 https://river-4-477.rtbcdn.ru/hls-vod/yWTBFrY79FYQnw9OtKkdgA/1798913982/3556/0x5000c500faeca4ab/8cdc14b80ea54c0ba679997ee646e901.mp4.m3u8?i=1920x816_2491&streams=v1a1
 #EXTINF:-1,Во власти страха (2026)
@@ -28842,7 +28856,7 @@ https://river-4-428.rtbcdn.ru/hls-vod/c0x-wp9A-6Z5BCjCGf930Q/1798913994/2213/0x5
 #EXTINF:-1,Бэтмен: Падение рыцаря. Часть первая (2026)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/qbirPDQdcxEQ0kIPJRrM3w/1798913996/2690/0x5000039ce868eb99/6f38828db49144028fd4700e17894d2d.mp4.m3u8?i=1920x1080_1864&streams=v1a1
 #EXTINF:-1,Глаза (2026)
-https://river-4-451.rtbcdn.ru/hls-vod/NxfZghRxPzqhomzgrPBY0w/1798365519/3478/0x5000c500fae41326/7bfb54c244f74491a1e69b98285c3b02.mp4.m3u8
+https://river-4-451.rtbcdn.ru/hls-vod/vYsWygy_S-vUomxdzeahOA/1798914021/3478/0x5000c500fae41326/7bfb54c244f74491a1e69b98285c3b02.mp4.m3u8?i=1920x1080_4832&streams=v1a1
 #EXTINF:-1,Поймать Эль Чапо (2026)
 https://river-4-417.rtbcdn.ru/hls-vod/HM4H-Rmy_mND6-KJ4l1LtQ/1798913998/2470/0x5000c500e8832d96/9a8c3230d7f24e6abc4f56d2d093c430.mp4.m3u8?i=848x424_1105&streams=v1a1
 #EXTINF:-1 [OLD],Робоцып: экзистенциальный спецвыпуск (2025)
@@ -28888,7 +28902,7 @@ https://river-4-403.rtbcdn.ru/hls-vod/8BungSJuWcyeXVfeKYQPJA/1798914011/3556/0x5
 #EXTINF:-1,Вор-одиночка (2026)
 https://river-4-425.rtbcdn.ru/hls-vod/alVei15KxxzfHTuHueXV1w/1798914015/3484/0x5000c500fad0f3f0/16bc0959e44a48f3bda00f3d62d92c33.mp4.m3u8?i=1920x1080_1351&streams=v1a1
 #EXTINF:-1,Молодой Вашингтон (2026)
-https://river-4-451.rtbcdn.ru/hls-vod/XCgVLQISkGwy1SPe5Az1IA/1798365558/3482/0x5000c500faed20cc/adc5a4a5225a400caa83fbe38bd214e1.mp4.m3u8?i=1920x800_2545&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/BVQ4ljZs9zRKUaDEsPOAgQ/1798914042/3482/0x5000c500faed20cc/adc5a4a5225a400caa83fbe38bd214e1.mp4.m3u8?i=1920x800_2545&streams=v1a1
 #EXTINF:-1,Специалист 2: Месть (2026)
 https://river-4-416.rtbcdn.ru/hls-vod/OqdMHy9psQc8e_Q36yk70w/1798914018/3332/0x5000c500e9eded41/736b929037c848cfaba5fdce8374d35b.mp4.m3u8?i=1920x1080_1794&streams=v1a1
 #EXTINF:-1 tvg-id="yu",Молоды и влюблены (2026)
@@ -28914,7 +28928,7 @@ https://river-4-425.rtbcdn.ru/hls-vod/d7YJLCZcEuStTMESXU_xPw/1798914037/3482/0x5
 #EXTINF:-1,Река крови (2026)
 https://river-4-453.rtbcdn.ru/hls-vod/s5ws2dPuMpKrnIlPNGCRnQ/1798914039/3548/0x5000c500fac8e374/76d46a0063ac4a63a0988344b45b6a96.mp4.m3u8?i=1920x1080_3423&streams=v1a1
 #EXTINF:-1,СОУЛМ8ЙТ (2026)
-https://river-4-451.rtbcdn.ru/hls-vod/awgD5JscD1DwODjmhJZX_A/1798365606/2201/0x5000c5007446d3dc/2b70fc0c91e1487fbc38afdcab38b686.mp4.m3u8?i=1920x800_1773&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/MSOuhfQBW_25dWHHR9yxhg/1798914085/2201/0x5000c5007446d3dc/2b70fc0c91e1487fbc38afdcab38b686.mp4.m3u8?i=1920x800_1773
 #EXTINF:-1,Святилище (2026)
 https://river-4-439.rtbcdn.ru/hls-vod/WEGkULaSipAOzZaRVwFJjw/1798914042/3476/0x5000c500faed1762/46598f2cf4bc46538cbaf6fc86cea6ea.mp4.m3u8?i=1920x1080_1787&streams=v1a1
 #EXTINF:-1,Коллектор (2026)
@@ -29002,7 +29016,7 @@ https://river-4-473.rtbcdn.ru/hls-vod/JzhC-akfy9hjk1Oi2xpJlw/1798914085/2333/0x5
 #EXTINF:-1,Педди (2026)
 https://river-4-422.rtbcdn.ru/hls-vod/VIILV81kyWJ3Rlxh4UpD0Q/1798914087/3582/0x5000c500fad7a180/a631cebf78f64bb5b684e0e0f7c08b7d.mp4.m3u8?i=1920x1080_4637&streams=v1a1
 #EXTINF:-1,Дорогие родители (2026)
-https://river-4-451.rtbcdn.ru/hls-vod/1HBorxjiD7gcghDpMqZnhA/1798365712/2604/0x5000039ce8639341/2983b38393bf4916897718487aced68d.mp4.m3u8?i=848x352_561&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/8hFIED5zVZxhWaX9ne5tWw/1798914088/2604/0x5000039ce8639341/2983b38393bf4916897718487aced68d.mp4.m3u8?i=848x352_561&streams=v1a1
 #EXTINF:-1,Зараза (2026)
 https://river-3-344.rtbcdn.ru/hls-vod/k5xIA6ei-Hj4m-XME8wrDA/1798914091/3398/0x5000c500fa6e8e4a/de88d82fd84f463a9a1d2d256246f3d2.mp4.m3u8?i=1920x800_2338&streams=v1a1
 #EXTINF:-1 tvg-id="yu",Любовь в ритме кантри (2026)
@@ -29170,7 +29184,7 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/H0MRi9ySM70zmMtwui_Mdg/1798914132
 #EXTINF:-1,Дьявол носит Prada 2 (2026)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/wyGGGqRHppvIE0idNJvf6Q/1798914135/3556/0x5000c500faed31fc/594445aef45347f6948e85c1373c23ee.mp4.m3u8?i=1920x800_7174&streams=v1a1
 #EXTINF:-1,Джек и Эйва (2026)
-https://river-4-416.rtbcdn.ru/hls-vod/ub3IirILqdHFDtXoRyn6ew/1798365824/1770/0x5000c500dc624724/46f828738767411ba2d3d197613e9e62.mp4.m3u8?i=848x352_305&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/HcVK6r-OyP4vecmls51Rfg/1798914134/1770/0x5000c500dc624724/46f828738767411ba2d3d197613e9e62.mp4.m3u8?i=848x352_305&streams=v1a1
 #EXTINF:-1 [OLD],День Питера Худжара (2025)
 https://river-4-418.rtbcdn.ru/hls-vod/e6zl1OPaTCNSNveyCkZCdQ/1798365825/2466/0x5000c500e8832ed1/89d1756ba5594917a3999f861cb8914a.mp4.m3u8?i=1480x1080_3794&streams=v1a1
 #EXTINF:-1,Вершина (2026)
@@ -29214,7 +29228,7 @@ https://river-3-367.rtbcdn.ru/hls-vod/6XOqs4ZHV_VWJ3DkthW2zw/1798365863/3296/0x5
 #EXTINF:-1,Соседки по комнате (2026)
 https://river-4-427.rtbcdn.ru/hls-vod/Cy6wKTlx1GKaKjbZWD3Lmw/1798914151/3258/0x5000c500db3b2ac9/7a789fac4ba6430585863594aa185fdd.mp4.m3u8?i=1920x1080_2996&streams=v1a1
 #EXTINF:-1,Напоминание о нем (2026)
-https://river-4-451.rtbcdn.ru/hls-vod/MvXEdeKZB0jIb2pRYagm-A/1798365865/3308/0x5000c50074475c17/7377b8b0be7c41ccbaf79b88d85c0ee0.mp4.m3u8?i=1920x800_2409&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/VWMSs2N0kXC5koSxOs_3mA/1798914151/3308/0x5000c50074475c17/7377b8b0be7c41ccbaf79b88d85c0ee0.mp4.m3u8?i=1920x800_2409&streams=v1a1
 #EXTINF:-1 [OLD],Налёты (2025)
 https://river-4-480.rtbcdn.ru/hls-vod/KHJO8Y8TjIxQBrnDHhaPUw/1798365869/2074/0x5000c500f1da6e43/9d171d8c9d6f4788b78b9bbc188778c2.mp4.m3u8?i=1920x1080_1035&streams=v1a1
 #EXTINF:-1 tvg-id="che",Супер Марио: Галактическое кино (2026)
@@ -29942,7 +29956,7 @@ https://river-4-421.rtbcdn.ru/hls-vod/diK7Ahc_-w5fj-fwSnnwXA/1798913416/3274/0x5
 #EXTINF:-1,Громовое сердце (1992)
 https://river-4-423.rtbcdn.ru/hls-vod/5XTEXEHe35KF7XcVP4e-IQ/1798913416/2512/0x5000039ce8337791/efb0bc7abf0a431885b4f088cbdf4070.mp4.m3u8?i=3840x2080_10804&streams=v1a1
 #EXTINF:-1 tvg-id="yu",Хэллоуин Хьюби (2020)
-https://river-4-451.rtbcdn.ru/hls-vod/QE7nddSVVATkl59ffnUHCQ/1798367015/2568/0x5000039ce839b879/e65992baba2148c5a09a076e0caec470.mp4.m3u8?i=3840x2160_5701&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/8tdhW4p_sBH8q8ZCKQXKMg/1798913417/2568/0x5000039ce839b879/e65992baba2148c5a09a076e0caec470.mp4.m3u8?i=3840x2160_5701&streams=v1a1
 #EXTINF:-1 tvg-id="yu",Скучаю по тебе люблю тебя (2026)
 https://river-4-435.rtbcdn.ru/hls-vod/CcQZ425hXBJOulRIoVZGGg/1798913421/3478/0x5000c500faece7ff/28d365bd634e45f0b08dcf438984f415.mp4.m3u8?i=3840x1744_9142&streams=v1a1
 #EXTINF:-1,Железное лёгкое (2026)
@@ -30154,7 +30168,7 @@ https://river-4-484.rtbcdn.ru/hls-vod/WbA39gEg1A1pQs1gyJpzPg/1798913542/3328/0x5
 #EXTINF:-1 tvg-id="che",Мост через озеро (2022)
 https://river-4-472.rtbcdn.ru/hls-vod/FY7QlLNgDl5GuZggnCNvgw/1798913545/2094/0x5000c500f1dc3e7f/cec74c9514854f7e8c216ccde0458f53.mp4.m3u8?i=3840x2072_4298&streams=v1a1
 #EXTINF:-1,Успеть за 30 минут (2011)
-https://river-4-479.rtbcdn.ru/hls-vod/XeI2EOlX5dkn2uUaY19jZg/1798367208/3488/0x5000c500faed4f13/af85a99ea5e84f29964f43cc36181512.mp4.m3u8?i=3840x2160_9656&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/RXGbYPP7Ex_P0fUO7h6fqQ/1798913544/3488/0x5000c500faed4f13/af85a99ea5e84f29964f43cc36181512.mp4.m3u8?i=3840x2160_9656&streams=v1a1
 #EXTINF:-1,Комната страха (2002)
 https://river-4-411.rtbcdn.ru/hls-vod/lwbeC09lpRgxUipPdWl3Ag/1798913546/3486/0x5000c500faecdda0/86ba340f68744c3b991d520d7df930a2.mp4.m3u8?i=3840x2160_6914&streams=v1a1
 #EXTINF:-1,Миссия Серенити (2005)
@@ -31583,11 +31597,11 @@ http://kinowalk.hopto.org/bstmsc_live
 http://kinowalk.hopto.org/technodancemusic_live
 #EXTINF:-1 tvg-id="yu",Песни о любви
 http://kinowalk.hopto.org/meteor_live
-#EXTINF:-1,FILM TV HD
+#EXTINF:-1 [OLD],FILM TV HD
 https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:-1,FILM TV Кінозал
+#EXTINF:-1 [OLD],FILM TV Кінозал
 https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:-1,Новосілки ТБ
+#EXTINF:-1 [OLD],Новосілки ТБ
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1,ТВ|21
 http://178.134.1.158:8081/TVXXI/index.m3u8?token=test
@@ -32357,14 +32371,14 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 [OLD],VIJU TV 1000 HD
 http://91.205.196.7:8000/play/a02j
-#EXTINF:-1 [OLD],МУЖСКОЕ КИНО HD
-http://91.205.196.7:8000/play/a02n
+#EXTINF:-1,МУЖСКОЕ КИНО HD
+http://91.205.196.18:8000/play/a02n
 #EXTINF:-1 [OLD],Kino
 http://91.205.196.7:8000/play/a00z
-#EXTINF:-1 [OLD],ИНДИЯ
-http://91.205.196.7:8000/play/a02r
-#EXTINF:-1 [OLD],Наше Новое кино
-http://91.205.196.7:8000/play/a03k
+#EXTINF:-1,ИНДИЯ
+http://91.205.196.18:8000/play/a02r
+#EXTINF:-1,Наше Новое кино
+http://91.205.196.18:8000/play/a03k
 #EXTINF:-1 [OLD],Ararat TV
 http://91.205.196.7:8000/play/a001
 #EXTINF:-1 [OLD],ITC
@@ -32389,24 +32403,24 @@ http://91.205.196.7:8000/play/a03s
 http://91.205.196.7:8000/play/a021
 #EXTINF:-1 [OLD],DISCOVERY CHANEL HD
 http://91.205.196.7:8000/play/a023
-#EXTINF:-1 [OLD],NATIONAL GEOGRAPHIC
-http://91.205.196.7:8000/play/a024
+#EXTINF:-1,NATIONAL GEOGRAPHIC
+http://91.205.196.18:8000/play/a024
 #EXTINF:-1 [OLD],DELTA TRAVEL
 http://91.205.196.7:8000/play/a025
-#EXTINF:-1 tvg-id="yu" [OLD],АВТО ПЛЮС
-http://91.205.196.7:8000/play/a026
-#EXTINF:-1 [OLD],ANIMAL PLANET HD
-http://91.205.196.7:8000/play/a029
+#EXTINF:-1 tvg-id="yu",АВТО ПЛЮС
+http://91.205.196.18:8000/play/a026
+#EXTINF:-1,ANIMAL PLANET HD
+http://91.205.196.18:8000/play/a029
 #EXTINF:-1 [OLD],NAT.GEO.WILD HD
 http://91.205.196.7:8000/play/a02a
-#EXTINF:-1 [OLD],КУХНЯ ТВ
-http://91.205.196.7:8000/play/a02b
+#EXTINF:-1,КУХНЯ ТВ
+http://91.205.196.18:8000/play/a02b
 #EXTINF:-1 [OLD],Թավա ՏՎ HD
 http://91.205.196.7:8000/play/a02c
-#EXTINF:-1 [OLD],FAST SPORT HD
-http://91.205.196.7:8000/play/a02t
-#EXTINF:-1 [OLD],EUROSPORT 1 HD
-http://91.205.196.7:8000/play/a02v
+#EXTINF:-1,FAST SPORT HD
+http://91.205.196.18:8000/play/a02t
+#EXTINF:-1,EUROSPORT 1 HD
+http://91.205.196.18:8000/play/a02v
 #EXTINF:-1 [OLD],Ֆիթնես ՏՎ HD
 http://91.205.196.7:8000/play/a02x
 #EXTINF:-1 [OLD],VIJU+SPORT
@@ -33937,9 +33951,9 @@ http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/1105/index.m3u8
 http://31hmi9qv.megogo.xyz/iptv/ZWG634UNE7NE8C/2172/index.m3u8
 #EXTINF:-1,Живи Активно HD
 https://livetv.mylifeisgood.net.ru/channels/jiviactivno.m3u8
-#EXTINF:-1,🚦❄️27.12.2026|14-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 [OLD],🚦❄️27.12.2026|14-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
-#EXTINF:-1,🚦❄️27.12.2026|15-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 [OLD],🚦❄️27.12.2026|15-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1,Новые похождения Клиффа Бута (2026)
 https://river-4-427.rtbcdn.ru/hls-vod/IydjX1tt3vsXO7J2kvybuQ/1798913795/3484/0x5000c500fad8d9fa/02c2fd4a8f5c4e0e963f53230c2f75aa.mp4.m3u8?i=1920x1080_2391&streams=v1a1
@@ -33985,6 +33999,28 @@ https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJ
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1,Viasat Kino Action
 http://138.201.201.47//playlist.php?id=viasat_action
+#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:-1,Top Music
+http://91.205.196.18:8000/play/a03d
+#EXTINF:-1,Top Film
+http://91.205.196.18:8000/play/a03e
+#EXTINF:-1,Top Mult
+http://91.205.196.18:8000/play/a03f
+#EXTINF:-1,BABY TV
+http://91.205.196.18:8000/play/a01p
+#EXTINF:-1,NICK JR
+http://91.205.196.18:8000/play/a01q
+#EXTINF:-1,МАТЧ! ПЛАНЕТА
+http://91.205.196.18:8000/play/a02u
+#EXTINF:-1,МАТЧ! ФУТБОЛ 1 HD
+http://91.205.196.18:8000/play/a02z
+#EXTINF:-1,МАТЧ! ФУТБОЛ 2 HD
+http://91.205.196.18:8000/play/a030
+#EXTINF:-1,VIASAT SPORT
+http://91.205.196.18:8000/play/a02y
+#EXTINF:-1,Discovery Kids (576p)
+http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 
 # ===== Удаление =====
 #EXTINF:-1 tvg-id="otr" [OLD],🔺 INFO 🔺Посмотри!!!
